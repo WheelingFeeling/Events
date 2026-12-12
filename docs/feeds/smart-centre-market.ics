@@ -1,0 +1,536 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wheeling Events Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+SOURCE;VALUE=URI:https://wheelingcvb.com/events/
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+NAME:SMART Centre Market Events
+X-WR-CALNAME:SMART Centre Market Events
+BEGIN:VEVENT
+UID:9c627bafb3ff135e289224426a71eefa@wheelingfeeling.github.io
+DTSTAMP:20261212T195857Z
+LAST-MODIFIED:20261212T195857Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d422a68a30ad5defb6004712e5d6ab79@wheelingfeeling.github.io
+DTSTAMP:20261212T195857Z
+LAST-MODIFIED:20261212T195857Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3addd803fdb3f2e42e4ef7dc23cef781@wheelingfeeling.github.io
+DTSTAMP:20261212T195857Z
+LAST-MODIFIED:20261212T195857Z
+SUMMARY:Moon River StarWatch
+DTSTART:20261227T010000Z
+DTEND:20261227T030000Z
+DESCRIPTION:Moon River StarWatch! These family-friendly events will be he
+ ld on the fourth Saturday of each month from 8-10pm when the Earth’s Mo
+ on will be visible in Wheeling’s evening sky. Telescopes will be made a
+ vailable for viewing Earth’s Moon\, the planets Mars and Jupiter\, and 
+ brighter Deep Space Objects. If you have your own telescope bring it alon
+ g – the more the merrier. Meet at the Wheeling Walking Trail at Wheelin
+ g’s Waterfront just north of the Walter Reuther statue and just south o
+ f the “Wooden Swing”. In case of clouds\, amateur astronomers will st
+ ill be on hand to discuss and answer your astronomically related question
+ s. Sponsored by SMART-Center\, SMART Centre Market\, Near Earth Object Fo
+ undation\, Wheeling Parks and Recreation\, and a partnership grant with W
+ heeling National Heritage Corporation.\nSchedule note: One Day Only\nCate
+ gories: Educational\, Free Events\, Outdoors\nSource: https://wheelingcvb
+ .com/events/moon-river-starwatch/
+LOCATION:Wheeling Heritage Port\, 1201 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/moon-river-starwatch/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab7a92dc3f346a11ed50e26e325fb585@wheelingfeeling.github.io
+DTSTAMP:20261212T195857Z
+LAST-MODIFIED:20261212T195857Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261226T180000Z
+DTEND:20261226T200000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b85cea3afd0f2e42ccae36f9360c8d2e@wheelingfeeling.github.io
+DTSTAMP:20261205T184834Z
+LAST-MODIFIED:20261205T184834Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f559a4855304b714ba2538ec868f7659@wheelingfeeling.github.io
+DTSTAMP:20261128T181650Z
+LAST-MODIFIED:20261128T181650Z
+SUMMARY:Moon River StarWatch
+DTSTART:20261129T010000Z
+DTEND:20261129T030000Z
+DESCRIPTION:Moon River StarWatch! These family-friendly events will be he
+ ld on the fourth Saturday of each month from 8-10pm when the Earth’s Mo
+ on will be visible in Wheeling’s evening sky. Telescopes will be made a
+ vailable for viewing Earth’s Moon\, the planets Mars and Jupiter\, and 
+ brighter Deep Space Objects. If you have your own telescope bring it alon
+ g – the more the merrier. Meet at the Wheeling Walking Trail at Wheelin
+ g’s Waterfront just north of the Walter Reuther statue and just south o
+ f the “Wooden Swing”. In case of clouds\, amateur astronomers will st
+ ill be on hand to discuss and answer your astronomically related question
+ s. Sponsored by SMART-Center\, SMART Centre Market\, Near Earth Object Fo
+ undation\, Wheeling Parks and Recreation\, and a partnership grant with W
+ heeling National Heritage Corporation.\nSchedule note: Every Fourth Satur
+ day\nCategories: Educational\, Free Events\, Outdoors\nSource: https://wh
+ eelingcvb.com/events/moon-river-starwatch/
+LOCATION:Wheeling Heritage Port\, 1201 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/moon-river-starwatch/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3b05f588251cd754296d375be2eced5@wheelingfeeling.github.io
+DTSTAMP:20261128T181650Z
+LAST-MODIFIED:20261128T181650Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261128T180000Z
+DTEND:20261128T200000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e583692409d60195e67026d7b7d601c@wheelingfeeling.github.io
+DTSTAMP:20261121T173720Z
+LAST-MODIFIED:20261121T173720Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261121T180000Z
+DTEND:20261121T200000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f97c39a5659a1abd7e2a69d73804cf33@wheelingfeeling.github.io
+DTSTAMP:20261114T163752Z
+LAST-MODIFIED:20261114T163752Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261114T180000Z
+DTEND:20261114T200000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d049964b5888f48d96b16f760b7652a@wheelingfeeling.github.io
+DTSTAMP:20261107T163000Z
+LAST-MODIFIED:20261107T163000Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261107T180000Z
+DTEND:20261107T200000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21405ea2a5b618aa0e8edb27a8964afa@wheelingfeeling.github.io
+DTSTAMP:20261031T154610Z
+LAST-MODIFIED:20261031T154610Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261031T170000Z
+DTEND:20261031T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b7b48c4a530157ca16cf82a8b5520eb1@wheelingfeeling.github.io
+DTSTAMP:20261030T164306Z
+LAST-MODIFIED:20261030T164306Z
+SUMMARY:Fifth Friday Science Lecture Series: Data Centers\, A.I.\, Small 
+ Modular Nuclear Reactors\, and the Future of West Virginia
+DTSTART:20261030T220000Z
+DTEND:20261031T000000Z
+DESCRIPTION:Wheeling's SMART-Center presents the next installment of the 
+ Fifth Friday Science Lecture Series: Data Centers\, A.I.\, Small Modular 
+ Nuclear Reactors\, and the Future of West Virginia Please find an attache
+ d flier for the event. Presenters: Richard J. Pollack and Robert E. Stron
+ g Location: SMART Centre Market\, 1410 Main Street\, Wheeling\, West Virg
+ inia Date: October 30th\, 2026 Time: 6:00 PM to 7:00PM Contact Informatio
+ n: Libby Strong libby@smartcenter.org Contact Phone: 304 233-4667 Light r
+ efreshments will be served The event is Free and open to the public. This
+  family friendly event will be geared for middle school students to adult
+ s. Event Description: It is not too bold a statement to suggest that the 
+ very future fate of West Virginia lies within three seemingly unrelated t
+ echnology concepts: Data Centers\, AI\, and Small Modular Nuclear Reactor
+ s. Join Richard J. Pollack and Robert E. Strong for an open and frank dis
+ cussion / presentation of what Data Centers\, AI\, and Small Modular Nucl
+ ear Reactors (SMR’s) each offer to West Virginia in both positive and n
+ egative terms. Richard and Robert will outline the pros and cons of each 
+ with help and input from the audience. Then Richard and Robert will outli
+ ne how a merging of these three technologies will influence (for the good
+  or bad) every single aspect of West Virginia.\nSchedule note: One Day On
+ ly\nCategories: Educational\, Free Events\nSource: https://wheelingcvb.co
+ m/events/fifth-friday-science-lecture-series-data-centers-a-i-small-modul
+ ar-nuclear-reactors-and-the-future-of-west-virginia/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/fifth-friday-science-lecture-series-da
+ ta-centers-a-i-small-modular-nuclear-reactors-and-the-future-of-west-virg
+ inia/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f28d39ba636d9e02fd5c44d667a1f7fd@wheelingfeeling.github.io
+DTSTAMP:20261024T140202Z
+LAST-MODIFIED:20261024T140202Z
+SUMMARY:Moon River StarWatch
+DTSTART:20261025T000000Z
+DTEND:20261025T020000Z
+DESCRIPTION:Moon River StarWatch! These family-friendly events will be he
+ ld on the fourth Saturday of each month from 8-10pm when the Earth’s Mo
+ on will be visible in Wheeling’s evening sky. Telescopes will be made a
+ vailable for viewing Earth’s Moon\, the planets Mars and Jupiter\, and 
+ brighter Deep Space Objects. If you have your own telescope bring it alon
+ g – the more the merrier. Meet at the Wheeling Walking Trail at Wheelin
+ g’s Waterfront just north of the Walter Reuther statue and just south o
+ f the “Wooden Swing”. In case of clouds\, amateur astronomers will st
+ ill be on hand to discuss and answer your astronomically related question
+ s. Sponsored by SMART-Center\, SMART Centre Market\, Near Earth Object Fo
+ undation\, Wheeling Parks and Recreation\, and a partnership grant with W
+ heeling National Heritage Corporation.\nSchedule note: Every Fourth Satur
+ day\nCategories: Educational\, Free Events\, Outdoors\nSource: https://wh
+ eelingcvb.com/events/moon-river-starwatch/
+LOCATION:Wheeling Heritage Port\, 1201 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/moon-river-starwatch/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bf3b6e1fbe1c4fc848e3fdd6c5a8227b@wheelingfeeling.github.io
+DTSTAMP:20261024T140202Z
+LAST-MODIFIED:20261024T140202Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261024T170000Z
+DTEND:20261024T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3efa2cd489b016032c16ae09f2561449@wheelingfeeling.github.io
+DTSTAMP:20261017T134703Z
+LAST-MODIFIED:20261017T134703Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261017T170000Z
+DTEND:20261017T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0bb49d11325437528725afea775e773d@wheelingfeeling.github.io
+DTSTAMP:20261010T155337Z
+LAST-MODIFIED:20261010T155337Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261010T170000Z
+DTEND:20261010T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:65595d7fb709a5fb9bce7815c7e1cf5c@wheelingfeeling.github.io
+DTSTAMP:20261003T144515Z
+LAST-MODIFIED:20261003T144515Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261003T170000Z
+DTEND:20261003T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f93aac02a49d93324b820a5eeee97052@wheelingfeeling.github.io
+DTSTAMP:20260926T143252Z
+LAST-MODIFIED:20260926T143252Z
+SUMMARY:Moon River StarWatch
+DTSTART:20260927T000000Z
+DTEND:20260927T020000Z
+DESCRIPTION:Moon River StarWatch! These family-friendly events will be he
+ ld on the fourth Saturday of each month from 8-10pm when the Earth’s Mo
+ on will be visible in Wheeling’s evening sky. Telescopes will be made a
+ vailable for viewing Earth’s Moon\, the planets Mars and Jupiter\, and 
+ brighter Deep Space Objects. If you have your own telescope bring it alon
+ g – the more the merrier. Meet at the Wheeling Walking Trail at Wheelin
+ g’s Waterfront just north of the Walter Reuther statue and just south o
+ f the “Wooden Swing”. In case of clouds\, amateur astronomers will st
+ ill be on hand to discuss and answer your astronomically related question
+ s. Sponsored by SMART-Center\, SMART Centre Market\, Near Earth Object Fo
+ undation\, Wheeling Parks and Recreation\, and a partnership grant with W
+ heeling National Heritage Corporation.\nSchedule note: Every Fourth Satur
+ day\nCategories: Educational\, Free Events\, Outdoors\nSource: https://wh
+ eelingcvb.com/events/moon-river-starwatch/
+LOCATION:Wheeling Heritage Port\, 1201 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/moon-river-starwatch/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:79d0c8d5d6e3cb236ca1a983d287259e@wheelingfeeling.github.io
+DTSTAMP:20260926T143252Z
+LAST-MODIFIED:20260926T143252Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20260926T170000Z
+DTEND:20260926T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c67e2c7b840f9f0520be16d7e5bb7e3@wheelingfeeling.github.io
+DTSTAMP:20260919T135613Z
+LAST-MODIFIED:20260919T135613Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20260919T170000Z
+DTEND:20260919T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6ee6374610c8bef8b99a80ae25f1f5d@wheelingfeeling.github.io
+DTSTAMP:20260912T133751Z
+LAST-MODIFIED:20260912T133751Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20260912T170000Z
+DTEND:20260912T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f9eb7dd1d5794917d08921850de518d8@wheelingfeeling.github.io
+DTSTAMP:20260905T132805Z
+LAST-MODIFIED:20260905T132805Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20260905T170000Z
+DTEND:20260905T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:642f3ff712ffadd079b455fe95afb782@wheelingfeeling.github.io
+DTSTAMP:20260829T150631Z
+LAST-MODIFIED:20260829T150631Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20260829T170000Z
+DTEND:20260829T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f29df355cbb8608ee1a6ef1a8782b79c@wheelingfeeling.github.io
+DTSTAMP:20260822T104352Z
+LAST-MODIFIED:20260822T104352Z
+SUMMARY:Moon River StarWatch
+DTSTART:20260823T000000Z
+DTEND:20260823T020000Z
+DESCRIPTION:Moon River StarWatch! These family-friendly events will be he
+ ld on the fourth Saturday of each month from 8-10pm when the Earth’s Mo
+ on will be visible in Wheeling’s evening sky. Telescopes will be made a
+ vailable for viewing Earth’s Moon\, the planets Mars and Jupiter\, and 
+ brighter Deep Space Objects. If you have your own telescope bring it alon
+ g – the more the merrier. Meet at the Wheeling Walking Trail at Wheelin
+ g’s Waterfront just north of the Walter Reuther statue and just south o
+ f the “Wooden Swing”. In case of clouds\, amateur astronomers will st
+ ill be on hand to discuss and answer your astronomically related question
+ s. Sponsored by SMART-Center\, SMART Centre Market\, Near Earth Object Fo
+ undation\, Wheeling Parks and Recreation\, and a partnership grant with W
+ heeling National Heritage Corporation.\nSchedule note: Every Fourth Satur
+ day\nCategories: Educational\, Free Events\, Outdoors\nSource: https://wh
+ eelingcvb.com/events/moon-river-starwatch/
+LOCATION:Wheeling Heritage Port\, 1201 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/moon-river-starwatch/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d804b4df91ada919386970e28c78c997@wheelingfeeling.github.io
+DTSTAMP:20260822T104352Z
+LAST-MODIFIED:20260822T104352Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20260822T170000Z
+DTEND:20260822T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f88254e75304e0d2fba9f9199dc45ab7@wheelingfeeling.github.io
+DTSTAMP:20260815T104301Z
+LAST-MODIFIED:20260815T104301Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20260815T170000Z
+DTEND:20260815T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d02633c53053232e8beb8b240aec9a6b@wheelingfeeling.github.io
+DTSTAMP:20260808T105410Z
+LAST-MODIFIED:20260808T105410Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20260808T170000Z
+DTEND:20260808T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa7f82ccb6a7031e34149996ceda4feb@wheelingfeeling.github.io
+DTSTAMP:20260801T113617Z
+LAST-MODIFIED:20260801T113617Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20260801T170000Z
+DTEND:20260801T190000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
