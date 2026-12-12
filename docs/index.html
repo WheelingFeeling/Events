@@ -10,7 +10,19 @@ main{width:min(1120px,calc(100% - 36px));margin:28px auto 60px}
 .hero{min-height:390px;display:flex;align-items:flex-start;padding:clamp(22px,4vw,38px);background:url('./bridge-header.jpg') center bottom/cover no-repeat;border-bottom:7px solid var(--orange);margin-bottom:28px}
 .hero h1{display:inline-block;margin:0;padding:9px 16px 12px;background:rgba(18,58,89,.94);color:white;font:500 clamp(34px,6vw,58px)/1.05 Georgia,'Times New Roman',serif}
 .section-title{display:flex;align-items:baseline;gap:12px;margin:0 0 16px}.section-title h2{font:500 30px Georgia,serif;color:var(--navy);margin:0}.section-title span{font-size:14px;color:#625e57}
-footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#625e57;font-size:13px}</style>
+footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#625e57;font-size:13px}
+/* Header ribbon and working drop-down menu */
+.top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:5;background:#eee8dc;border-bottom:3px solid var(--orange);padding-left:18px;padding-right:max(18px,calc((100% - 1120px)/2))}
+.brand{display:block;overflow:hidden}
+.menu{position:relative}
+.menu-button{width:48px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:1px solid #c9c2b4;border-radius:3px;background:var(--paper);cursor:pointer}
+.menu-button span{display:block;width:23px;height:2px;background:var(--navy)}
+.menu-panel{display:none;position:absolute;right:0;top:52px;min-width:170px;padding:7px;background:var(--white);border:1px solid var(--line);box-shadow:0 8px 22px rgba(32,42,48,.18)}
+.menu.open .menu-panel{display:flex;flex-direction:column}
+.menu-panel a{display:block;padding:10px 12px;color:var(--navy);text-decoration:none;border-radius:2px}
+.menu-panel a:hover{background:#eee8dc}
+@media(max-width:600px){.top{padding-left:12px;padding-right:16px}}
+</style>
 </head>
 <body>
 <header class="top">
@@ -20,8 +32,6 @@ footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#
 <main>
 <section class="hero" role="img" aria-label="Historic Wheeling Suspension Bridge"><h1>Wheeling Events</h1></section>
 <section aria-label="Calendar subscriptions">
-<div class="section-title"><h2>Choose your calendars</h2><span>Follow one or more event buckets.</span></div>
-<p class="category-note">All Events includes every event, so choose it by itself. The other categories are separate buckets; you can subscribe to more than one without repeated events.</p>
 <div class="calendar-list">
 <article class="calendar-option"><h2>All Events</h2><p>Every event in the community calendar.</p><div class="calendar-actions" data-feed="all"></div></article>
 <article class="calendar-option"><h2>SMART Centre Market</h2><p>Events associated with SMART Centre Market, including River Watches.</p><div class="calendar-actions" data-feed="smart-centre-market"></div></article>
