@@ -7,7 +7,7 @@
 :root{--navy:#123a59;--orange:#e87832;--green:#4b8c53;--paper:#f6f3eb;--ink:#202a30;--line:#d8d3c7;--white:#fffefa}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
 a{color:var(--navy)}.top{height:86px;background:var(--white);border-bottom:4px solid var(--orange);display:flex;align-items:center;justify-content:space-between;padding:0 max(20px,calc((100% - 1120px)/2));position:relative;z-index:5}
-.brand{display:flex;align-items:center;width:min(290px,70vw);height:68px;color:var(--navy);text-decoration:none;flex:0 1 auto}.brand img{display:block;width:100%;height:100%;object-fit:fill}
+.brand{display:flex;align-items:center;width:min(290px,70vw);height:68px;color:var(--navy);text-decoration:none;flex:0 0 min(290px,70vw)}.brand img{display:block;width:100%;height:100%;object-fit:fill}
 .brand-mark{width:34px;height:34px;background:var(--navy);color:white;display:grid;place-items:center;border-radius:50%;font:700 19px Georgia,serif;border:3px solid var(--orange)}
 .menu{position:relative}.menu-button{width:46px;height:42px;background:transparent;border:1px solid var(--line);color:var(--navy);display:grid;place-content:center;gap:5px;cursor:pointer}
 .menu-button span{display:block;width:20px;height:2px;background:var(--navy)}
@@ -35,7 +35,7 @@ button{font:inherit;font-weight:700;padding:12px 18px;background:var(--orange);c
 #result{margin-top:16px}.feed-row{background:var(--white);border:1px solid var(--line);padding:13px 16px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:14px}.feed-row a{font-weight:700;margin-right:14px}.feed-row button{padding:8px 12px}
 details.help{margin-top:22px}details.help summary{cursor:pointer;font-weight:700;color:var(--navy)}
 footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#625e57;font-size:13px}
-@media(max-width:600px){.top{height:78px;padding-inline:16px}.brand{width:min(260px,70vw);height:62px}.hero{min-height:320px;background-position:center bottom}.calendar-list{grid-template-columns:1fr}.calendar-option{min-height:unset;padding:18px}.calendar-actions a{flex:1;min-width:120px}}
+@media(max-width:600px){.top{height:78px;padding-inline:16px}.brand{width:min(260px,70vw);height:62px;flex-basis:min(260px,70vw)}.hero{min-height:320px;background-position:center bottom}.calendar-list{grid-template-columns:1fr}.calendar-option{min-height:unset;padding:18px}.calendar-actions a{flex:1;min-width:120px}}
 </style>
 </head>
 <body>
