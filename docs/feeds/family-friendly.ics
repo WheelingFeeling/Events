@@ -9,60 +9,9 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 NAME:Family Friendly — All Ages
 X-WR-CALNAME:Family Friendly — All Ages
 BEGIN:VEVENT
-UID:0be6e3ef432fbaa44412aa6e869144cf@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
-SUMMARY:"A Fairy Tale Christmas Carol"
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261213
-DESCRIPTION:Everyone’s favorite classic holiday tale gets the fractured
-  fairy-tale treatment. All the famous fairy-tale characters take on all o
- f the memorable roles of Dicken’s A Christmas Carol. You’ll never kno
- w who will show up next as the Big Bad Wolf (as Ebenezer Scrooge) meets h
- is old business partner Jacob Midas (Marley)\, who could turn anything in
- to gold. Midas warns Big Bad that he’ll be visited by The Ghosts of Chr
- istmas Past\, Present\, and Future (played by Fairy Godmother\, Old King 
- Cole\, and the Queen of Hearts respectively) The ghosts make Scrooge real
- ize what a scoundrel he’s been to the Charming (or Chrachit) family inc
- luding Prince Phillip\, Cinderella and their kids\, Hansel\, Gretel\, and
-  Tabitha\, their Little Match Girl- and help him to remember what the Chr
- istmas spirit is all about. This fun-filled adaptation stays true to the 
- warmth and heart of the classic. Dates: December 4-6 and December 11-12 T
- imes: Showtimes are 7pm on Friday and 3pm on Saturday/Sunday Tickets Pric
- es: OI Member Adult $1`3 OI Member Child 13 and under: $10 NonMember Adul
- t: $15 NonMember Child 13 and under: $10 CLICK HERE FOR TICKETS OR CALL 3
- 04-242-7700\nCategories: Art\, Family Fun\, Holiday\, Theater\nSource: ht
- tps://wheelingcvb.com/events/a-fairy-tale-christmas-carol-2/
-LOCATION:Oglebay Institute's Towngate Theatre & Cinema\, 2118 Market Stre
- et\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/a-fairy-tale-christmas-carol-2/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1183ffb5dd8098df09b7257cdb445179@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
-SUMMARY:Festival of Sound
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:Wheeling Park High School hosts its beloved Festival of Sound
-  Dec. 11 & 12 at 7pm and Dec. 13 at 3pm. If you've never seen all three W
- PHS musical teams on stage together\, then this is where you want to be F
- riday through Sunday!\nCategories: Family Fun\, Holiday\, Music\nSource: 
- https://wheelingcvb.com/events/festival-of-sound/
-LOCATION:J.B. Chambers Performing Arts Center\, 1976 Park View Road\, Whe
- eling\, WV 26003
-URL:https://wheelingcvb.com/events/festival-of-sound/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cdf8b61aea3779dc826be133561e05d6@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Family Story Time
 DTSTART:20261212T160000Z
 DTEND:20261212T180000Z
@@ -80,25 +29,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:9c627bafb3ff135e289224426a71eefa@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261212T180000Z
-DTEND:20261212T200000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:51e32b04b1296c9386c9ed30b1b110b1@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Fun Labs
 DTSTART:20261214T230000Z
 DTEND:20261215T010000Z
@@ -117,8 +50,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b1e1ce8cb95dca09a4d3222beb175f52@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Mother Goose on the Loose
 DTSTART:20261214T153000Z
 DTEND:20261214T173000Z
@@ -140,8 +73,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b9e4fb7f7f1bc7f3e9a448a9ec43e862@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Teen Time
 DTSTART:20261215T230000Z
 DTEND:20261216T010000Z
@@ -156,8 +89,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a338703551e818d6426541d472e47ea1@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Toddler Tuesdays
 DTSTART:20261215T153000Z
 DTEND:20261215T173000Z
@@ -175,31 +108,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:e70cf65f2ecf239418aa7c95a4e0bf95@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
-SUMMARY:Music and Movement
-DTSTART:20261216T153000Z
-DTEND:20261216T173000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2cee861f5099b559ea5ca9b81ea9783e@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Cirque Dreams Holidaze
 DTSTART:20261218T003000Z
 DTEND:20261218T023000Z
@@ -236,8 +147,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4a91236d990535f98743bf02d8c0331f@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Toddler Thursdays
 DTSTART:20261217T230000Z
 DTEND:20261218T010000Z
@@ -257,8 +168,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ab21c2ee51882f5488cf3363542d0b93@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Game Night
 DTSTART:20261219T000000Z
 DTEND:20261219T030000Z
@@ -280,8 +191,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dea3ef7246e07ab314273331edea4faa@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Sensory Story Time
 DTSTART:20261218T153000Z
 DTEND:20261218T173000Z
@@ -302,8 +213,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:94186b7c7677b4cadd5ab0c583ca60f0@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Family Story Time
 DTSTART:20261219T160000Z
 DTEND:20261219T180000Z
@@ -321,25 +232,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:d422a68a30ad5defb6004712e5d6ab79@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261219T180000Z
-DTEND:20261219T200000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:9e66fa790c9d39e4825539f2be8d04ac@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Junior Graphic Novel Book Club
 DTSTART:20261221T230000Z
 DTEND:20261222T010000Z
@@ -358,8 +253,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ba5651a6c2650023df9a5986016d5fd0@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Mother Goose on the Loose
 DTSTART:20261221T153000Z
 DTEND:20261221T173000Z
@@ -381,8 +276,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:46d491af911048ad132f556a25d5589a@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Game Night
 DTSTART:20261222T220000Z
 DTEND:20261223T010000Z
@@ -408,8 +303,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:905a9950d8d09345cbd4f2e7b1a0af34@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Toddler Tuesdays
 DTSTART:20261222T153000Z
 DTEND:20261222T173000Z
@@ -427,31 +322,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:33bdba4f80e380bf0d7057d52a21abdb@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
-SUMMARY:Music and Movement
-DTSTART:20261223T153000Z
-DTEND:20261223T173000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:17ca0c8ec7de2669904eb17123dad793@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Family Story Time
 DTSTART:20261226T160000Z
 DTEND:20261226T180000Z
@@ -470,8 +343,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3addd803fdb3f2e42e4ef7dc23cef781@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Moon River StarWatch
 DTSTART:20261227T010000Z
 DTEND:20261227T030000Z
@@ -496,25 +369,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ab7a92dc3f346a11ed50e26e325fb585@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261226T180000Z
-DTEND:20261226T200000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:a7ec5cae90ab5808c1d0b82802096792@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Mother Goose on the Loose
 DTSTART:20261228T153000Z
 DTEND:20261228T173000Z
@@ -536,8 +393,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1bba883415d9d186998ff499e4702f87@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Toddler Tuesdays
 DTSTART:20261229T153000Z
 DTEND:20261229T173000Z
@@ -555,101 +412,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:02f205c75fb8d4414c82f53606b4a717@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
-SUMMARY:Music and Movement
-DTSTART:20261230T153000Z
-DTEND:20261230T173000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:76299ff000bd29be0d73875f5b6bfc41@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
-SUMMARY:Beech Bottom Old Time Music Variety Show
-DTSTART:20270116T233000Z
-DTEND:20270117T010000Z
-DESCRIPTION:Come out on January 16th for another exciting evening of old 
- time\, folk\, and bluegrass music! We are putting together a new list of 
- pickers\, plunkers\, singers\, and dancers. Our house band\, the Cornerst
- one Chicken Livers\, will deliver new songs and can provide backup banjo\
- , bass\, guitar\, and mandolin for solo artists. Non-musical acts\, such 
- as dancers\, storytellers or jokesters that fit our general theme will al
- so be considered. Preference will be given to family friendly acts that h
- ave an old time\, traditional\, Americana\, bluegrass\, blues\, or gospel
-  flavor. Acts that are accepted will be scheduled to perform live at the 
- event. AUDIENCE: Your $5.00 donation includes cold water and a cookie or 
- two. Free admission if you bring a plate of homemade cookies to share. Th
- e best entertainment value in the valley! Free admission for children age
-  12 and under. PERFORMERS: Contact Jim at beechbottomvarietyshow@gmail.co
- m before January 5th to see if you are a good fit for our show. FACEBOOK:
-  https://www.facebook.com/profile.php?id=61592145184804\nSchedule note: O
- ne Day Only\nCategories: Dance\, Family Fun\, Music\, Theater\nSource: ht
- tps://wheelingcvb.com/events/beech-bottom-old-time-music-variety-show/
-LOCATION:Cornerstone Christian Academy\, 300 High Street\, Beech Bottom\,
-  WV 26030
-URL:https://wheelingcvb.com/events/beech-bottom-old-time-music-variety-sh
- ow/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:43069665cc5945cead11851ce8565381@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
-SUMMARY:Oglebay Winterfest
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270201
-DESCRIPTION:Celebrate Winterfest at Oglebay in Wheeling\, WV\, with the P
- olar Plunge\, family activities\, live entertainment\, festive drinks\, a
- nd winter fun all weekend long. Polar Plunge Schenk Lake Dive into Ogleba
- y’s Schenk Lake to benefit Special Olympics WV. Donate $50 to participa
- te—pledge yourself or raise funds from others. Enjoy fun incentives bas
- ed on donations raised. Costumes are encouraged\, and don’t forget your
-  towel! Restrooms and changing facilities will be available. For details\
- , contact Special Olympics WV at 304-345-9310 or visit sowv.org. Winterfe
- st Party Pine Room Get ready for a night of live music\, laughter\, and h
- igh-energy fun! Event is free of charge and open to the public. Movie Nig
- ht Oglebay Lodge Join us at Oglebay Lodge for a cozy movie night featurin
- g “Timeless” by Warren Miller\, a documentary that explores the excit
- ement of winter sports\, featuring athletes from around the globe. Event 
- is free of charge and open to the public. Skiing & Snowboarding Winter Sp
- orts Complex Kick off the season with winter fun for all ages at our Wint
- er Sports Complex\, offering skiing\, snowboarding\, and scenic West Virg
- inia views. Winter sports activities weather dependent Ice Skating Wheeli
- ng Park Hit the ice at the newly renovated J.B. Chambers Memorial Ice Rin
- k at our sister park just a short drive away. Zoo Oglebay Zoo Journey int
- o a wild winter at Oglebay's acclaimed zoo. Visit indoor animals includin
- g red pandas\, lemurs\, and sloths—or venture outside to visit select a
- nimal inhabitants who love the winter. Outdoor exhibits open weather perm
- itting\nCategories: Family Fun\, Festivals\, Food And Wine\, Music\, Outd
- oors\, Shopping\, Sports\nSource: https://wheelingcvb.com/events/winterfe
- st/
-LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/winterfest/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:f30f398de8ece4c55f3f0cc59feef9c2@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:Professional Championship Bullriders
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270321
@@ -672,8 +437,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:414aa0ab97a5ce86c58010d0ea967666@wheelingfeeling.github.io
-DTSTAMP:20261212T203317Z
-LAST-MODIFIED:20261212T203317Z
+DTSTAMP:20261212T205512Z
+LAST-MODIFIED:20261212T205512Z
 SUMMARY:The Harlem Globetrotters Rivalry Tour
 DTSTART:20270325T230000Z
 DTEND:20270326T010000Z
@@ -738,28 +503,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e1bc99b685348fdf5567ba7cd5e4c32d@wheelingfeeling.github.io
-DTSTAMP:20261210T005704Z
-LAST-MODIFIED:20261210T005704Z
-SUMMARY:Music and Movement
-DTSTART:20261209T153000Z
-DTEND:20261209T173000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -856,38 +599,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a98dcc83c5666f5e396bf85ef66725b0@wheelingfeeling.github.io
-DTSTAMP:20261206T184532Z
-LAST-MODIFIED:20261206T184532Z
-SUMMARY:"A Fairy Tale Christmas Carol"
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:Event Details Everyone’s favorite classic holiday tale gets
-  the fractured fairy-tale treatment. All the famous fairy-tale characters
-  take on all of the memorable roles of Dicken’s A Christmas Carol. You
- ’ll never know who will show up next as the Big Bad Wolf (as Ebenezer S
- crooge) meets his old business partner Jacob Midas (Marley)\, who could t
- urn anything into gold. Midas warns Big Bad that he’ll be visited by Th
- e Ghosts of Christmas Past\, Present\, and Future (played by Fairy Godmot
- her\, Old King Cole\, and the Queen of Hearts respectively) The ghosts ma
- ke Scrooge realize what a scoundrel he’s been to the Charming (or Chrac
- hit) family including Prince Phillip\, Cinderella and their kids\, Hansel
- \, Gretel\, and Tabitha\, their Little Match Girl- and help him to rememb
- er what the Christmas spirit is all about. This fun-filled adaptation sta
- ys true to the warmth and heart of the classic. Dates: December 4-6 and D
- ecember 11-12 Times: Showtimes are 7pm on Friday and 3pm on Saturday/Sund
- ay Tickets Prices: OI Member Adult $1`3 OI Member Child 13 and under: $10
-  NonMember Adult: $15 NonMember Child 13 and under: $10 CLICK HERE FOR TI
- CKETS OR CALL 304-242-7700\nCategories: Art\, Family Fun\, Holiday\, Thea
- ter\nSource: https://wheelingcvb.com/events/a-fairy-tale-christmas-carol/
-LOCATION:Oglebay Institute's Towngate Theatre & Cinema\, 2118 Market Stre
- et\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/a-fairy-tale-christmas-carol/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:22316ef431e28fcc4751844c7a781b00@wheelingfeeling.github.io
 DTSTAMP:20261205T184834Z
 LAST-MODIFIED:20261205T184834Z
@@ -903,22 +614,6 @@ DESCRIPTION:Can't make it to our weekday activities? Families and childre
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/family-story-time-3/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b85cea3afd0f2e42ccae36f9360c8d2e@wheelingfeeling.github.io
-DTSTAMP:20261205T184834Z
-LAST-MODIFIED:20261205T184834Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261205T180000Z
-DTEND:20261205T200000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -985,28 +680,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:62421c2f96b2abce814bc4676133eb7b@wheelingfeeling.github.io
-DTSTAMP:20261202T080334Z
-LAST-MODIFIED:20261202T080334Z
-SUMMARY:Music and Movement
-DTSTART:20261202T153000Z
-DTEND:20261202T173000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1180,22 +853,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f3b05f588251cd754296d375be2eced5@wheelingfeeling.github.io
-DTSTAMP:20261128T181650Z
-LAST-MODIFIED:20261128T181650Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261128T180000Z
-DTEND:20261128T200000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:b4685a4525707de14bc70162568f4855@wheelingfeeling.github.io
 DTSTAMP:20261127T193040Z
 LAST-MODIFIED:20261127T193040Z
@@ -1234,28 +891,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:8b79512be9d60d39694dd93dfd3c2aec@wheelingfeeling.github.io
-DTSTAMP:20261125T195819Z
-LAST-MODIFIED:20261125T195819Z
-SUMMARY:Music and Movement
-DTSTART:20261125T153000Z
-DTEND:20261125T173000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1351,22 +986,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:3e583692409d60195e67026d7b7d601c@wheelingfeeling.github.io
-DTSTAMP:20261121T173720Z
-LAST-MODIFIED:20261121T173720Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261121T180000Z
-DTEND:20261121T200000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:41e53f19d4bb8320509b638c6cde1e49@wheelingfeeling.github.io
 DTSTAMP:20261120T183838Z
 LAST-MODIFIED:20261120T183838Z
@@ -1451,28 +1070,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:21c59f8460b58948570e86a6eb862e52@wheelingfeeling.github.io
-DTSTAMP:20261118T185258Z
-LAST-MODIFIED:20261118T185258Z
-SUMMARY:Music and Movement
-DTSTART:20261118T153000Z
-DTEND:20261118T173000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1601,22 +1198,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f97c39a5659a1abd7e2a69d73804cf33@wheelingfeeling.github.io
-DTSTAMP:20261114T163752Z
-LAST-MODIFIED:20261114T163752Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261114T180000Z
-DTEND:20261114T200000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:d488f43521e780705cf305033fff8871@wheelingfeeling.github.io
 DTSTAMP:20261113T175037Z
 LAST-MODIFIED:20261113T175037Z
@@ -1655,28 +1236,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7397d9222a7fd9da4b85d890a9c58e4a@wheelingfeeling.github.io
-DTSTAMP:20261111T175543Z
-LAST-MODIFIED:20261111T175543Z
-SUMMARY:Music and Movement
-DTSTART:20261111T153000Z
-DTEND:20261111T173000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1793,22 +1352,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:7d049964b5888f48d96b16f760b7652a@wheelingfeeling.github.io
-DTSTAMP:20261107T163000Z
-LAST-MODIFIED:20261107T163000Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261107T180000Z
-DTEND:20261107T200000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:3e060630370be7281c770ad5ddc5dd08@wheelingfeeling.github.io
 DTSTAMP:20261106T173223Z
 LAST-MODIFIED:20261106T173223Z
@@ -1870,28 +1413,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a9566c6c2f7286f6b3905680160a27d3@wheelingfeeling.github.io
-DTSTAMP:20261104T180313Z
-LAST-MODIFIED:20261104T180313Z
-SUMMARY:Music and Movement
-DTSTART:20261104T153000Z
-DTEND:20261104T173000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2019,60 +1540,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:21405ea2a5b618aa0e8edb27a8964afa@wheelingfeeling.github.io
-DTSTAMP:20261031T154610Z
-LAST-MODIFIED:20261031T154610Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261031T170000Z
-DTEND:20261031T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b7b48c4a530157ca16cf82a8b5520eb1@wheelingfeeling.github.io
-DTSTAMP:20261030T164306Z
-LAST-MODIFIED:20261030T164306Z
-SUMMARY:Fifth Friday Science Lecture Series: Data Centers\, A.I.\, Small 
- Modular Nuclear Reactors\, and the Future of West Virginia
-DTSTART:20261030T220000Z
-DTEND:20261031T000000Z
-DESCRIPTION:Wheeling's SMART-Center presents the next installment of the 
- Fifth Friday Science Lecture Series: Data Centers\, A.I.\, Small Modular 
- Nuclear Reactors\, and the Future of West Virginia Please find an attache
- d flier for the event. Presenters: Richard J. Pollack and Robert E. Stron
- g Location: SMART Centre Market\, 1410 Main Street\, Wheeling\, West Virg
- inia Date: October 30th\, 2026 Time: 6:00 PM to 7:00PM Contact Informatio
- n: Libby Strong libby@smartcenter.org Contact Phone: 304 233-4667 Light r
- efreshments will be served The event is Free and open to the public. This
-  family friendly event will be geared for middle school students to adult
- s. Event Description: It is not too bold a statement to suggest that the 
- very future fate of West Virginia lies within three seemingly unrelated t
- echnology concepts: Data Centers\, AI\, and Small Modular Nuclear Reactor
- s. Join Richard J. Pollack and Robert E. Strong for an open and frank dis
- cussion / presentation of what Data Centers\, AI\, and Small Modular Nucl
- ear Reactors (SMR’s) each offer to West Virginia in both positive and n
- egative terms. Richard and Robert will outline the pros and cons of each 
- with help and input from the audience. Then Richard and Robert will outli
- ne how a merging of these three technologies will influence (for the good
-  or bad) every single aspect of West Virginia.\nSchedule note: One Day On
- ly\nCategories: Educational\, Free Events\nSource: https://wheelingcvb.co
- m/events/fifth-friday-science-lecture-series-data-centers-a-i-small-modul
- ar-nuclear-reactors-and-the-future-of-west-virginia/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/fifth-friday-science-lecture-series-da
- ta-centers-a-i-small-modular-nuclear-reactors-and-the-future-of-west-virg
- inia/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:5d9e9311ddb303ff1c54fc5b42eaee17@wheelingfeeling.github.io
 DTSTAMP:20261030T164306Z
 LAST-MODIFIED:20261030T164306Z
@@ -2173,28 +1640,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:309c5e174ecd6a64690247ce47301239@wheelingfeeling.github.io
-DTSTAMP:20261028T164207Z
-LAST-MODIFIED:20261028T164207Z
-SUMMARY:Music and Movement
-DTSTART:20261028T143000Z
-DTEND:20261028T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2383,22 +1828,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bf3b6e1fbe1c4fc848e3fdd6c5a8227b@wheelingfeeling.github.io
-DTSTAMP:20261024T140202Z
-LAST-MODIFIED:20261024T140202Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261024T170000Z
-DTEND:20261024T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:bb45e04a6f39bfbb3732bf9fbdec3f68@wheelingfeeling.github.io
 DTSTAMP:20261023T151033Z
 LAST-MODIFIED:20261023T151033Z
@@ -2437,28 +1866,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:92a69044d6a0ee7212cadf94e0f5a7c1@wheelingfeeling.github.io
-DTSTAMP:20261021T152009Z
-LAST-MODIFIED:20261021T152009Z
-SUMMARY:Music and Movement
-DTSTART:20261021T143000Z
-DTEND:20261021T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2580,37 +1987,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:efd696cb2fc09ea22ad51ad41b88b01f@wheelingfeeling.github.io
-DTSTAMP:20261017T134703Z
-LAST-MODIFIED:20261017T134703Z
-SUMMARY:Beech Bottom Old Time Music Variety Show
-DTSTART:20261017T223000Z
-DTEND:20261018T000000Z
-DESCRIPTION:Come out on October 17th for another exciting evening of old 
- time\, folk\, and bluegrass music! We are putting together a new list of 
- pickers\, plunkers\, singers\, and dancers. Our house band\, the Cornerst
- one Chicken Livers\, will deliver new songs and can provide backup banjo\
- , bass\, guitar\, and mandolin for solo artists. Non-musical acts\, such 
- as dancers\, storytellers or jokesters that fit our general theme will al
- so be considered. Preference will be given to family friendly acts that h
- ave an old time country\, traditional\, Americana\, bluegrass\, blues\, o
- r gospel flavor. Acts that are accepted will be scheduled to perform live
-  at the event. AUDIENCE: Your $5.00 donation admission includes cold wate
- r\, hot coffee\, and a cookie or two. The best entertainment value in the
-  valley! Free admission for children age 12 and under. PERFORMERS: Contac
- t Jim at beechbottomvarietyshow@gmail.com before October 12th to see if y
- ou are a good fit for our show.\nSchedule note: One Day Only\nCategories:
-  Dance\, Family Fun\, Music\, Theater\nSource: https://wheelingcvb.com/ev
- ents/beech-bottom-old-time-music-variety-show/
-LOCATION:Cornerstone Christian Academy\, 300 High Street\, Beech Bottom\,
-  WV 26030
-URL:https://wheelingcvb.com/events/beech-bottom-old-time-music-variety-sh
- ow/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:f1ab8f19e82bea75f68f62a9a836682c@wheelingfeeling.github.io
 DTSTAMP:20261017T134703Z
 LAST-MODIFIED:20261017T134703Z
@@ -2626,22 +2002,6 @@ DESCRIPTION:Can't make it to our weekday activities? Families and childre
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/family-story-time-3/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3efa2cd489b016032c16ae09f2561449@wheelingfeeling.github.io
-DTSTAMP:20261017T134703Z
-LAST-MODIFIED:20261017T134703Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261017T170000Z
-DTEND:20261017T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2709,28 +2069,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:32dfdeff1c4d5e7f22e593216adb23a6@wheelingfeeling.github.io
-DTSTAMP:20261014T151233Z
-LAST-MODIFIED:20261014T151233Z
-SUMMARY:Music and Movement
-DTSTART:20261014T143000Z
-DTEND:20261014T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2864,26 +2202,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:82023f1fbca3b7f45cda970ac482de83@wheelingfeeling.github.io
-DTSTAMP:20261011T162034Z
-LAST-MODIFIED:20261011T162034Z
-SUMMARY:Resurrection Island Tattoo Convention
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261012
-DESCRIPTION:The Ohio Valley's Premier 6th Annual Tattoo Convention Oct 9\
- ,10\,11th 2026 - all ages welcome! Held at the Highlands Sports Complex i
- n Wheeling\, WV. Where Legends are made!! Lets goooooooo!!! Live bands\, 
- entertainment\, and tattoo competition all weekend long!\nCategories: Art
- \nSource: https://wheelingcvb.com/events/resurrection-island-tattoo-conve
- ntion/
-LOCATION:Highlands Sports Complex\, 225 McCormick Way\, Triadelphia\, WV 
- 26059
-URL:https://wheelingcvb.com/events/resurrection-island-tattoo-convention/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ae9fc3007922ae9775570f4421e4fbe8@wheelingfeeling.github.io
 DTSTAMP:20261010T155337Z
 LAST-MODIFIED:20261010T155337Z
@@ -2914,30 +2232,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:e7c167587e8b3fb793c1f529d513b2a1@wheelingfeeling.github.io
-DTSTAMP:20261010T155337Z
-LAST-MODIFIED:20261010T155337Z
-SUMMARY:Eats and Beats Festival
-DTSTART:20261010T170000Z
-DTEND:20261011T010000Z
-DESCRIPTION:Eats and Beats Festival Saturday\, October 10\, 2026 | 1pm–
- 9pm | The Parking Lot | Free Admission and Activities for All Ages! Join 
- us for Wheeling Island’s third annual Eats and Beats Festival including
-  live entertainment\, carnival rides\, games\, food trucks and live racin
- g! Guests 21 and older can take advantage of earn & get festival promotio
- ns\, special hotel discounts and casino offers. Interested in becoming a 
- vendor? Email wheelingmarketing@delawarenorth.com to find out more!\nSche
- dule note: One Day Only\nCategories: Family Fun\, Festivals\, Food And Wi
- ne\, Free Events\, Music\, Outdoors\nSource: https://wheelingcvb.com/even
- ts/3rd-annual-eats-and-beats-festival/
-LOCATION:Wheeling Island Hotel-Casino-Racetrack Parking Lot\, 1 South Sto
- ne Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/3rd-annual-eats-and-beats-festival/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:77bb65dbe099fa666943fcdabb705c36@wheelingfeeling.github.io
 DTSTAMP:20261010T155337Z
 LAST-MODIFIED:20261010T155337Z
@@ -2953,22 +2247,6 @@ DESCRIPTION:Can't make it to our weekday activities? Families and childre
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/family-story-time-3/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:0bb49d11325437528725afea775e773d@wheelingfeeling.github.io
-DTSTAMP:20261010T155337Z
-LAST-MODIFIED:20261010T155337Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261010T170000Z
-DTEND:20261010T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3041,54 +2319,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:633f1c1161b0dec82f59a96bf6e801eb@wheelingfeeling.github.io
-DTSTAMP:20261007T172706Z
-LAST-MODIFIED:20261007T172706Z
-SUMMARY:Broadway on Main Street: "The Music Man"
-DTSTART:20261007T233000Z
-DTEND:20261008T013000Z
-DESCRIPTION:There's trouble in River City when a fast-talking salesman ge
- ts his heart stolen by the town librarian. Meredith Willson's six-time\, 
- Tony Award-winning musical comedy The Music Man follows fast-talking trav
- eling salesman\, Harold Hill\, as he cons the people of River City\, Iowa
- \, into buying instruments and uniforms for a boys' band that he vows to 
- organize — this\, despite the fact he doesn't know a trombone from a tr
- eble clef. His plans to skip town with the cash are foiled when he falls 
- for Marian\, the librarian\, who transforms him into a respectable citize
- n by curtain's fall. Featuring songs such as "Seventy-Six Trombones\," "T
- rouble\," "Til There Was You\," "Pickalittle" and "Gary\, Indiana\," The 
- Music Man is a family-friendly story to be shared with every generation.\
- nSchedule note: One Day Only\nCategories: Capitol Theatre\, Theater\nSour
- ce: https://wheelingcvb.com/events/broadway-on-main-street-the-music-man/
-LOCATION:Capitol Theatre\, 1015 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/broadway-on-main-street-the-music-man/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:45155ec60b8c14da40d19b6f3e462d66@wheelingfeeling.github.io
-DTSTAMP:20261007T172706Z
-LAST-MODIFIED:20261007T172706Z
-SUMMARY:Music and Movement
-DTSTART:20261007T143000Z
-DTEND:20261007T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:59a92b249ca156153d353959b1b06f45@wheelingfeeling.github.io
 DTSTAMP:20261006T165037Z
 LAST-MODIFIED:20261006T165037Z
@@ -3142,27 +2372,6 @@ DESCRIPTION:Young Adult Book Club - On the first Tuesday of each month\,
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/young-adult-book-club/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:6dcb3232c6da67f1fcf59f2a8cb27766@wheelingfeeling.github.io
-DTSTAMP:20261004T152434Z
-LAST-MODIFIED:20261004T152434Z
-SUMMARY:Oglebayfest
-DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20261005
-DESCRIPTION:Celebrate community spirit at the 49th annual Oglebayfest. En
- joy artisan markets\, delicious local foods\, fun contests\, a parade\, f
- ireworks\, and more. Our own unique version of Oktoberfest\, this special
-  event celebrates our local community\, and the historic legacy of our ic
- onic park resort here in scenic Wheeling\, West Virginia. Oglebayfest is 
- presented by WVU Medicine.\nCategories: Art\, Family Fun\, Festivals\, Fo
- od And Wine\, Music\, Outdoors\, Parade\, Shopping\nSource: https://wheel
- ingcvb.com/events/oglebayfest/
-LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/oglebayfest/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3232,22 +2441,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:65595d7fb709a5fb9bce7815c7e1cf5c@wheelingfeeling.github.io
-DTSTAMP:20261003T144515Z
-LAST-MODIFIED:20261003T144515Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261003T170000Z
-DTEND:20261003T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:fb10fd29caa76e95b48e3c3935602bfe@wheelingfeeling.github.io
 DTSTAMP:20261002T161736Z
 LAST-MODIFIED:20261002T161736Z
@@ -3309,66 +2502,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:847e45627fcbe02cfd59f915e2289fe7@wheelingfeeling.github.io
-DTSTAMP:20260930T162625Z
-LAST-MODIFIED:20260930T162625Z
-SUMMARY:Music and Movement
-DTSTART:20260930T143000Z
-DTEND:20260930T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:90f57f73b1e444d97dd61f203c13a134@wheelingfeeling.github.io
-DTSTAMP:20260930T162625Z
-LAST-MODIFIED:20260930T162625Z
-SUMMARY:Singalong Broadway
-DTSTART:20260930T233000Z
-DTEND:20261001T013000Z
-DESCRIPTION:Calling all musical theatre lovers\, shower singers and showt
- une fanatics! This is your moment to shine. SINGALONG BROADWAY is a high-
- octane love letter to Broadway musicals that will have audiences singing 
- along to Broadway's greatest tracks at an all-out Broadway themed party. 
- For every musical novice to the Broadway expert - all ages and any musica
- l experrience will enjoy this full-blown\, high-energy Broadway party whe
- re you are the star. Join us and prepare to sing your heart out to iconic
-  showstoppers from all of your favorite Broadway musicals! The entire sho
- w will be hosted by a male and a female host who will actively engage wit
- h the audience from on stage and in the audience. The entire night will b
- e interspersed with Medleys\, Solos\, Broadway themed games\, Comedy and 
- lots of audience participation. This isn't just a singalong — it's a Br
- oadway takeover! Belt out songs like Defying Gravity\, Seasons of Love\, 
- One Day More\, and You Can't Stop the Beat with a theater full of fans ju
- st like you. This evening will\, of course\, be a fun interactive singali
- ng\, but it will also allow for a group of people to come together and re
- joice in our love of all things Broadway. Singalong Broadway is a show fo
- r people to outwardly and unapologetically love musicals\, belt out their
-  favorite tunes and most importantly\, be themselves. So\, grab your frie
- nds\, dress up as your favorite Broadway characters\, and get ready for a
- n unforgettable night of music\, laughter\, and maybe even some surprises
- . This is your chance to live out your Broadway dreams\, don't throw away
-  your shot!\nSchedule note: One Day Only\nCategories: Capitol Theatre\, M
- usic\, Theater\nSource: https://wheelingcvb.com/events/singalong-broadway
- /
-LOCATION:Capitol Theatre\, 1015 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/singalong-broadway/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3464,22 +2597,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:79d0c8d5d6e3cb236ca1a983d287259e@wheelingfeeling.github.io
-DTSTAMP:20260926T143252Z
-LAST-MODIFIED:20260926T143252Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20260926T170000Z
-DTEND:20260926T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:5289f6648379125a5edee687f1f6ee7e@wheelingfeeling.github.io
 DTSTAMP:20260926T143252Z
 LAST-MODIFIED:20260926T143252Z
@@ -3537,28 +2654,6 @@ DESCRIPTION:Join us for Sensory Story Time! Children will enjoy books\, s
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/preschool-story-time/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:77efb481a50de3b8270d05ea80453d0a@wheelingfeeling.github.io
-DTSTAMP:20260923T150441Z
-LAST-MODIFIED:20260923T150441Z
-SUMMARY:Music and Movement
-DTSTART:20260923T143000Z
-DTEND:20260923T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3699,42 +2794,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:c0b66d782a5d3308f68b18b39ba604cd@wheelingfeeling.github.io
-DTSTAMP:20260919T135613Z
-LAST-MODIFIED:20260919T135613Z
-SUMMARY:Food Truck Festival
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
-DESCRIPTION:Join us at Levenson Shelter for Oglebay’s annual Food Truck
-  Festival in Wheeling\, WV. Savor mouth-watering eats from the area’s b
- est food trucks\, enjoy live music from popular regional bands\, sip seas
- onal brews in our outdoor beer garden\, and explore unique activities for
-  little ones.\nSchedule note: One Day Only\nCategories: Family Fun\, Food
-  And Wine\, Music\, Outdoors\nSource: https://wheelingcvb.com/events/food
- -truck-festival/
-LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/food-truck-festival/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7c67e2c7b840f9f0520be16d7e5bb7e3@wheelingfeeling.github.io
-DTSTAMP:20260919T135613Z
-LAST-MODIFIED:20260919T135613Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20260919T170000Z
-DTEND:20260919T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:048e15598f41b7aefd3e6b8ad0d3d28a@wheelingfeeling.github.io
 DTSTAMP:20260919T135613Z
 LAST-MODIFIED:20260919T135613Z
@@ -3841,28 +2900,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e5aeed7287f328deb36237127034bd49@wheelingfeeling.github.io
-DTSTAMP:20260916T150049Z
-LAST-MODIFIED:20260916T150049Z
-SUMMARY:Music and Movement
-DTSTART:20260916T143000Z
-DTEND:20260916T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3986,45 +3023,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:d6ee6374610c8bef8b99a80ae25f1f5d@wheelingfeeling.github.io
-DTSTAMP:20260912T133751Z
-LAST-MODIFIED:20260912T133751Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20260912T170000Z
-DTEND:20260912T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d7d47183d19fe3ef5908fbe5f9db68ab@wheelingfeeling.github.io
-DTSTAMP:20260912T133751Z
-LAST-MODIFIED:20260912T133751Z
-SUMMARY:WCDS Saturday Series
-DTSTART:20260912T133000Z
-DTEND:20260912T150000Z
-DESCRIPTION:WCDS Saturday Series | September 12th 9:30–11 AM | Wheeling
-  Country Day School\, 8 Park Road Join local artist Jes Arnold of CardArt
- ByJes for a morning of creating\, exploring\, and getting a little messy!
-  Participants will try earth-friendly seed papermaking using recycled pap
- er and create watercolor paintings inspired by nature. FREE thanks to the
-  generous support of the Elizabeth Stifel Kline Foundation. Please bring 
- two towels per participant and come dressed to say YES to the mess! Regis
- tration is required and spots are limited. Register: https://tinyurl.com/
- sphp4atw\nSchedule note: One Day Only\nCategories: Art\, Educational\, Fa
- mily Fun\nSource: https://wheelingcvb.com/events/wcds-saturday-series/
-LOCATION:Wheeling Country Day School\, 8 Park Road\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/wcds-saturday-series/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:536f7489d5a5a8e054dec144d63a4995@wheelingfeeling.github.io
 DTSTAMP:20260912T133751Z
 LAST-MODIFIED:20260912T133751Z
@@ -4082,28 +3080,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:0019d170a54af1dce25f5209e71aabb3@wheelingfeeling.github.io
-DTSTAMP:20260909T143909Z
-LAST-MODIFIED:20260909T143909Z
-SUMMARY:Music and Movement
-DTSTART:20260909T143000Z
-DTEND:20260909T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4173,24 +3149,6 @@ DESCRIPTION:Join us for Toddler Tuesdays! Toddlers and young children wil
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-tuesdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dd215e2a9e94a20bb0b2946dd306eac1@wheelingfeeling.github.io
-DTSTAMP:20260907T155409Z
-LAST-MODIFIED:20260907T155409Z
-SUMMARY:Labor Day Celebration
-DTSTART;VALUE=DATE:20260904
-DTEND;VALUE=DATE:20260908
-DESCRIPTION:Celebrate Labor Day weekend at Oglebay with live entertainmen
- t\, inflatables\, a foam party\, Revolutionary War reenactments\, a woodc
- arvers show\, and a fireworks finale to remember.\nCategories: Family Fun
- \, Festivals\, Food And Wine\, Holiday\, Music\, Outdoors\nSource: https:
- //wheelingcvb.com/events/labor-day-celebration/
-LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/labor-day-celebration/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4278,25 +3236,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:02412c969d49f77f0e4b959062ab872c@wheelingfeeling.github.io
-DTSTAMP:20260906T134303Z
-LAST-MODIFIED:20260906T134303Z
-SUMMARY:Sunday Funday Concert Series
-DTSTART:20260906T230000Z
-DTEND:20260907T010000Z
-DESCRIPTION:Enjoy free Sunday night concerts at Oglebay with live music\,
-  kids’ activities\, concessions\, and an ice cream sundae bar. Music st
- arts at 7 PM in the amphitheater through Labor Day\, sponsored by Elizabe
- th Stifel Kline Foundation and Expand Energy.\nSchedule note: One Day Onl
- y\nCategories: Family Fun\, Food And Wine\, Free Events\, Music\, Outdoor
- s\nSource: https://wheelingcvb.com/events/sunday-funday-concert-series/
-LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sunday-funday-concert-series/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:628d2b0c7f97b449586624cefa87c04d@wheelingfeeling.github.io
 DTSTAMP:20260905T132805Z
 LAST-MODIFIED:20260905T132805Z
@@ -4317,22 +3256,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f9eb7dd1d5794917d08921850de518d8@wheelingfeeling.github.io
-DTSTAMP:20260905T132805Z
-LAST-MODIFIED:20260905T132805Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20260905T170000Z
-DTEND:20260905T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ccffb742f882b864515639f88ae3ae66@wheelingfeeling.github.io
 DTSTAMP:20260905T132805Z
 LAST-MODIFIED:20260905T132805Z
@@ -4347,25 +3270,6 @@ DESCRIPTION:Buy fresh\, buy local and keep your food dollars in the Ohio
 LOCATION:St. Michael's Parish Church Parking Lot\, 1225 National Road\, W
  heeling\, WV 26003
 URL:https://wheelingcvb.com/events/wheeling-farmers-market/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f5ae9f1a3c8b505716654787dbe2b184@wheelingfeeling.github.io
-DTSTAMP:20260904T142404Z
-LAST-MODIFIED:20260904T142404Z
-SUMMARY:FunFest Fridays
-DTSTART:20260904T230000Z
-DTEND:20260905T010000Z
-DESCRIPTION:Celebrate summer every Friday with live music\, food\, a beer
-  garden\, inflatables\, face painting\, and wristbands for all-day park f
- un. Starts at 7 PM. Sponsored by Belmont Savings Bank. Live Music Food Te
- nts Beer Garden Inflatables Face Painting\nSchedule note: One Day Only\nC
- ategories: Family Fun\, Food And Wine\, Music\, Outdoors\nSource: https:/
- /wheelingcvb.com/events/funfest-fridays-2/
-LOCATION:Wheeling Park\, 1801 National Road\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/funfest-fridays-2/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4437,28 +3341,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b88da33a16b9fb369d69dca15acbf324@wheelingfeeling.github.io
-DTSTAMP:20260902T143235Z
-LAST-MODIFIED:20260902T143235Z
-SUMMARY:Music and Movement
-DTSTART:20260902T143000Z
-DTEND:20260902T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:b5814b1a0f0dea9e9a123ac418ddc9f1@wheelingfeeling.github.io
 DTSTAMP:20260902T143235Z
 LAST-MODIFIED:20260902T143235Z
@@ -4476,25 +3358,6 @@ DESCRIPTION:Join us for Story Time with Mr. B! Join Mr. B for fun\, engag
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/musical-puppet-show/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:9941a28be37839d3eac5b160d964b1f4@wheelingfeeling.github.io
-DTSTAMP:20260901T145707Z
-LAST-MODIFIED:20260901T145707Z
-SUMMARY:FunFest Fridays
-DTSTART:20260807T230000Z
-DTEND:20260808T010000Z
-DESCRIPTION:Celebrate summer every Friday with live music\, food\, a beer
-  garden\, inflatables\, face painting\, and wristbands for all-day park f
- un. Starts at 7 PM. Sponsored by Belmont Savings Bank. Live Music Food Te
- nts Beer Garden Inflatables Face Painting\nCategories: Family Fun\, Food 
- And Wine\, Music\, Outdoors\nSource: https://wheelingcvb.com/events/funfe
- st-fridays-2/
-LOCATION:Wheeling Park\, 1801 National Road\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/funfest-fridays-2/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4581,25 +3444,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:1c879455b21886e88f722ee9afb5bafa@wheelingfeeling.github.io
-DTSTAMP:20260830T145313Z
-LAST-MODIFIED:20260830T145313Z
-SUMMARY:Sunday Funday Concert Series
-DTSTART:20260830T230000Z
-DTEND:20260831T010000Z
-DESCRIPTION:Enjoy free Sunday night concerts at Oglebay with live music\,
-  kids’ activities\, concessions\, and an ice cream sundae bar. Music st
- arts at 7 PM in the amphitheater through Labor Day\, sponsored by Elizabe
- th Stifel Kline Foundation and Expand Energy.\nSchedule note: Every Sunda
- y\nCategories: Family Fun\, Food And Wine\, Free Events\, Music\, Outdoor
- s\nSource: https://wheelingcvb.com/events/sunday-funday-concert-series/
-LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sunday-funday-concert-series/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:a206a402b2ca37b952d092cab946616b@wheelingfeeling.github.io
 DTSTAMP:20260829T150631Z
 LAST-MODIFIED:20260829T150631Z
@@ -4615,22 +3459,6 @@ DESCRIPTION:Can't make it to our weekday activities? Families and childre
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/family-story-time-3/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:642f3ff712ffadd079b455fe95afb782@wheelingfeeling.github.io
-DTSTAMP:20260829T150631Z
-LAST-MODIFIED:20260829T150631Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20260829T170000Z
-DTEND:20260829T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4693,28 +3521,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c3dc8bb38b75b6c28339c060942295b0@wheelingfeeling.github.io
-DTSTAMP:20260826T105349Z
-LAST-MODIFIED:20260826T105349Z
-SUMMARY:Music and Movement
-DTSTART:20260826T143000Z
-DTEND:20260826T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4814,25 +3620,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:d91dce38aac244e77c0e667d548f921f@wheelingfeeling.github.io
-DTSTAMP:20260825T105302Z
-LAST-MODIFIED:20260825T105302Z
-SUMMARY:Warwood Farmers Market
-DTSTART:20260825T200000Z
-DTEND:20260825T230000Z
-DESCRIPTION:Creating a stronger\, healthier community - both physicially 
- and in civics - by becoming a weekly consumer destination for locally gro
- wn foods and artisans.Summer market located at Garden Park in Warwood.\nS
- chedule note: Every Tuesday\nCategories: Agricultural\, Family Fun\, Free
-  Events\, Outdoors\, Shopping\nSource: https://wheelingcvb.com/events/war
- wood-farmers-market/
-LOCATION:Warwood Garden Park\, 1501 Warwood Avenue\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/warwood-farmers-market/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:794fc2000f4bbad439ca0cd02aef9965@wheelingfeeling.github.io
 DTSTAMP:20260824T105619Z
 LAST-MODIFIED:20260824T105619Z
@@ -4851,25 +3638,6 @@ DESCRIPTION:Mother Goose on the Loose programs are 30 minute early litera
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/mother-goose-on-the-loose/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ee2270046a7857b60cb806a1c5d61a52@wheelingfeeling.github.io
-DTSTAMP:20260823T104411Z
-LAST-MODIFIED:20260823T104411Z
-SUMMARY:Sunday Funday Concert Series
-DTSTART:20260823T230000Z
-DTEND:20260824T010000Z
-DESCRIPTION:Enjoy free Sunday night concerts at Oglebay with live music\,
-  kids’ activities\, concessions\, and an ice cream sundae bar. Music st
- arts at 7 PM in the amphitheater through Labor Day\, sponsored by Elizabe
- th Stifel Kline Foundation and Expand Energy.\nSchedule note: Every Sunda
- y\nCategories: Family Fun\, Food And Wine\, Free Events\, Music\, Outdoor
- s\nSource: https://wheelingcvb.com/events/sunday-funday-concert-series/
-LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sunday-funday-concert-series/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4917,52 +3685,6 @@ DESCRIPTION:Moon River StarWatch! These family-friendly events will be he
  eelingcvb.com/events/moon-river-starwatch/
 LOCATION:Wheeling Heritage Port\, 1201 Water Street\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/moon-river-starwatch/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:84ac0c57b366d06144df845dd549808e@wheelingfeeling.github.io
-DTSTAMP:20260822T104352Z
-LAST-MODIFIED:20260822T104352Z
-SUMMARY:Old Time Music Variety Show
-DTSTART:20260822T223000Z
-DTEND:20260823T000000Z
-DESCRIPTION:It’s an informal gathering of musicians\, singers\, dancers
- \, storytellers\, jokesters\, and\, of course - an audience of people who
-  enjoy such things! Cornerstone Christian Academy in Beech Bottom\, WV\, 
- is letting us use their beautiful\, newly refinished gymnasium. We will h
- ave a sound system and refreshments. This is our first event\, so come pr
- epared for anything! Non-musical acts\, such as storytelling or comedy sk
- etches that fit our general theme will also be considered. All acts must 
- be family friendly. Preference will be given to acts that have an old tim
- e country\, traditional\, Americana\, bluegrass\, blues\, or gospel flavo
- r. No karaoke or pre-recorded music. Acts that are accepted will be sched
- uled to perform live at the event. $5.00 donation admission. Free admissi
- on for children age 12 and under. Proceeds benefit Cornerstone Christian 
- Academy. Email beechbottomvarietyshow@gmail.com before August 15th if you
-  would like to perform a song or two for the show.\nSchedule note: One Da
- y Only\nCategories: Art\, Comedy\, Dance\, Family Fun\, Music\, Theater\n
- Source: https://wheelingcvb.com/events/old-time-music-variety-show/
-LOCATION:Cornerstone Christian Academy\, 300 High Street\, Beech Bottom\,
-  WV 26030
-URL:https://wheelingcvb.com/events/old-time-music-variety-show/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d804b4df91ada919386970e28c78c997@wheelingfeeling.github.io
-DTSTAMP:20260822T104352Z
-LAST-MODIFIED:20260822T104352Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20260822T170000Z
-DTEND:20260822T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5081,28 +3803,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:3ef327c36a496fd2bae746e123dba498@wheelingfeeling.github.io
-DTSTAMP:20260819T104903Z
-LAST-MODIFIED:20260819T104903Z
-SUMMARY:Music and Movement
-DTSTART:20260819T143000Z
-DTEND:20260819T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:a3796ababb2b3c760c5ebba815f7afd8@wheelingfeeling.github.io
 DTSTAMP:20260819T104903Z
 LAST-MODIFIED:20260819T104903Z
@@ -5161,25 +3861,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4ef363ef9b7f013b4fe3fbb52058ff24@wheelingfeeling.github.io
-DTSTAMP:20260818T104935Z
-LAST-MODIFIED:20260818T104935Z
-SUMMARY:Warwood Farmers Market
-DTSTART:20260818T200000Z
-DTEND:20260818T230000Z
-DESCRIPTION:Creating a stronger\, healthier community - both physicially 
- and in civics - by becoming a weekly consumer destination for locally gro
- wn foods and artisans.Summer market located at Garden Park in Warwood.\nS
- chedule note: Every Tuesday\nCategories: Agricultural\, Family Fun\, Free
-  Events\, Outdoors\, Shopping\nSource: https://wheelingcvb.com/events/war
- wood-farmers-market/
-LOCATION:Warwood Garden Park\, 1501 Warwood Avenue\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/warwood-farmers-market/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:312aa6d98e756c6686e00b624c7d91ea@wheelingfeeling.github.io
 DTSTAMP:20260817T105050Z
 LAST-MODIFIED:20260817T105050Z
@@ -5223,25 +3904,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b6fdc68f1d3709c719a14e7b3222c53e@wheelingfeeling.github.io
-DTSTAMP:20260816T104328Z
-LAST-MODIFIED:20260816T104328Z
-SUMMARY:Sunday Funday Concert Series
-DTSTART:20260816T230000Z
-DTEND:20260817T010000Z
-DESCRIPTION:Enjoy free Sunday night concerts at Oglebay with live music\,
-  kids’ activities\, concessions\, and an ice cream sundae bar. Music st
- arts at 7 PM in the amphitheater through Labor Day\, sponsored by Elizabe
- th Stifel Kline Foundation and Expand Energy.\nSchedule note: Every Sunda
- y\nCategories: Family Fun\, Food And Wine\, Free Events\, Music\, Outdoor
- s\nSource: https://wheelingcvb.com/events/sunday-funday-concert-series/
-LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sunday-funday-concert-series/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:370d5588df660330d37456626653e075@wheelingfeeling.github.io
 DTSTAMP:20260815T104301Z
 LAST-MODIFIED:20260815T104301Z
@@ -5257,22 +3919,6 @@ DESCRIPTION:Can't make it to our weekday activities? Families and childre
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/family-story-time-3/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f88254e75304e0d2fba9f9199dc45ab7@wheelingfeeling.github.io
-DTSTAMP:20260815T104301Z
-LAST-MODIFIED:20260815T104301Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20260815T170000Z
-DTEND:20260815T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5442,28 +4088,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:578ba2f9f1386f813226c30e8c4508b7@wheelingfeeling.github.io
-DTSTAMP:20260812T111207Z
-LAST-MODIFIED:20260812T111207Z
-SUMMARY:Music and Movement
-DTSTART:20260812T143000Z
-DTEND:20260812T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:41b91f71f98bd769d4a0cc2865a60711@wheelingfeeling.github.io
 DTSTAMP:20260812T111207Z
 LAST-MODIFIED:20260812T111207Z
@@ -5533,25 +4157,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ab8cda528070842c29cd7acf77956580@wheelingfeeling.github.io
-DTSTAMP:20260811T110746Z
-LAST-MODIFIED:20260811T110746Z
-SUMMARY:Warwood Farmers Market
-DTSTART:20260811T200000Z
-DTEND:20260811T230000Z
-DESCRIPTION:Creating a stronger\, healthier community - both physicially 
- and in civics - by becoming a weekly consumer destination for locally gro
- wn foods and artisans.Summer market located at Garden Park in Warwood.\nS
- chedule note: Every Tuesday\nCategories: Agricultural\, Family Fun\, Free
-  Events\, Outdoors\, Shopping\nSource: https://wheelingcvb.com/events/war
- wood-farmers-market/
-LOCATION:Warwood Garden Park\, 1501 Warwood Avenue\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/warwood-farmers-market/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:1be204150a4f510f28763d12e0d27eb5@wheelingfeeling.github.io
 DTSTAMP:20260810T112806Z
 LAST-MODIFIED:20260810T112806Z
@@ -5596,75 +4201,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:06e3254aec8affa195501f395855deac@wheelingfeeling.github.io
-DTSTAMP:20260809T105525Z
-LAST-MODIFIED:20260809T105525Z
-SUMMARY:"Guys and Dolls"
-DTSTART;VALUE=DATE:20260806
-DTEND;VALUE=DATE:20260810
-DESCRIPTION:Parcel Players presents the Tony Award Winning Guys and Dolls
-  on August 6th-9th at Towngate Theatre. Guys and Dolls\, with a book by A
- be Burrow and Jo Swerling\, musica and lyrics by Frank Loesser\, is a cla
- ssic musical comedy set in mythical New York City\, based on Damon Runyon
- ’s stories about gamblers and “mission dolls”. It premiered on Broa
- dway in 1950\, winning the Tony Award for Best Musical\, and features ico
- nic characters like Sky Masterson\, Sarah Brown\, Nathan Detroit\, and Mi
- ss Adelaide\, alongside famous songs like “Luck be a Lady” and “Sit
-  Down\, You’re Rockin’ the Boat”. The show is celebrated for its hu
- mor\, memorable score\, and enduring popularity\, leading to numerous rev
- ivals and a famous 1955 film adaptation. Directed by Erin Bond Tickets ar
- e $17.50 and showtimes August 6-8 are at 7pm with a 3pm matinee on Sunday
- \, August 9. GET TICKETS HERE or call 304-242-7700\nCategories: Family Fu
- n\, Music\, Theater\nSource: https://wheelingcvb.com/events/guys-and-doll
- s/
-LOCATION:Oglebay Institute's Towngate Theatre & Cinema\, 2118 Market Stre
- et\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/guys-and-dolls/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:9bc684374da326947578f7cdb7848f1b@wheelingfeeling.github.io
-DTSTAMP:20260809T105525Z
-LAST-MODIFIED:20260809T105525Z
-SUMMARY:Lebanese Festival
-DTSTART:20260809T150000Z
-DTEND:20260809T220000Z
-DESCRIPTION:Mark your calendar! The 93rd Annual Lebanese Festival\, hoste
- d by Our Lady of Lebanon Church in Wheeling WV\, will be held on Sunday\,
-  August 9th from 11:00am - 6:00pm at Oglebay Park's Levenson Shelter. The
-  outdoor mass begins at 10:00am. See you at the 2026 LEBANESE FESTIVAL!\n
- Schedule note: One Day Only\nCategories: Family Fun\, Festivals\, Food An
- d Wine\, Free Events\, Music\, Outdoors\nSource: https://wheelingcvb.com/
- events/lebanese-festival/
-LOCATION:Oglebay Park Resort - Levenson Shelter\, 465 Lodge Drive\, Wheel
- ing\, WV 26003
-URL:https://wheelingcvb.com/events/lebanese-festival/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:536d30f98b502ea9e1256bd37df65890@wheelingfeeling.github.io
-DTSTAMP:20260809T105525Z
-LAST-MODIFIED:20260809T105525Z
-SUMMARY:Sunday Funday Concert Series
-DTSTART:20260809T230000Z
-DTEND:20260810T010000Z
-DESCRIPTION:Enjoy free Sunday night concerts at Oglebay with live music\,
-  kids’ activities\, concessions\, and an ice cream sundae bar. Music st
- arts at 7 PM in the amphitheater through Labor Day\, sponsored by Elizabe
- th Stifel Kline Foundation and Expand Energy.\nSchedule note: Every Sunda
- y\nCategories: Family Fun\, Food And Wine\, Free Events\, Music\, Outdoor
- s\nSource: https://wheelingcvb.com/events/sunday-funday-concert-series/
-LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sunday-funday-concert-series/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:a379a6e772e9a7c49d97ae305b170ac1@wheelingfeeling.github.io
 DTSTAMP:20260808T105410Z
 LAST-MODIFIED:20260808T105410Z
@@ -5680,22 +4216,6 @@ DESCRIPTION:Can't make it to our weekday activities? Families and childre
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/family-story-time-3/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d02633c53053232e8beb8b240aec9a6b@wheelingfeeling.github.io
-DTSTAMP:20260808T105410Z
-LAST-MODIFIED:20260808T105410Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20260808T170000Z
-DTEND:20260808T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5779,32 +4299,6 @@ DESCRIPTION:Join us for Sensory Story Time! Children will enjoy books\, s
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/preschool-story-time/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20b946aeb1d5eff4974c1b1a57531acf@wheelingfeeling.github.io
-DTSTAMP:20260807T111028Z
-LAST-MODIFIED:20260807T111028Z
-SUMMARY:Summer of Wonder: Scale Craft
-DTSTART:20260807T170000Z
-DTEND:20260807T190000Z
-DESCRIPTION:Scale‑Craft Fridays • 1 pm Create a keepsake using natura
- lly shed snake skin and preserved butterfly wing scales. $8 per person Su
- mmer at the Schrader Environmental Education Center is all about curiosit
- y\, creativity\, and connection with the natural world. Whether you’re 
- exploring the forest\, meeting live animals\, or crafting something beaut
- iful from upcycled materials\, Summer of Wonder 2026 offers hands‑on ex
- periences for all ages — no pre‑registration required. Unless otherwi
- se noted\, programs are $5 per person and free for OI members or Oglebay 
- Park guests with activity cards. Space is limited and offered on a first
- ‑come\, first‑served basis.\nSchedule note: One Day Only\nCategories:
-  Art\, Educational\, Family Fun\nSource: https://wheelingcvb.com/events/s
- ummer-of-wonder-scale-craft-2/
-LOCATION:Oglebay Institute's Schrader Environmental Education Center\, 46
- 5 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/summer-of-wonder-scale-craft-2/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5953,28 +4447,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:e2823ed3133dc9dcbf84fb31d4110916@wheelingfeeling.github.io
-DTSTAMP:20260805T121944Z
-LAST-MODIFIED:20260805T121944Z
-SUMMARY:Music and Movement
-DTSTART:20260805T143000Z
-DTEND:20260805T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:3ae3188d42a03521093c90d9458ed809@wheelingfeeling.github.io
 DTSTAMP:20260805T121944Z
 LAST-MODIFIED:20260805T121944Z
@@ -6094,37 +4566,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a127121add674ac09a7b369f5319188a@wheelingfeeling.github.io
-DTSTAMP:20260804T122110Z
-LAST-MODIFIED:20260804T122110Z
-SUMMARY:Summer of Wonder: Upcycled!
-DTSTART:20260804T170000Z
-DTEND:20260804T190000Z
-DESCRIPTION:Upcycled! Tuesdays • 1 pm Turn “trash” into treasure wi
- th a new hands‑on craft each week. Learn how everyday items can be tran
- sformed into something beautiful and useful. June: 2 – T‑Shirt Bags 
- 👕\; 9 – Lanterns 🏮\; 16 – Popsicle Stick Kazoos 🍧\; 23 – M
- ug Bird Feeders ☕🐦 July: 7 – Eating Utensil Creatures 🍴\; 14 
- – Plastic Bag Crafts 🛍️\; 21 – Crayon Painting 🖍️\; 28 – 
- Jar‑Lid Sunflowers 🌻 August: 4 – Marble Snails & Acorns 🐌🌰 S
- ummer at the Schrader Environmental Education Center is all about curiosi
- ty\, creativity\, and connection with the natural world. Whether you’re
-  exploring the forest\, meeting live animals\, or crafting something beau
- tiful from upcycled materials\, Summer of Wonder 2026 offers hands‑on e
- xperiences for all ages — no pre‑registration required. Unless otherw
- ise noted\, programs are $5 per person and free for OI members or Oglebay
-  Park guests with activity cards. Space is limited and offered on a first
- ‑come\, first‑served basis.\nSchedule note: One Day Only\nCategories:
-  Art\, Educational\, Family Fun\nSource: https://wheelingcvb.com/events/s
- ummer-of-wonder-upcycled/
-LOCATION:Oglebay Institute's Schrader Environmental Education Center\, 46
- 5 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/summer-of-wonder-upcycled/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:6e491ae616beca123a5eee526bd04662@wheelingfeeling.github.io
 DTSTAMP:20260804T122110Z
 LAST-MODIFIED:20260804T122110Z
@@ -6145,25 +4586,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:9f0f6c690ce4155bfaa0ebfe2c0418e9@wheelingfeeling.github.io
-DTSTAMP:20260804T122110Z
-LAST-MODIFIED:20260804T122110Z
-SUMMARY:Warwood Farmers Market
-DTSTART:20260804T200000Z
-DTEND:20260804T230000Z
-DESCRIPTION:Creating a stronger\, healthier community - both physicially 
- and in civics - by becoming a weekly consumer destination for locally gro
- wn foods and artisans.Summer market located at Garden Park in Warwood.\nS
- chedule note: Every Tuesday\nCategories: Agricultural\, Family Fun\, Free
-  Events\, Outdoors\, Shopping\nSource: https://wheelingcvb.com/events/war
- wood-farmers-market/
-LOCATION:Warwood Garden Park\, 1501 Warwood Avenue\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/warwood-farmers-market/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:d2f368165c9e01345bb08d19ca7972e5@wheelingfeeling.github.io
 DTSTAMP:20260804T122110Z
 LAST-MODIFIED:20260804T122110Z
@@ -6178,25 +4600,6 @@ DESCRIPTION:Young Adult Book Club - On the first Tuesday of each month\,
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/young-adult-book-club/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b553bbfc6338b8ef06de1afc190e4b8e@wheelingfeeling.github.io
-DTSTAMP:20260803T132144Z
-LAST-MODIFIED:20260803T132144Z
-SUMMARY:FunFest Fridays
-DTSTART:20260710T230000Z
-DTEND:20260711T010000Z
-DESCRIPTION:Celebrate summer every Friday with live music\, food\, a beer
-  garden\, inflatables\, face painting\, and wristbands for all-day park f
- un. Starts at 7 PM. Sponsored by Belmont Savings Bank. Live Music Food Te
- nts Beer Garden Inflatables Face Painting\nCategories: Family Fun\, Food 
- And Wine\, Music\, Outdoors\nSource: https://wheelingcvb.com/events/funfe
- st-fridays-2/
-LOCATION:Wheeling Park\, 1801 National Road\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/funfest-fridays-2/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6246,51 +4649,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:140a1b41625b687d286edcd512d5946e@wheelingfeeling.github.io
-DTSTAMP:20260803T132144Z
-LAST-MODIFIED:20260803T132144Z
-SUMMARY:Summer of Wonder: Sand Art
-DTSTART:20260803T150000Z
-DTEND:20260803T170000Z
-DESCRIPTION:Sand Art Mondays • 11 am Create your own colorful sand‑ar
- t masterpiece using locally upcycled glass sand. Supplies are limited —
-  arrive early! Summer at the Schrader Environmental Education Center is a
- ll about curiosity\, creativity\, and connection with the natural world. 
- Whether you’re exploring the forest\, meeting live animals\, or craftin
- g something beautiful from upcycled materials\, Summer of Wonder 2026 off
- ers hands‑on experiences for all ages — no pre‑registration require
- d. Unless otherwise noted\, programs are $5 per person and free for OI me
- mbers or Oglebay Park guests with activity cards. Space is limited and of
- fered on a first‑come\, first‑served basis.\nSchedule note: Every Mon
- day\nCategories: Art\, Educational\, Family Fun\nSource: https://wheeling
- cvb.com/events/summer-of-wonder-sand-art/
-LOCATION:Oglebay Institute's Schrader Environmental Education Center\, 46
- 5 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/summer-of-wonder-sand-art/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ccb3c411411990b9349869cb4886d040@wheelingfeeling.github.io
-DTSTAMP:20260802T113702Z
-LAST-MODIFIED:20260802T113702Z
-SUMMARY:Sunday Funday Concert Series
-DTSTART:20260802T230000Z
-DTEND:20260803T010000Z
-DESCRIPTION:Enjoy free Sunday night concerts at Oglebay with live music\,
-  kids’ activities\, concessions\, and an ice cream sundae bar. Music st
- arts at 7 PM in the amphitheater through Labor Day\, sponsored by Elizabe
- th Stifel Kline Foundation and Expand Energy.\nSchedule note: Every Sunda
- y\nCategories: Family Fun\, Food And Wine\, Free Events\, Music\, Outdoor
- s\nSource: https://wheelingcvb.com/events/sunday-funday-concert-series/
-LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sunday-funday-concert-series/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:c3249608c92354e23e9be00ad93494b0@wheelingfeeling.github.io
 DTSTAMP:20260801T113617Z
 LAST-MODIFIED:20260801T113617Z
@@ -6311,48 +4669,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:aa7f82ccb6a7031e34149996ceda4feb@wheelingfeeling.github.io
-DTSTAMP:20260801T113617Z
-LAST-MODIFIED:20260801T113617Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20260801T170000Z
-DTEND:20260801T190000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:01e63c1e5e66e27a28e5cf35e6155b75@wheelingfeeling.github.io
-DTSTAMP:20260801T113617Z
-LAST-MODIFIED:20260801T113617Z
-SUMMARY:Snackable Stories: Kids Summer Reading & Cooking Series
-DTSTART:20260801T150000Z
-DTEND:20260801T160000Z
-DESCRIPTION:Looking for a Saturday morning activity that’s both educati
- onal and delicious? Join us for our new event series\, Snackable Stories\
- , at the Public Market! What to expect? Kids will have the opportunity to
-  work with James from our kitchen to prepare their own meal. Then while e
- njoying their culinary creation\, they will hear a story that perfectly m
- atches the food. Each month will have a different book and food theme. Ma
- y 2 - Dragons Love Tacos (Build Your Own Taco) June 6 - Cloudy With A Cha
- nce Of Meatballs (Spaghetti & Meatballs) July 4 - Lady Pancake & Sir Fren
- ch Toast (French Toast & Pancakes) August 1 - The Very Hungry Caterpillar
-  (Snacks with Cheese) Tickets available online or in store - $10 per kid 
- (includes 1 guardian)\nSchedule note: One Day Only\nCategories: Education
- al\, Family Fun\, Food And Wine\nSource: https://wheelingcvb.com/events/s
- nackable-stories-kids-summer-reading-cooking-series/
-URL:https://wheelingcvb.com/events/snackable-stories-kids-summer-reading-
- cooking-series/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:92469ccd8062017caa7a9e933da1d5f4@wheelingfeeling.github.io
 DTSTAMP:20260801T113617Z
 LAST-MODIFIED:20260801T113617Z
@@ -6366,29 +4682,6 @@ DESCRIPTION:Explore your favorite community vehicles and meet the drivers
 LOCATION:Highlands Sports Complex\, 225 McCormick Way\, Triadelphia\, WV 
  26059
 URL:https://wheelingcvb.com/events/touch-a-truck/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7c8b188d03b30d25ed74053a2cf81a2b@wheelingfeeling.github.io
-DTSTAMP:20260801T113617Z
-LAST-MODIFIED:20260801T113617Z
-SUMMARY:Wheeling Arts & Cultural Commission Arts Festival
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260802
-DESCRIPTION:Join us for our annual Wheeling Arts Festival on Saturday\, A
- ugust 1st\, 2026 at Wheeling Park from 11am-8pm! This year\, we will host
-  more artist and community vendors than ever\, who will bring a unique va
- riety of artistic pieces to you all in one place! We will provide enterta
- inment with not one\, but TWO\, stages featuring some of the most talente
- d musicians from right here in the Ohio Valley and region!\nSchedule note
- : One Day Only\nCategories: Art\, Family Fun\, Festivals\, Food And Wine\
- , Free Events\, Music\, Outdoors\, Shopping\nSource: https://wheelingcvb.
- com/events/wheeling-arts-cultural-commission-arts-festival/
-LOCATION:Wheeling Park\, 1801 National Road\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/wheeling-arts-cultural-commission-arts
- -festival/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6503,32 +4796,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:e2c31f07482aabf4da3f16a0a3de8fab@wheelingfeeling.github.io
-DTSTAMP:20260727T145626Z
-LAST-MODIFIED:20260727T145626Z
-SUMMARY:Summer of Wonder: Sand Art
-DTSTART:20260727T150000Z
-DTEND:20260727T170000Z
-DESCRIPTION:Sand Art Mondays • 11 am Create your own colorful sand‑ar
- t masterpiece using locally upcycled glass sand. Supplies are limited —
-  arrive early! Summer at the Schrader Environmental Education Center is a
- ll about curiosity\, creativity\, and connection with the natural world. 
- Whether you’re exploring the forest\, meeting live animals\, or craftin
- g something beautiful from upcycled materials\, Summer of Wonder 2026 off
- ers hands‑on experiences for all ages — no pre‑registration require
- d. Unless otherwise noted\, programs are $5 per person and free for OI me
- mbers or Oglebay Park guests with activity cards. Space is limited and of
- fered on a first‑come\, first‑served basis.\nSchedule note: Every Mon
- day\nCategories: Art\, Educational\, Family Fun\nSource: https://wheeling
- cvb.com/events/summer-of-wonder-sand-art/
-LOCATION:Oglebay Institute's Schrader Environmental Education Center\, 46
- 5 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/summer-of-wonder-sand-art/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ac4282a1154859c369f8fb70392308e0@wheelingfeeling.github.io
 DTSTAMP:20260727T145626Z
 LAST-MODIFIED:20260727T145626Z
@@ -6597,37 +4864,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:56bb5f54b8c7ddccfe8c91095516f9f8@wheelingfeeling.github.io
-DTSTAMP:20260727T145626Z
-LAST-MODIFIED:20260727T145626Z
-SUMMARY:Summer of Wonder: Upcycled!
-DTSTART:20260728T170000Z
-DTEND:20260728T190000Z
-DESCRIPTION:Upcycled! Tuesdays • 1 pm Turn “trash” into treasure wi
- th a new hands‑on craft each week. Learn how everyday items can be tran
- sformed into something beautiful and useful. June: 2 – T‑Shirt Bags 
- 👕\; 9 – Lanterns 🏮\; 16 – Popsicle Stick Kazoos 🍧\; 23 – M
- ug Bird Feeders ☕🐦 July: 7 – Eating Utensil Creatures 🍴\; 14 
- – Plastic Bag Crafts 🛍️\; 21 – Crayon Painting 🖍️\; 28 – 
- Jar‑Lid Sunflowers 🌻 August: 4 – Marble Snails & Acorns 🐌🌰 S
- ummer at the Schrader Environmental Education Center is all about curiosi
- ty\, creativity\, and connection with the natural world. Whether you’re
-  exploring the forest\, meeting live animals\, or crafting something beau
- tiful from upcycled materials\, Summer of Wonder 2026 offers hands‑on e
- xperiences for all ages — no pre‑registration required. Unless otherw
- ise noted\, programs are $5 per person and free for OI members or Oglebay
-  Park guests with activity cards. Space is limited and offered on a first
- ‑come\, first‑served basis.\nSchedule note: Every Tuesday\nCategories
- : Art\, Educational\, Family Fun\nSource: https://wheelingcvb.com/events/
- summer-of-wonder-upcycled/
-LOCATION:Oglebay Institute's Schrader Environmental Education Center\, 46
- 5 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/summer-of-wonder-upcycled/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:61f18d31c1fba8e625aea880f7a07770@wheelingfeeling.github.io
 DTSTAMP:20260727T145626Z
 LAST-MODIFIED:20260727T145626Z
@@ -6648,25 +4884,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:5c91126ff05c8ebc71c4cc18c849fc1c@wheelingfeeling.github.io
-DTSTAMP:20260727T145626Z
-LAST-MODIFIED:20260727T145626Z
-SUMMARY:Warwood Farmers Market
-DTSTART:20260728T200000Z
-DTEND:20260728T230000Z
-DESCRIPTION:Creating a stronger\, healthier community - both physicially 
- and in civics - by becoming a weekly consumer destination for locally gro
- wn foods and artisans.Summer market located at Garden Park in Warwood.\nS
- chedule note: Every Tuesday\nCategories: Agricultural\, Family Fun\, Free
-  Events\, Outdoors\, Shopping\nSource: https://wheelingcvb.com/events/war
- wood-farmers-market/
-LOCATION:Warwood Garden Park\, 1501 Warwood Avenue\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/warwood-farmers-market/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:de9ebc24b2d84da748fa268840dcaea3@wheelingfeeling.github.io
 DTSTAMP:20260727T145626Z
 LAST-MODIFIED:20260727T145626Z
@@ -6680,28 +4897,6 @@ DESCRIPTION:Our FREE Summer Movies 2026 lineup is here! Join us on Tuesda
   Wednesday\nCategories: Family Fun\, Free Events\nSource: https://wheelin
  gcvb.com/events/free-summer-movie-series-2/
 URL:https://wheelingcvb.com/events/free-summer-movie-series-2/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f61b07d200092dceab933cdea3853fd3@wheelingfeeling.github.io
-DTSTAMP:20260727T145626Z
-LAST-MODIFIED:20260727T145626Z
-SUMMARY:Music and Movement
-DTSTART:20260729T143000Z
-DTEND:20260729T163000Z
-DESCRIPTION:Join us for children's Music and Movement classes! Studies sh
- ow that music and movement are imperative for cognitive and physical deve
- lopment. This 30-minute music and movement class will explore song tales\
- , action songs\, circle games\, beat-motion activities\, and more. Design
- ed for children ages 2 and up\, and their caregivers. These programs take
-  place on Wednesdays at 10:30 AM in our Auditorium.\nSchedule note: Every
-  Wednesday\nCategories: Educational\, Family Fun\, Free Events\, Music\nS
- ource: https://wheelingcvb.com/events/music-and-movement/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/music-and-movement/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -6946,32 +5141,6 @@ DESCRIPTION:Join us for Sensory Story Time! Children will enjoy books\, s
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/preschool-story-time/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:806461f4e5245928dbf679c045c92aed@wheelingfeeling.github.io
-DTSTAMP:20260727T145626Z
-LAST-MODIFIED:20260727T145626Z
-SUMMARY:Summer of Wonder: Scale Craft
-DTSTART:20260731T170000Z
-DTEND:20260731T190000Z
-DESCRIPTION:Scale‑Craft Fridays • 1 pm Create a keepsake using natura
- lly shed snake skin and preserved butterfly wing scales. $8 per person Su
- mmer at the Schrader Environmental Education Center is all about curiosit
- y\, creativity\, and connection with the natural world. Whether you’re 
- exploring the forest\, meeting live animals\, or crafting something beaut
- iful from upcycled materials\, Summer of Wonder 2026 offers hands‑on ex
- periences for all ages — no pre‑registration required. Unless otherwi
- se noted\, programs are $5 per person and free for OI members or Oglebay 
- Park guests with activity cards. Space is limited and offered on a first
- ‑come\, first‑served basis.\nSchedule note: Every Friday\nCategories:
-  Art\, Educational\, Family Fun\nSource: https://wheelingcvb.com/events/s
- ummer-of-wonder-scale-craft-2/
-LOCATION:Oglebay Institute's Schrader Environmental Education Center\, 46
- 5 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/summer-of-wonder-scale-craft-2/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
