@@ -1,0 +1,22 @@
+/* Android subscription setup, shared by the home dialog and FAQ. */
+#android-setup-dialog{width:min(620px,calc(100% - 28px));max-height:calc(100dvh - 32px);overflow:auto;border:1px solid #c9c2b4;border-top:5px solid var(--green);padding:20px 24px 24px;background:var(--paper);color:var(--ink)}
+#android-setup-dialog::backdrop{background:rgba(16,36,49,.6)}
+.setup-close{display:flex;justify-content:flex-end;margin:0 0 4px}
+.setup-close button{background:transparent;border:1px solid var(--line);padding:6px 12px;color:var(--navy);font:inherit;cursor:pointer}
+.android-setup h2{font:500 30px/1.15 Georgia,"Times New Roman",serif;color:var(--navy);margin:8px 0 14px}
+.android-setup p{margin:12px 0}
+.android-setup ol{padding-left:24px}
+.android-setup li{margin:12px 0}
+.setup-actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 12px}
+.setup-actions a,.android-setup button[data-copy-feed]{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:2px solid var(--navy);border-radius:3px;background:var(--navy);color:#fff;text-decoration:none;font:700 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;cursor:pointer}
+.setup-actions a[data-chrome-open]{background:var(--orange);border-color:var(--orange);color:#17232b}
+.android-setup .setup-hint{font-size:14px;color:#565d5e}
+.setup-fallback{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+.setup-fallback summary{font-weight:700;cursor:pointer;color:var(--navy)}
+.android-setup .setup-label{display:block;margin:12px 0 5px;font-weight:600}
+.android-setup input,.android-setup select{display:block;width:100%;min-height:44px;margin:0 0 12px;padding:9px 10px;background:var(--white);border:1px solid #a8a295;border-radius:2px;color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.android-setup input{font-size:14px}
+.android-setup .setup-status{min-height:1.4em;font-size:14px}
+.android-setup :focus-visible,.setup-close button:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.android-setup [hidden]{display:none!important}
+@media(max-width:600px){#android-setup-dialog{padding:16px 18px}.setup-actions a{width:100%}}

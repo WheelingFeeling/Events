@@ -23,6 +23,8 @@ footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#
 .menu-panel a:hover{background:#eee8dc}
 @media(max-width:600px){.top{padding-left:12px;padding-right:16px}}
 </style>
+<link rel="stylesheet" href="./android-subscription.css?v=20261212-android1">
+<script src="./android-subscription.js?v=20261212-android1" defer></script>
 </head>
 <body>
 <header class="top">
@@ -33,28 +35,47 @@ footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#
 <section class="hero" role="img" aria-label="Historic Wheeling Suspension Bridge"></section>
 <section aria-label="Calendar subscriptions">
 <div class="calendar-list">
-<article class="calendar-option"><h2>All Events</h2><p>Every event in the community calendar.</p><div class="calendar-actions" data-feed="all"></div></article>
-<article class="calendar-option"><h2>SMART Centre Market</h2><p>Events associated with SMART Centre Market, including River Watches.</p><div class="calendar-actions" data-feed="smart-centre-market"></div></article>
-<article class="calendar-option"><h2>Wheeling Nailers</h2><p>Wheeling Nailers games.</p><div class="calendar-actions" data-feed="nailers"></div></article>
-<article class="calendar-option"><h2>Family Friendly · All Ages</h2><p>Events specifically identified as family-friendly or all ages.</p><div class="calendar-actions" data-feed="family-friendly"></div></article>
-<article class="calendar-option"><h2>Nightlife &amp; Evening Events</h2><p>Evening social events. This label is not an age rating.</p><div class="calendar-actions" data-feed="nightlife"></div></article>
-<article class="calendar-option"><h2>Arts &amp; Live Entertainment</h2><p>Arts, music, theatre, comedy, and live performances.</p><div class="calendar-actions" data-feed="arts-live"></div></article>
-<article class="calendar-option"><h2>Shopping &amp; Markets</h2><p>Craft shows, holiday markets, and local shopping events.</p><div class="calendar-actions" data-feed="shopping"></div></article>
+<article class="calendar-option"><h2>All Events</h2><p>Every event in the community calendar.</p><div class="calendar-actions" data-feed="all"><a href="webcal://wheelingfeeling.github.io/Events/feeds/all.ics" aria-label="Subscribe to All Events on iOS">iOS</a><a class="android" data-calendar="all" href="./faq.html?calendar=all#android" aria-label="Set up All Events on Android">Android</a></div></article>
+<article class="calendar-option"><h2>SMART Centre Market</h2><p>Events associated with SMART Centre Market, including River Watches.</p><div class="calendar-actions" data-feed="smart-centre-market"><a href="webcal://wheelingfeeling.github.io/Events/feeds/smart-centre-market.ics" aria-label="Subscribe to SMART Centre Market on iOS">iOS</a><a class="android" data-calendar="smart-centre-market" href="./faq.html?calendar=smart-centre-market#android" aria-label="Set up SMART Centre Market on Android">Android</a></div></article>
+<article class="calendar-option"><h2>Wheeling Nailers</h2><p>Wheeling Nailers games.</p><div class="calendar-actions" data-feed="nailers"><a href="webcal://wheelingfeeling.github.io/Events/feeds/nailers.ics" aria-label="Subscribe to Wheeling Nailers on iOS">iOS</a><a class="android" data-calendar="nailers" href="./faq.html?calendar=nailers#android" aria-label="Set up Wheeling Nailers on Android">Android</a></div></article>
+<article class="calendar-option"><h2>Family Friendly · All Ages</h2><p>Events specifically identified as family-friendly or all ages.</p><div class="calendar-actions" data-feed="family-friendly"><a href="webcal://wheelingfeeling.github.io/Events/feeds/family-friendly.ics" aria-label="Subscribe to Family Friendly · All Ages on iOS">iOS</a><a class="android" data-calendar="family-friendly" href="./faq.html?calendar=family-friendly#android" aria-label="Set up Family Friendly · All Ages on Android">Android</a></div></article>
+<article class="calendar-option"><h2>Nightlife &amp; Evening Events</h2><p>Evening social events. This label is not an age rating.</p><div class="calendar-actions" data-feed="nightlife"><a href="webcal://wheelingfeeling.github.io/Events/feeds/nightlife.ics" aria-label="Subscribe to Nightlife &amp; Evening Events on iOS">iOS</a><a class="android" data-calendar="nightlife" href="./faq.html?calendar=nightlife#android" aria-label="Set up Nightlife &amp; Evening Events on Android">Android</a></div></article>
+<article class="calendar-option"><h2>Arts &amp; Live Entertainment</h2><p>Arts, music, theatre, comedy, and live performances.</p><div class="calendar-actions" data-feed="arts-live"><a href="webcal://wheelingfeeling.github.io/Events/feeds/arts-live.ics" aria-label="Subscribe to Arts &amp; Live Entertainment on iOS">iOS</a><a class="android" data-calendar="arts-live" href="./faq.html?calendar=arts-live#android" aria-label="Set up Arts &amp; Live Entertainment on Android">Android</a></div></article>
+<article class="calendar-option"><h2>Shopping &amp; Markets</h2><p>Craft shows, holiday markets, and local shopping events.</p><div class="calendar-actions" data-feed="shopping"><a href="webcal://wheelingfeeling.github.io/Events/feeds/shopping.ics" aria-label="Subscribe to Shopping &amp; Markets on iOS">iOS</a><a class="android" data-calendar="shopping" href="./faq.html?calendar=shopping#android" aria-label="Set up Shopping &amp; Markets on Android">Android</a></div></article>
 </div>
 </section>
 <footer>Wheeling Feeling · Wheeling, West Virginia<br>Bridge photograph: Rylee Jane.</footer>
 </main>
-<script>
-const base=new URL("./feeds/",location.href);
-for(const row of document.querySelectorAll(".calendar-actions[data-feed]")){
- const feed=row.dataset.feed+".ics";
- const https=new URL(feed,base).href;
- const webcal=https.replace(/^https:/,"webcal:");
- const ios=document.createElement("a");ios.href=webcal;ios.textContent="iOS";ios.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on iOS");
- const android=document.createElement("a");android.href="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(webcal);android.target="_blank";android.rel="noopener";android.className="android";android.textContent="Android";android.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on Android");
- row.append(ios,android);
-}
+<dialog id="android-setup-dialog" aria-labelledby="android-title-dialog" aria-describedby="android-intro-dialog">
+<form method="dialog" class="setup-close"><button aria-label="Close Android setup">Close</button></form>
+<div class="android-setup" data-calendar-setup>
+<h2 id="android-title-dialog" data-calendar-title>All Events</h2>
+<p id="android-intro-dialog">Add this live calendar through Google Calendar’s website. Opening the Android app alone does not add it.</p>
 
+<ol>
+<li>Open Google Calendar below and sign in to the Google Account you use on your phone.</li>
+<li>On a phone, choose <strong>Desktop site</strong> in Chrome’s menu. When Google shows the calendar’s name, tap <strong>Add</strong>.</li>
+<li>Open the Google Calendar app, tap its menu, and check the new calendar. If it is missing, look under <strong>Settings → Show more</strong> and turn on its sync.</li>
+</ol>
+<div class="setup-actions">
+<a data-google-open target="_blank" rel="noopener" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fwheelingfeeling.github.io%2FEvents%2Ffeeds%2Fall.ics">Open Google Calendar</a>
+<a data-chrome-open hidden>Open in Chrome</a>
+</div>
+<p class="setup-hint">Using a computer is Google’s supported setup method. A phone browser in Desktop site mode may also work. If this page is inside Facebook or Instagram, open it in your browser first.</p>
+<details class="setup-fallback">
+<summary>No Add prompt? Use the calendar URL.</summary>
+<p>On a computer, open Google Calendar. Next to <strong>Other calendars</strong>, choose <strong>+ → From URL</strong>, paste this address, then choose <strong>Add calendar</strong>.</p>
+<label class="setup-label" for="android-url-dialog">Live calendar URL</label>
+<input id="android-url-dialog" data-feed-url type="url" readonly value="https://wheelingfeeling.github.io/Events/feeds/all.ics" spellcheck="false">
+<button type="button" data-copy-feed>Copy calendar URL</button>
+<p class="setup-status" data-copy-status role="status" aria-live="polite"></p>
+<p>Downloading or importing an .ics file once will not keep it updated. Add the URL as a subscription.</p>
+</details>
+<p class="setup-hint">For setup entirely on your phone, <a href="https://icsx5.bitfire.at/" target="_blank" rel="noopener">ICSx⁵</a> is a separate Android app that keeps calendar subscriptions updated.</p>
+<p class="setup-hint">Updates arrive when Google or your calendar app refreshes the feed.</p>
+</div>
+</dialog>
+<script>
 const menu=document.getElementById("menu");
 const toggle=document.getElementById("menu-toggle");
 function setMenuOpen(open){

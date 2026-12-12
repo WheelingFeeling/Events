@@ -15,7 +15,7 @@ h1{font-size:clamp(38px,5vw,52px);line-height:1.1;margin:0 0 24px}
 .faq-item summary{cursor:pointer;color:var(--navy);font-weight:700}.faq-item p{margin:12px 0 0}
 .contact{background:var(--white);border:1px solid #c9c2b4;border-top:5px solid var(--green);padding:24px;max-width:680px;box-shadow:0 2px 5px rgba(32,42,48,.05)}
 .contact a{font-size:20px;font-weight:700}footer{border-top:1px solid var(--line);padding-top:18px;margin-top:36px;color:#625e57;font-size:13px}
-@media(max-width:600px){.top{height:94px;padding-inline:16px}.brand{width:min(220px,calc(100vw - 110px));height:78px;flex-basis:min(220px,calc(100vw - 110px))}main{margin-top:28px}.faq-item{padding:16px}}</style></head><body><header class="top">
+@media(max-width:600px){.top{height:94px;padding-inline:16px}.brand{width:min(220px,calc(100vw - 110px));height:78px;flex-basis:min(220px,calc(100vw - 110px))}main{margin-top:28px}.faq-item{padding:16px}}</style><link rel="stylesheet" href="./android-subscription.css?v=20261212-android1"><script src="./android-subscription.js?v=20261212-android1" defer></script></head><body><header class="top">
 <a class="brand" href="./" aria-label="Wheeling Feeling home"><img src="./wheeling-wordmark-v2.svg" alt="Wheeling W. Va."></a>
 <div class="menu" id="menu"><button class="menu-button" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button><nav class="menu-panel" aria-label="Main navigation"><a href="./">Home</a><a href="./faq.html" aria-current="page">FAQ</a><a href="./support.html">Support</a></nav></div>
 </header><main>
@@ -25,7 +25,42 @@ h1{font-size:clamp(38px,5vw,52px);line-height:1.1;margin:0 0 24px}
 <details class="faq-item"><summary>What are the calendar options?</summary><p>All Events includes the full community feed. The focused buckets are SMART Centre Market, Wheeling Nailers, Family Friendly · All Ages, Nightlife &amp; Evening Events, Arts &amp; Live Entertainment, and Shopping &amp; Markets.</p></details>
 <details class="faq-item"><summary>Can I follow more than one category?</summary><p>Yes. Events are assigned to one focused bucket, so you can subscribe to multiple category calendars without seeing the same event twice. All Events intentionally includes every bucket, so use it by itself.</p></details>
 <details class="faq-item"><summary>How do I subscribe on iPhone or iPad?</summary><p>Tap iOS on the calendar you want. If you need to add it manually, open Settings → Apps → Calendar → Calendar Accounts → Add Account → Other → Add Subscribed Calendar, then paste its HTTPS feed URL.</p></details>
-<details class="faq-item"><summary>How do I subscribe on Android?</summary><p>Tap Android on the calendar you want. If you need to add it manually, open Google Calendar on a computer and choose Other calendars → Add other calendars → From URL. The subscribed calendar then appears in the Google Calendar app.</p></details>
+<details class="faq-item" id="android"><summary>How do I subscribe on Android?</summary><noscript><style>#android .android-setup{display:none}</style><p>On a computer, open Google Calendar and choose <strong>Other calendars → + → From URL</strong>. Copy the address for the calendar you want below, then choose <strong>Add calendar</strong>. It will sync to the Google Calendar app using the same account.</p><ul><li><strong>All Events</strong><br><code>https://wheelingfeeling.github.io/Events/feeds/all.ics</code></li><li><strong>SMART Centre Market</strong><br><code>https://wheelingfeeling.github.io/Events/feeds/smart-centre-market.ics</code></li><li><strong>Wheeling Nailers</strong><br><code>https://wheelingfeeling.github.io/Events/feeds/nailers.ics</code></li><li><strong>Family Friendly · All Ages</strong><br><code>https://wheelingfeeling.github.io/Events/feeds/family-friendly.ics</code></li><li><strong>Nightlife &amp; Evening Events</strong><br><code>https://wheelingfeeling.github.io/Events/feeds/nightlife.ics</code></li><li><strong>Arts &amp; Live Entertainment</strong><br><code>https://wheelingfeeling.github.io/Events/feeds/arts-live.ics</code></li><li><strong>Shopping &amp; Markets</strong><br><code>https://wheelingfeeling.github.io/Events/feeds/shopping.ics</code></li></ul></noscript><div class="android-setup" data-calendar-setup>
+<h2 id="android-title-faq" data-calendar-title>All Events</h2>
+<p id="android-intro-faq">Add this live calendar through Google Calendar’s website. Opening the Android app alone does not add it.</p>
+<label class="setup-label" for="android-calendar">Calendar</label>
+<select id="android-calendar" data-calendar-select>
+<option value="">Choose a calendar</option>
+<option value="all" selected>All Events</option>
+<option value="smart-centre-market">SMART Centre Market</option>
+<option value="nailers">Wheeling Nailers</option>
+<option value="family-friendly">Family Friendly · All Ages</option>
+<option value="nightlife">Nightlife &amp; Evening Events</option>
+<option value="arts-live">Arts &amp; Live Entertainment</option>
+<option value="shopping">Shopping &amp; Markets</option>
+</select>
+<ol>
+<li>Open Google Calendar below and sign in to the Google Account you use on your phone.</li>
+<li>On a phone, choose <strong>Desktop site</strong> in Chrome’s menu. When Google shows the calendar’s name, tap <strong>Add</strong>.</li>
+<li>Open the Google Calendar app, tap its menu, and check the new calendar. If it is missing, look under <strong>Settings → Show more</strong> and turn on its sync.</li>
+</ol>
+<div class="setup-actions">
+<a data-google-open target="_blank" rel="noopener" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fwheelingfeeling.github.io%2FEvents%2Ffeeds%2Fall.ics">Open Google Calendar</a>
+<a data-chrome-open hidden>Open in Chrome</a>
+</div>
+<p class="setup-hint">Using a computer is Google’s supported setup method. A phone browser in Desktop site mode may also work. If this page is inside Facebook or Instagram, open it in your browser first.</p>
+<details class="setup-fallback">
+<summary>No Add prompt? Use the calendar URL.</summary>
+<p>On a computer, open Google Calendar. Next to <strong>Other calendars</strong>, choose <strong>+ → From URL</strong>, paste this address, then choose <strong>Add calendar</strong>.</p>
+<label class="setup-label" for="android-url-faq">Live calendar URL</label>
+<input id="android-url-faq" data-feed-url type="url" readonly value="https://wheelingfeeling.github.io/Events/feeds/all.ics" spellcheck="false">
+<button type="button" data-copy-feed>Copy calendar URL</button>
+<p class="setup-status" data-copy-status role="status" aria-live="polite"></p>
+<p>Downloading or importing an .ics file once will not keep it updated. Add the URL as a subscription.</p>
+</details>
+<p class="setup-hint">For setup entirely on your phone, <a href="https://icsx5.bitfire.at/" target="_blank" rel="noopener">ICSx⁵</a> is a separate Android app that keeps calendar subscriptions updated.</p>
+<p class="setup-hint">Updates arrive when Google or your calendar app refreshes the feed.</p>
+</div><p><a href="https://support.google.com/calendar/answer/37100?hl=en&amp;co=GENIE.Platform%3DAndroid" target="_blank" rel="noopener">Google’s subscription instructions</a></p></details>
 <details class="faq-item"><summary>Can I edit events?</summary><p>No. These are read-only community feeds. Contact the event organizer to confirm details or request changes.</p></details>
 <details class="faq-item"><summary>Is Nightlife an age restriction?</summary><p>No. Nightlife &amp; Evening Events is a broad evening/social category, not an age rating. Check the event organizer’s listing for admission rules.</p></details>
 <footer>Wheeling Feeling · Wheeling, West Virginia</footer></main><script>
