@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#17364d">
+<meta name="theme-color" content="#123a59">
 <title>Wheeling Feeling — Community Calendar Subscriptions</title>
 <style>
-:root{--river:#17364d;--brick:#9b4036;--brass:#b28a4c;--paper:#f5f0e6;--ink:#262923;--line:#d8cdbb;--white:#fffdf8}
+:root{--river:#123a59;--brick:#e87832;--brass:#e4b84b;--paper:#f6f3eb;--ink:#202a30;--line:#d8d3c7;--white:#fffefa;--green:#4b8c53}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}.top{border-bottom:5px solid var(--brick)}
 a{color:var(--river)}
 .top{background:var(--river);color:#fff;padding:14px max(22px,calc((100% - 1040px)/2));display:flex;justify-content:space-between;align-items:center}
 .brand{font:700 19px Georgia,serif;letter-spacing:.02em}
 .top a{color:white;text-decoration:none;font-size:14px}
-main{width:min(1040px,calc(100% - 36px));margin:42px auto 72px}
+main{width:min(1040px,calc(100% - 36px));margin:42px auto 72px}.hero{position:relative;padding:30px 30px 30px 34px;margin:0 0 28px;background:var(--river);color:#fff;border-left:8px solid var(--brick);overflow:hidden}.hero:after{content:"";position:absolute;width:270px;height:270px;right:-68px;top:-105px;border:2px solid rgb(255 255 255 / .18);border-radius:50%;box-shadow:0 0 0 18px rgb(255 255 255 / .04),0 0 0 38px rgb(255 255 255 / .04)}.hero .kicker{color:#f4c64d}.hero h1{color:white}.hero .lede{position:relative;z-index:1;max-width:700px}
 h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500}
 h1{font-size:clamp(36px,6vw,58px);line-height:1.04;color:var(--river);margin:0 0 14px}
 .lede{max-width:720px;font-size:19px;margin:0 0 30px}
@@ -23,13 +23,13 @@ h1{font-size:clamp(36px,6vw,58px);line-height:1.04;color:var(--river);margin:0 0
 .subhead span{color:#6b6257;font-size:14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0}
 .option{border:1px solid var(--line);background:var(--white);padding:18px;display:grid;grid-template-columns:22px 1fr;gap:12px;cursor:pointer}
-.option:hover{border-color:var(--river)}
+.option:hover{border-color:var(--river);box-shadow:inset 4px 0 var(--green)}
 .option input{width:18px;height:18px;accent-color:var(--river);margin:4px 0 0}
 .option strong{display:block;color:var(--river);font-size:17px}
 .option small{display:block;color:#625e57;margin-top:4px}
 .note{background:#eee5d6;border-left:4px solid var(--brass);padding:13px 16px;max-width:760px}
 .actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:20px}
-button{font:inherit;font-weight:700;padding:13px 19px;background:var(--brick);color:white;border:0;cursor:pointer}
+button{font:inherit;font-weight:700;padding:13px 19px;background:var(--brick);color:#17212b;border:0;cursor:pointer}
 button:hover{background:#7e322b}
 #result{margin-top:18px}
 .feed-row{background:var(--white);border:1px solid var(--line);padding:14px 16px;margin:9px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
@@ -57,7 +57,7 @@ li{margin:.4em 0}
 <label class="option"><input type="checkbox" value="nightlife"><span><strong>Nightlife & Evening Events</strong><small>Evening social events, bars, pubs, and food and wine events. This label is not an age rating.</small></span></label>
 <label class="option"><input type="checkbox" value="arts-live"><span><strong>Arts & Live Entertainment</strong><small>Arts, music, theatre, and live performances.</small></span></label>
 </div>
-<div class="note"><strong>Calendar subscriptions update automatically.</strong> The event list is not displayed here. Add the feeds you want to your calendar app; they remain separate so you can show, hide, or remove each one.</div>
+<div class="note"><strong>Calendar subscriptions update automatically.</strong> This is a subscription page, not an event listing. Add the feeds you want to your calendar app; they remain separate so you can show, hide, or remove each one.</div>
 <div class="actions"><button id="add" type="button">Show my subscription links</button><span id="status" class="muted" aria-live="polite"></span></div>
 <div id="result" aria-live="polite"></div>
 <details><summary>How to subscribe on iPhone or iPad</summary><ol><li>Tap a Subscribe link below.</li><li>In Calendar, choose Add Subscription Calendar and confirm the subscription.</li><li>Or copy the feed URL and add it under Settings → Calendar → Accounts → Add Account → Other → Add Subscribed Calendar.</li></ol></details>
