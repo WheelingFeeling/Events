@@ -7,17 +7,26 @@
 :root{--navy:#123a59;--orange:#e87832;--green:#4b8c53;--paper:#f6f3eb;--ink:#202a30;--line:#d8d3c7;--white:#fffefa}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
 a{color:var(--navy)}.top{height:72px;background:var(--white);border-bottom:4px solid var(--orange);display:flex;align-items:center;justify-content:space-between;padding:0 max(20px,calc((100% - 1120px)/2));position:relative;z-index:5}
-.brand{display:flex;align-items:center;gap:10px;color:var(--navy);text-decoration:none;font:700 22px Georgia,serif}
+.brand{display:flex;align-items:center;width:min(340px,70vw);height:62px;color:var(--navy);text-decoration:none;flex:0 1 auto}.brand svg{display:block;width:100%;height:58px;overflow:visible}
 .brand-mark{width:34px;height:34px;background:var(--navy);color:white;display:grid;place-items:center;border-radius:50%;font:700 19px Georgia,serif;border:3px solid var(--orange)}
 .menu{position:relative}.menu-button{width:46px;height:42px;background:transparent;border:1px solid var(--line);color:var(--navy);display:grid;place-content:center;gap:5px;cursor:pointer}
 .menu-button span{display:block;width:20px;height:2px;background:var(--navy)}
 .menu-panel{display:none;position:absolute;right:0;top:50px;min-width:170px;background:var(--white);border:1px solid var(--line);box-shadow:0 8px 22px #102b3b26}
 .menu.open .menu-panel{display:block}.menu-panel a{display:block;padding:12px 16px;text-decoration:none;color:var(--navy)}.menu-panel a:hover{background:#eee8dc}
 main{width:min(1120px,calc(100% - 36px));margin:28px auto 60px}
-.hero{min-height:390px;display:flex;align-items:flex-end;padding:clamp(24px,5vw,52px);background:linear-gradient(0deg,rgba(8,27,40,.62),rgba(8,27,40,0) 70%),url("./bridge-header.jpg") center 58%/cover no-repeat;border-bottom:7px solid var(--orange);margin-bottom:34px}
-.hero h1{margin:0;color:white;font:500 clamp(42px,8vw,76px)/1 Georgia,"Times New Roman",serif;text-shadow:0 2px 12px #0008}
+.hero{min-height:390px;display:flex;align-items:flex-start;padding:clamp(22px,4vw,38px);background:url("./bridge-header.jpg") center bottom/cover no-repeat;border-bottom:7px solid var(--orange);margin-bottom:28px}
+.hero h1{display:inline-block;margin:0;padding:9px 16px 12px;background:rgba(18,58,89,.94);color:white;font:500 clamp(34px,6vw,58px)/1.05 Georgia,"Times New Roman",serif}
 .section-title{display:flex;align-items:baseline;gap:12px;margin:0 0 16px}.section-title h2{font:500 30px Georgia,serif;color:var(--navy);margin:0}.section-title span,.muted{font-size:14px;color:#625e57}
 .calendar-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:16px}.calendar-option{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--green);padding:20px;display:flex;flex-direction:column;min-height:180px}.calendar-option h2{font:500 25px Georgia,serif;color:var(--navy);margin:0}.calendar-option p{margin:6px 0 18px;color:#625e57;flex:1}.calendar-actions{display:flex;gap:10px;flex-wrap:wrap}.calendar-actions a{display:inline-block;text-align:center;text-decoration:none;background:var(--navy);border:1px solid var(--navy);border-radius:3px;color:white;font-weight:700;padding:10px 18px;min-width:112px}.calendar-actions a.android{background:var(--orange);border-color:var(--orange);color:#17232b}.calendar-actions a:hover{filter:brightness(.91)}
+.calendar-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.calendar-option{background:var(--white);border:1px solid #c9c2b4;border-top:5px solid var(--green);padding:20px 22px;min-height:190px;display:flex;flex-direction:column;box-shadow:0 2px 5px rgba(32,42,48,.07)}
+.calendar-option h2{margin:0;color:var(--navy);font:600 25px/1.2 Georgia,"Times New Roman",serif}
+.calendar-option p{margin:8px 0 18px;color:#565d5e;flex:1}
+.calendar-actions{display:flex;gap:10px;flex-wrap:wrap}
+.calendar-actions a{display:inline-flex;align-items:center;justify-content:center;min-width:128px;min-height:44px;padding:10px 17px;border:2px solid var(--navy);border-radius:3px;background:var(--navy);color:#fff;text-decoration:none;font-weight:750;line-height:1.2}
+.calendar-actions a.android{background:var(--orange);border-color:var(--orange);color:#17232b}
+.calendar-actions a:hover{filter:brightness(.92);transform:translateY(-1px)}
+.calendar-actions a:focus-visible,.menu-button:focus-visible{outline:3px solid var(--green);outline-offset:3px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
 .option{border:1px solid var(--line);background:var(--white);padding:17px;display:grid;grid-template-columns:22px 1fr;gap:12px;cursor:pointer}.option:hover{border-color:var(--navy);box-shadow:inset 4px 0 var(--green)}
 .option input{width:18px;height:18px;accent-color:var(--navy);margin:4px 0 0}.option strong{display:block;color:var(--navy);font-size:17px}.option small{display:block;color:#625e57;margin-top:4px}
@@ -26,12 +35,12 @@ button{font:inherit;font-weight:700;padding:12px 18px;background:var(--orange);c
 #result{margin-top:16px}.feed-row{background:var(--white);border:1px solid var(--line);padding:13px 16px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:14px}.feed-row a{font-weight:700;margin-right:14px}.feed-row button{padding:8px 12px}
 details.help{margin-top:22px}details.help summary{cursor:pointer;font-weight:700;color:var(--navy)}
 footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#625e57;font-size:13px}
-@media(max-width:550px){main{margin-top:18px}.hero{min-height:290px}.calendar-list{grid-template-columns:1fr}.calendar-option{min-height:unset}.brand{width:min(280px,70vw)}}
+@media(max-width:600px){.top{height:68px;padding-inline:16px}.brand{width:min(290px,72vw);height:54px}.brand svg{height:50px}.hero{min-height:320px;background-position:center bottom}.calendar-list{grid-template-columns:1fr}.calendar-option{min-height:unset;padding:18px}.calendar-actions a{flex:1;min-width:120px}}
 </style>
 </head>
 <body>
 <header class="top">
-<a class="brand" href="./" aria-label="Wheeling Feeling home"><svg viewBox="0 0 330 62" role="img" aria-label="Wheeling W. Va."><text x="7" y="48" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" font-size="42" font-weight="900" letter-spacing="1" fill="#123a59" textLength="305" lengthAdjust="spacingAndGlyphs">WHEELING W. Va.</text></svg></a>
+<a class="brand" href="./" aria-label="Wheeling Feeling home"><svg viewBox="0 0 340 58" role="img" aria-label="Wheeling W. Va."><text x="3" y="43" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" font-size="39" font-weight="900" letter-spacing="-.5" fill="#123a59" textLength="230" lengthAdjust="spacingAndGlyphs">WHEELING</text><text x="238" y="43" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" font-size="21" font-weight="900" fill="#123a59" textLength="95" lengthAdjust="spacingAndGlyphs">W. Va.</text></svg></a>
 <div class="menu" id="menu"><button class="menu-button" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button><nav class="menu-panel" aria-label="Main navigation"><a href="./">Home</a><a href="./faq.html">FAQ</a><a href="./support.html">Support</a></nav></div>
 </header>
 <main>
