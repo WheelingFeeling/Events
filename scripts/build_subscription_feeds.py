@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish stable, auto-updating subscription feeds from the master ICS."""
+"""Publish legacy feeds and combined, auto-updating selections from the master ICS."""
 from __future__ import annotations
 import re
 from pathlib import Path
