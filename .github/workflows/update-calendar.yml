@@ -1,6 +1,12 @@
 name: Update Wheeling events calendar
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_subscription_feeds.py"
+      - "scripts/build_calendar.py"
+      - "docs/wheeling-events.ics"
   schedule:
     - cron: "17 10 * * *"
   workflow_dispatch:
