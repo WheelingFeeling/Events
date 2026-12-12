@@ -18,7 +18,7 @@ main{width:min(1120px,calc(100% - 36px));margin:28px auto 60px}
 .hero h1{display:inline-block;margin:0;padding:9px 16px 12px;background:rgba(18,58,89,.94);color:white;font:500 clamp(34px,6vw,58px)/1.05 Georgia,"Times New Roman",serif}
 .section-title{display:flex;align-items:baseline;gap:12px;margin:0 0 16px}.section-title h2{font:500 30px Georgia,serif;color:var(--navy);margin:0}.section-title span,.muted{font-size:14px;color:#625e57}
 .calendar-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:16px}.calendar-option{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--green);padding:20px;display:flex;flex-direction:column;min-height:180px}.calendar-option h2{font:500 25px Georgia,serif;color:var(--navy);margin:0}.calendar-option p{margin:6px 0 18px;color:#625e57;flex:1}.calendar-actions{display:flex;gap:10px;flex-wrap:wrap}.calendar-actions a{display:inline-block;text-align:center;text-decoration:none;background:var(--navy);border:1px solid var(--navy);border-radius:3px;color:white;font-weight:700;padding:10px 18px;min-width:112px}.calendar-actions a.android{background:var(--orange);border-color:var(--orange);color:#17232b}.calendar-actions a:hover{filter:brightness(.91)}
-.calendar-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.calendar-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}.calendar-choice{flex-direction:row;align-items:flex-start;gap:14px;cursor:pointer}.calendar-choice input{width:20px;height:20px;accent-color:var(--navy);margin:5px 0 0;flex:none}.calendar-choice>div{flex:1}.subscribe-actions{margin-top:18px}.subscribe-actions a.is-disabled{opacity:.45;pointer-events:none}.selection-status{margin:8px 0;color:#625e57;font-size:14px}
 .calendar-option{background:var(--white);border:1px solid #c9c2b4;border-top:5px solid var(--green);padding:20px 22px;min-height:190px;display:flex;flex-direction:column;box-shadow:0 2px 5px rgba(32,42,48,.07)}
 .calendar-option h2{margin:0;color:var(--navy);font:600 25px/1.2 Georgia,"Times New Roman",serif}
 .calendar-option p{margin:8px 0 18px;color:#565d5e;flex:1}
@@ -46,26 +46,41 @@ footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#
 <main>
 <section class="hero" role="img" aria-label="Historic Wheeling Suspension Bridge"><h1>Wheeling Events</h1></section>
 <section aria-label="Calendar subscriptions">
+<div class="section-title"><h2>Choose your calendars</h2><span>Select All Events or one or both special categories.</span></div>
 <div class="calendar-list">
-<article class="calendar-option"><h2>All Events</h2><p>Every event in the community feed.</p><div class="calendar-actions" data-feed="all"></div></article>
-<article class="calendar-option"><h2>SMART Centre Market</h2><p>Events associated with SMART Centre Market, including River Watches.</p><div class="calendar-actions" data-feed="smart-centre-market"></div></article>
-<article class="calendar-option"><h2>Family Friendly · All Ages</h2><p>Events identified as welcoming to families or all ages.</p><div class="calendar-actions" data-feed="family-friendly"></div></article>
-<article class="calendar-option"><h2>Nightlife & Evening Events</h2><p>Evening social events. This label is not an age rating.</p><div class="calendar-actions" data-feed="nightlife"></div></article>
-<article class="calendar-option"><h2>Arts & Live Entertainment</h2><p>Arts, music, theatre, and live performances.</p><div class="calendar-actions" data-feed="arts-live"></div></article>
+<label class="calendar-option calendar-choice"><input id="all-events" type="checkbox" checked><div><h2>All Events</h2><p>Every event in the community calendar.</p></div></label>
+<label class="calendar-option calendar-choice"><input class="event-group" type="checkbox" value="nailers"><div><h2>Wheeling Nailers</h2><p>Wheeling Nailers games.</p></div></label>
+<label class="calendar-option calendar-choice"><input class="event-group" type="checkbox" value="shopping"><div><h2>Shopping &amp; Markets</h2><p>Craft shows, holiday markets, and local shopping events.</p></div></label>
 </div>
+<div class="calendar-actions subscribe-actions" aria-label="Subscribe with your calendar app">
+<a id="ios-link" href="#" aria-label="Subscribe to the selected events on iOS">iOS</a>
+<a id="android-link" class="android" href="#" aria-label="Subscribe to the selected events on Android">Android</a>
+</div>
+<p class="selection-status" id="selection-status" aria-live="polite">All Events selected.</p>
 </section>
 <footer>Wheeling Feeling · Wheeling, West Virginia · <a href="./faq.html">FAQ</a> · <a href="./support.html">Support</a><br>Bridge photograph: Rylee Jane.</footer>
 </main>
 <script>
 const base=new URL("./feeds/",location.href);
-for(const row of document.querySelectorAll(".calendar-actions")){
- const feed=row.dataset.feed+".ics";
- const https=new URL(feed,base).href;
+const allChoice=document.getElementById("all-events");
+const groups=[...document.querySelectorAll(".event-group")];
+const iosLink=document.getElementById("ios-link");
+const androidLink=document.getElementById("android-link");
+const status=document.getElementById("selection-status");
+function updateSubscriptions(){
+ const chosen=groups.filter(x=>x.checked).map(x=>x.value).sort();
+ let slug;
+ if(allChoice.checked){slug="all";status.textContent="All Events selected."}
+ else if(chosen.length){slug=chosen.join("-");status.textContent="Combined calendar selected: "+chosen.map(x=>x==="nailers"?"Wheeling Nailers":"Shopping & Markets").join(" + ")+"."}
+ else {status.textContent="Choose at least one calendar option.";for(const a of [iosLink,androidLink]){a.removeAttribute("href");a.classList.add("is-disabled");a.setAttribute("aria-disabled","true")}return}
+ const https=new URL(slug+".ics",base).href;
  const webcal=https.replace(/^https:/,"webcal:");
- const google="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(webcal);
- const ios=document.createElement("a");ios.href=webcal;ios.textContent="iOS";ios.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on iPhone or iPad");
- const android=document.createElement("a");android.href=google;android.target="_blank";android.rel="noopener";android.className="android";android.textContent="Android";android.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on Android or Google Calendar");
- row.append(ios,android);
+ iosLink.href=webcal;
+ androidLink.href="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(webcal);
+ for(const a of [iosLink,androidLink]){a.classList.remove("is-disabled");a.removeAttribute("aria-disabled")}
 }
+allChoice.addEventListener("change",()=>{if(allChoice.checked)groups.forEach(x=>x.checked=false);updateSubscriptions()});
+groups.forEach(x=>x.addEventListener("change",()=>{if(x.checked)allChoice.checked=false;updateSubscriptions()}));
+updateSubscriptions();
 </script>
 </body></html>
