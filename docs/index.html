@@ -40,7 +40,7 @@ footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#
 </head>
 <body>
 <header class="top">
-<a class="brand" href="./" aria-label="Wheeling Feeling home"><svg viewBox="0 0 340 58" role="img" aria-label="Wheeling W. Va."><text x="3" y="43" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" font-size="39" font-weight="900" letter-spacing="-.5" fill="#123a59" textLength="230" lengthAdjust="spacingAndGlyphs">WHEELING</text><text x="238" y="43" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" font-size="21" font-weight="900" fill="#123a59" textLength="95" lengthAdjust="spacingAndGlyphs">W. Va.</text></svg></a>
+<a class="brand" href="./" aria-label="Wheeling Feeling home"><svg viewBox="0 0 340 58" role="img" aria-label="Wheeling W. Va."><g fill="#123a59" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" font-weight="900" text-anchor="middle"><text x="18" y="47" font-size="42">W</text><text x="47" y="46" font-size="39">H</text><text x="73" y="45" font-size="37">E</text><text x="97" y="44" font-size="35">E</text><text x="119" y="43" font-size="33">L</text><text x="138" y="42" font-size="31">I</text><text x="156" y="41" font-size="29">N</text><text x="179" y="40" font-size="27">G</text></g><text x="218" y="37" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" font-size="18" font-weight="900" fill="#123a59">W. Va.</text></svg></a>
 <div class="menu" id="menu"><button class="menu-button" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button><nav class="menu-panel" aria-label="Main navigation"><a href="./">Home</a><a href="./faq.html">FAQ</a><a href="./support.html">Support</a></nav></div>
 </header>
 <main>
@@ -54,7 +54,7 @@ footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#
 <article class="calendar-option"><h2>Arts & Live Entertainment</h2><p>Arts, music, theatre, and live performances.</p><div class="calendar-actions" data-feed="arts-live"></div></article>
 </div>
 </section>
-<footer>Wheeling Feeling · Wheeling, West Virginia · <a href="./faq.html">FAQ</a> · <a href="./support.html">Support</a><br>Bridge photograph: <a href="https://commons.wikimedia.org/wiki/File:Wheeling_Suspension_Bridge.jpg">Wikimedia Commons</a>, public domain (U.S. National Park Service / Library of Congress).</footer>
+<footer>Wheeling Feeling · Wheeling, West Virginia · <a href="./faq.html">FAQ</a> · <a href="./support.html">Support</a><br>Bridge photograph: Rylee Jane.</footer>
 </main>
 <script>
 const base=new URL("./feeds/",location.href);
@@ -63,8 +63,8 @@ for(const row of document.querySelectorAll(".calendar-actions")){
  const https=new URL(feed,base).href;
  const webcal=https.replace(/^https:/,"webcal:");
  const google="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(webcal);
- const ios=document.createElement("a");ios.href=webcal;ios.textContent="iOS Subscribe";ios.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on iPhone or iPad");
- const android=document.createElement("a");android.href=google;android.target="_blank";android.rel="noopener";android.className="android";android.textContent="Android Subscribe";android.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on Android or Google Calendar");
+ const ios=document.createElement("a");ios.href=webcal;ios.textContent="Subscribe iOS";ios.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on iPhone or iPad");
+ const android=document.createElement("a");android.href=google;android.target="_blank";android.rel="noopener";android.className="android";android.textContent="Subscribe Android";android.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on Android or Google Calendar");
  row.append(ios,android);
 }
 </script>
