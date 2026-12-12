@@ -42,9 +42,9 @@ def labels(props: dict[str,str]) -> set[str]:
     location=props.get("LOCATION","").replace("\\, ",", ")
     searchable=" ".join((summary,desc,location)).casefold()
     categories=set()
-    m=re.search(r"(?:^|\\n)Categories:\\s*([^\\n]+)", props.get("DESCRIPTION",""),re.I)
+    m=re.search(r"(?:^|\\n)Categories:\s*(.*?)(?:\\n|$)", props.get("DESCRIPTION",""), re.I)
     if m:
-        categories={x.strip().casefold() for x in re.split(r"(?<!\\\\),",m.group(1))}
+        categories={x.strip().casefold() for x in re.split(r"\\,",m.group(1))}
     tags={"all"}
     # Identify SMART Centre Market by explicit venue/title/description association.
     if "smart centre market" in searchable or "river watch" in searchable or "river watches" in searchable:
@@ -57,7 +57,7 @@ def labels(props: dict[str,str]) -> set[str]:
     # Nightlife is a broad evening/social category, not an age-rating.
     night_venues=("bar","pub","brewery","casino","wine","cocktail","lounge")
     nightlife=("food and wine" in categories or any(x in searchable for x in night_venues)
-               or re.search(r"\\b(21\\+|21 and over|adults only|nightlife|late night)\\b",searchable))
+                              or re.search(r"\b(21\+|21 and over|adults only|nightlife|late night)\b",searchable))
     if nightlife: tags.add("nightlife")
     if any(x in categories for x in ("art","music","theater","theatre","comedy")):
         tags.add("arts-live")
