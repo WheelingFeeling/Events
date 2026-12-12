@@ -3,40 +3,14 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123a59">
 <title>Wheeling Events — Wheeling Feeling</title>
-<style>
-:root{--navy:#123a59;--orange:#e87832;--green:#4b8c53;--paper:#f6f3eb;--ink:#202a30;--line:#d8d3c7;--white:#fffefa}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:var(--navy)}.top{height:112px;background:var(--white);border-bottom:4px solid var(--orange);display:flex;align-items:center;justify-content:space-between;padding:0 max(20px,calc((100% - 1120px)/2));position:relative;z-index:5}
-.brand{display:flex;align-items:center;width:min(320px,70vw);height:96px;color:var(--navy);text-decoration:none;flex:0 0 min(320px,70vw)}.brand img{display:block;width:100%;height:100%;object-fit:contain}
-.brand-mark{width:34px;height:34px;background:var(--navy);color:white;display:grid;place-items:center;border-radius:50%;font:700 19px Georgia,serif;border:3px solid var(--orange)}
-.menu{position:relative}.menu-button{width:46px;height:42px;background:transparent;border:1px solid var(--line);color:var(--navy);display:grid;place-content:center;gap:5px;cursor:pointer}
-.menu-button span{display:block;width:20px;height:2px;background:var(--navy)}
-.menu-panel{display:none;position:absolute;right:0;top:50px;min-width:170px;background:var(--white);border:1px solid var(--line);box-shadow:0 8px 22px #102b3b26}
-.menu.open .menu-panel{display:block}.menu-panel a{display:block;padding:12px 16px;text-decoration:none;color:var(--navy)}.menu-panel a:hover{background:#eee8dc}
+<style>:root{--navy:#123a59;--orange:#e87832;--green:#4b8c53;--paper:#f6f3eb;--ink:#202a30;--line:#d8d3c7;--white:#fffefa}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,'Segoe UI',sans-serif}
+a{color:var(--navy)}.top{height:112px;padding:0 max(18px,calc((100% - 1120px)/2))}.brand{width:min(260px,70vw);height:96px;flex:0 0 min(260px,70vw)}.brand img{display:block;width:100%;height:100%;object-fit:contain}.menu-panel{top:50px}.menu-panel a[aria-current=page]{font-weight:700;background:#eee8dc}.menu-button[aria-expanded=true]{background:#eee8dc}.category-note{background:#eee8dc;border-left:4px solid var(--green);padding:10px 14px;margin:0 0 18px;color:#625e57}.calendar-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:18px}.calendar-option{background:var(--white);border:1px solid #c9c2b4;border-top:5px solid var(--green);padding:20px 22px;min-height:190px;display:flex;flex-direction:column;box-shadow:0 2px 5px rgba(32,42,48,.07)}.calendar-option h2{margin:0;color:var(--navy);font:600 25px/1.2 Georgia,'Times New Roman',serif}.calendar-option p{margin:8px 0 18px;color:#565d5e;flex:1}.calendar-actions{display:flex;gap:10px;flex-wrap:wrap}.calendar-actions a{display:inline-flex;align-items:center;justify-content:center;min-width:128px;min-height:44px;padding:10px 17px;border:2px solid var(--navy);border-radius:3px;background:var(--navy);color:#fff;text-decoration:none;font-weight:750;line-height:1.2}.calendar-actions a.android{background:var(--orange);border-color:var(--orange);color:#17232b}.calendar-actions a:hover{filter:brightness(.92);transform:translateY(-1px)}.calendar-actions a:focus-visible,.menu-button:focus-visible{outline:3px solid var(--green);outline-offset:3px}@media(max-width:600px){.top{height:94px;padding-inline:16px}.brand{width:min(220px,calc(100vw - 110px));height:78px;flex-basis:min(220px,calc(100vw - 110px))}.calendar-list{grid-template-columns:1fr}.calendar-option{min-height:unset;padding:18px}.calendar-actions a{flex:1;min-width:120px}}
 main{width:min(1120px,calc(100% - 36px));margin:28px auto 60px}
-.hero{min-height:390px;display:flex;align-items:flex-start;padding:clamp(22px,4vw,38px);background:url("./bridge-header.jpg") center bottom/cover no-repeat;border-bottom:7px solid var(--orange);margin-bottom:28px}
-.hero h1{display:inline-block;margin:0;padding:9px 16px 12px;background:rgba(18,58,89,.94);color:white;font:500 clamp(34px,6vw,58px)/1.05 Georgia,"Times New Roman",serif}
-.section-title{display:flex;align-items:baseline;gap:12px;margin:0 0 16px}.section-title h2{font:500 30px Georgia,serif;color:var(--navy);margin:0}.section-title span,.muted{font-size:14px;color:#625e57}
-.calendar-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:16px}.calendar-option{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--green);padding:20px;display:flex;flex-direction:column;min-height:180px}.calendar-option h2{font:500 25px Georgia,serif;color:var(--navy);margin:0}.calendar-option p{margin:6px 0 18px;color:#625e57;flex:1}.calendar-actions{display:flex;gap:10px;flex-wrap:wrap}.calendar-actions a{display:inline-block;text-align:center;text-decoration:none;background:var(--navy);border:1px solid var(--navy);border-radius:3px;color:white;font-weight:700;padding:10px 18px;min-width:112px}.calendar-actions a.android{background:var(--orange);border-color:var(--orange);color:#17232b}.calendar-actions a:hover{filter:brightness(.91)}
-.calendar-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}.calendar-choice{flex-direction:row;align-items:flex-start;gap:14px;cursor:pointer}.calendar-choice input{width:20px;height:20px;accent-color:var(--navy);margin:5px 0 0;flex:none}.calendar-choice>div{flex:1}.subscribe-actions{margin-top:18px}.subscribe-actions a.is-disabled{opacity:.45;pointer-events:none}.selection-status{margin:8px 0;color:#625e57;font-size:14px}
-.calendar-option{background:var(--white);border:1px solid #c9c2b4;border-top:5px solid var(--green);padding:20px 22px;min-height:190px;display:flex;flex-direction:column;box-shadow:0 2px 5px rgba(32,42,48,.07)}
-.calendar-option h2{margin:0;color:var(--navy);font:600 25px/1.2 Georgia,"Times New Roman",serif}
-.calendar-option p{margin:8px 0 18px;color:#565d5e;flex:1}
-.calendar-actions{display:flex;gap:10px;flex-wrap:wrap}
-.calendar-actions a{display:inline-flex;align-items:center;justify-content:center;min-width:128px;min-height:44px;padding:10px 17px;border:2px solid var(--navy);border-radius:3px;background:var(--navy);color:#fff;text-decoration:none;font-weight:750;line-height:1.2}
-.calendar-actions a.android{background:var(--orange);border-color:var(--orange);color:#17232b}
-.calendar-actions a:hover{filter:brightness(.92);transform:translateY(-1px)}
-.calendar-actions a:focus-visible,.menu-button:focus-visible{outline:3px solid var(--green);outline-offset:3px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
-.option{border:1px solid var(--line);background:var(--white);padding:17px;display:grid;grid-template-columns:22px 1fr;gap:12px;cursor:pointer}.option:hover{border-color:var(--navy);box-shadow:inset 4px 0 var(--green)}
-.option input{width:18px;height:18px;accent-color:var(--navy);margin:4px 0 0}.option strong{display:block;color:var(--navy);font-size:17px}.option small{display:block;color:#625e57;margin-top:4px}
-.note{background:#eee8dc;border-left:4px solid var(--green);padding:12px 16px;margin:18px 0;max-width:850px}
-button{font:inherit;font-weight:700;padding:12px 18px;background:var(--orange);color:#1c2529;border:0;cursor:pointer}.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-#result{margin-top:16px}.feed-row{background:var(--white);border:1px solid var(--line);padding:13px 16px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:14px}.feed-row a{font-weight:700;margin-right:14px}.feed-row button{padding:8px 12px}
-details.help{margin-top:22px}details.help summary{cursor:pointer;font-weight:700;color:var(--navy)}
-footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#625e57;font-size:13px}
-@media(max-width:600px){.top{height:94px;padding-inline:16px}.brand{width:min(260px,70vw);height:78px;flex-basis:min(260px,70vw)}.hero{min-height:320px;background-position:center bottom}.calendar-list{grid-template-columns:1fr}.calendar-option{min-height:unset;padding:18px}.calendar-actions a{flex:1;min-width:120px}}
-</style>
+.hero{min-height:390px;display:flex;align-items:flex-start;padding:clamp(22px,4vw,38px);background:url('./bridge-header.jpg') center bottom/cover no-repeat;border-bottom:7px solid var(--orange);margin-bottom:28px}
+.hero h1{display:inline-block;margin:0;padding:9px 16px 12px;background:rgba(18,58,89,.94);color:white;font:500 clamp(34px,6vw,58px)/1.05 Georgia,'Times New Roman',serif}
+.section-title{display:flex;align-items:baseline;gap:12px;margin:0 0 16px}.section-title h2{font:500 30px Georgia,serif;color:var(--navy);margin:0}.section-title span{font-size:14px;color:#625e57}
+footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#625e57;font-size:13px}</style>
 </head>
 <body>
 <header class="top">
@@ -46,41 +20,42 @@ footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#
 <main>
 <section class="hero" role="img" aria-label="Historic Wheeling Suspension Bridge"><h1>Wheeling Events</h1></section>
 <section aria-label="Calendar subscriptions">
-<div class="section-title"><h2>Choose your calendars</h2><span>Select All Events or one or both special categories.</span></div>
+<div class="section-title"><h2>Choose your calendars</h2><span>Follow one or more event buckets.</span></div>
+<p class="category-note">All Events includes every event, so choose it by itself. The other categories are separate buckets; you can subscribe to more than one without repeated events.</p>
 <div class="calendar-list">
-<label class="calendar-option calendar-choice"><input id="all-events" type="checkbox" checked><div><h2>All Events</h2><p>Every event in the community calendar.</p></div></label>
-<label class="calendar-option calendar-choice"><input class="event-group" type="checkbox" value="nailers"><div><h2>Wheeling Nailers</h2><p>Wheeling Nailers games.</p></div></label>
-<label class="calendar-option calendar-choice"><input class="event-group" type="checkbox" value="shopping"><div><h2>Shopping &amp; Markets</h2><p>Craft shows, holiday markets, and local shopping events.</p></div></label>
+<article class="calendar-option"><h2>All Events</h2><p>Every event in the community calendar.</p><div class="calendar-actions" data-feed="all"></div></article>
+<article class="calendar-option"><h2>SMART Centre Market</h2><p>Events associated with SMART Centre Market, including River Watches.</p><div class="calendar-actions" data-feed="smart-centre-market"></div></article>
+<article class="calendar-option"><h2>Wheeling Nailers</h2><p>Wheeling Nailers games.</p><div class="calendar-actions" data-feed="nailers"></div></article>
+<article class="calendar-option"><h2>Family Friendly · All Ages</h2><p>Events specifically identified as family-friendly or all ages.</p><div class="calendar-actions" data-feed="family-friendly"></div></article>
+<article class="calendar-option"><h2>Nightlife &amp; Evening Events</h2><p>Evening social events. This label is not an age rating.</p><div class="calendar-actions" data-feed="nightlife"></div></article>
+<article class="calendar-option"><h2>Arts &amp; Live Entertainment</h2><p>Arts, music, theatre, comedy, and live performances.</p><div class="calendar-actions" data-feed="arts-live"></div></article>
+<article class="calendar-option"><h2>Shopping &amp; Markets</h2><p>Craft shows, holiday markets, and local shopping events.</p><div class="calendar-actions" data-feed="shopping"></div></article>
 </div>
-<div class="calendar-actions subscribe-actions" aria-label="Subscribe with your calendar app">
-<a id="ios-link" href="#" aria-label="Subscribe to the selected events on iOS">iOS</a>
-<a id="android-link" class="android" href="#" aria-label="Subscribe to the selected events on Android">Android</a>
-</div>
-<p class="selection-status" id="selection-status" aria-live="polite">All Events selected.</p>
 </section>
-<footer>Wheeling Feeling · Wheeling, West Virginia · <a href="./faq.html">FAQ</a> · <a href="./support.html">Support</a><br>Bridge photograph: Rylee Jane.</footer>
+<footer>Wheeling Feeling · Wheeling, West Virginia<br>Bridge photograph: Rylee Jane.</footer>
 </main>
 <script>
 const base=new URL("./feeds/",location.href);
-const allChoice=document.getElementById("all-events");
-const groups=[...document.querySelectorAll(".event-group")];
-const iosLink=document.getElementById("ios-link");
-const androidLink=document.getElementById("android-link");
-const status=document.getElementById("selection-status");
-function updateSubscriptions(){
- const chosen=groups.filter(x=>x.checked).map(x=>x.value).sort();
- let slug;
- if(allChoice.checked){slug="all";status.textContent="All Events selected."}
- else if(chosen.length){slug=chosen.join("-");status.textContent="Combined calendar selected: "+chosen.map(x=>x==="nailers"?"Wheeling Nailers":"Shopping & Markets").join(" + ")+"."}
- else {status.textContent="Choose at least one calendar option.";for(const a of [iosLink,androidLink]){a.removeAttribute("href");a.classList.add("is-disabled");a.setAttribute("aria-disabled","true")}return}
- const https=new URL(slug+".ics",base).href;
+for(const row of document.querySelectorAll(".calendar-actions[data-feed]")){
+ const feed=row.dataset.feed+".ics";
+ const https=new URL(feed,base).href;
  const webcal=https.replace(/^https:/,"webcal:");
- iosLink.href=webcal;
- androidLink.href="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(webcal);
- for(const a of [iosLink,androidLink]){a.classList.remove("is-disabled");a.removeAttribute("aria-disabled")}
+ const ios=document.createElement("a");ios.href=webcal;ios.textContent="iOS";ios.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on iOS");
+ const android=document.createElement("a");android.href="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(webcal);android.target="_blank";android.rel="noopener";android.className="android";android.textContent="Android";android.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on Android");
+ row.append(ios,android);
 }
-allChoice.addEventListener("change",()=>{if(allChoice.checked)groups.forEach(x=>x.checked=false);updateSubscriptions()});
-groups.forEach(x=>x.addEventListener("change",()=>{if(x.checked)allChoice.checked=false;updateSubscriptions()}));
-updateSubscriptions();
+
+const menu=document.getElementById("menu");
+const toggle=document.getElementById("menu-toggle");
+function setMenuOpen(open){
+ menu.classList.toggle("open",open);
+ toggle.setAttribute("aria-expanded",String(open));
+ toggle.setAttribute("aria-label",open?"Close navigation menu":"Open navigation menu");
+}
+toggle.addEventListener("click",()=>setMenuOpen(!menu.classList.contains("open")));
+document.addEventListener("click",event=>{if(!menu.contains(event.target))setMenuOpen(false)});
+document.addEventListener("keydown",event=>{if(event.key==="Escape"&&menu.classList.contains("open")){setMenuOpen(false);toggle.focus()}});
+menu.querySelectorAll(".menu-panel a").forEach(link=>link.addEventListener("click",()=>setMenuOpen(false)));
+
 </script>
 </body></html>
