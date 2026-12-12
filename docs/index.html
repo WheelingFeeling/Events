@@ -1,116 +1,89 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#132f4c">
-  <title>Wheeling WV Community Events Calendar</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --navy: #132f4c;
-      --blue: #1769aa;
-      --paper: #f4f7fa;
-      --ink: #17212b;
-      --card: #fff;
-      --line: #d8e1e8;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font: 17px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-    main { width: min(720px, calc(100% - 32px)); margin: 48px auto; }
-    .card {
-      overflow: hidden;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      box-shadow: 0 12px 35px rgb(19 47 76 / 10%);
-    }
-    header {
-      padding: 34px;
-      color: white;
-      background: linear-gradient(135deg, var(--navy), var(--blue));
-    }
-    h1 { margin: 0 0 8px; font-size: clamp(28px, 7vw, 42px); line-height: 1.1; }
-    header p { margin: 0; opacity: .9; }
-    section { padding: 28px 34px; }
-    .buttons { display: grid; gap: 12px; margin: 22px 0; }
-    .button {
-      display: block;
-      padding: 14px 18px;
-      border: 0;
-      border-radius: 12px;
-      background: var(--blue);
-      color: white;
-      font: inherit;
-      font-weight: 700;
-      text-align: center;
-      text-decoration: none;
-      cursor: pointer;
-    }
-    .secondary { background: var(--navy); }
-    .plain { color: var(--blue); background: transparent; border: 1px solid var(--line); }
-    ol { padding-left: 22px; }
-    details { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
-    summary { cursor: pointer; font-weight: 700; }
-    .small { color: #526170; font-size: 14px; }
-    #copy-status { min-height: 24px; text-align: center; }
-    @media (prefers-color-scheme: dark) {
-      :root { --paper: #0e151c; --ink: #edf4f8; --card: #17212b; --line: #344451; }
-      .small { color: #afbec9; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17364d">
+<title>Wheeling Feeling — Community Calendar Subscriptions</title>
+<style>
+:root{--river:#17364d;--brick:#9b4036;--brass:#b28a4c;--paper:#f5f0e6;--ink:#262923;--line:#d8cdbb;--white:#fffdf8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--river)}
+.top{background:var(--river);color:#fff;padding:14px max(22px,calc((100% - 1040px)/2));display:flex;justify-content:space-between;align-items:center}
+.brand{font:700 19px Georgia,serif;letter-spacing:.02em}
+.top a{color:white;text-decoration:none;font-size:14px}
+main{width:min(1040px,calc(100% - 36px));margin:42px auto 72px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.04;color:var(--river);margin:0 0 14px}
+.lede{max-width:720px;font-size:19px;margin:0 0 30px}
+.rule{border:0;border-top:1px solid var(--line);margin:26px 0}
+.subhead{display:flex;align-items:baseline;gap:12px}
+.subhead h2{font-size:28px;color:var(--river);margin:0}
+.subhead span{color:#6b6257;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0}
+.option{border:1px solid var(--line);background:var(--white);padding:18px;display:grid;grid-template-columns:22px 1fr;gap:12px;cursor:pointer}
+.option:hover{border-color:var(--river)}
+.option input{width:18px;height:18px;accent-color:var(--river);margin:4px 0 0}
+.option strong{display:block;color:var(--river);font-size:17px}
+.option small{display:block;color:#625e57;margin-top:4px}
+.note{background:#eee5d6;border-left:4px solid var(--brass);padding:13px 16px;max-width:760px}
+.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:20px}
+button{font:inherit;font-weight:700;padding:13px 19px;background:var(--brick);color:white;border:0;cursor:pointer}
+button:hover{background:#7e322b}
+#result{margin-top:18px}
+.feed-row{background:var(--white);border:1px solid var(--line);padding:14px 16px;margin:9px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.feed-row a{font-weight:700}
+.muted{color:#625e57;font-size:14px}
+footer{border-top:1px solid var(--line);padding-top:22px;margin-top:38px;color:#625e57;font-size:14px}
+footer a{color:var(--river)}
+details{margin-top:14px}
+summary{font-weight:700;color:var(--river);cursor:pointer}
+li{margin:.4em 0}
+@media(max-width:520px){main{margin-top:28px}.feed-row{align-items:flex-start;flex-direction:column}.top{padding:12px 18px}}
+</style>
 </head>
 <body>
-  <main>
-    <article class="card">
-      <header>
-        <h1>Wheeling WV Events</h1>
-        <p>A free community calendar refreshed every day.</p>
-      </header>
-      <section>
-        <p>Subscribe once and new or changed events will automatically appear in your calendar. Completed events remain available for one year.</p>
-        <div class="buttons">
-          <a class="button" href="webcal://wheelingfeeling.github.io/Events/wheeling-events.ics">Subscribe on iPhone or Mac</a>
-          <button class="button secondary" type="button" id="copy">Copy secure calendar URL</button>
-          <a class="button plain" type="text/calendar" href="./wheeling-events.ics">Download a calendar snapshot</a>
-        </div>
-        <div id="copy-status" role="status" aria-live="polite"></div>
-
-        <details>
-          <summary>Most reliable iPhone setup</summary>
-          <ol>
-            <li>Tap <strong>Copy secure calendar URL</strong> above.</li>
-            <li>Open <strong>Settings → Apps → Calendar → Calendar Accounts</strong>.</li>
-            <li>Tap <strong>Add Account → Other → Add Subscribed Calendar</strong>.</li>
-            <li>Paste the URL and tap <strong>Next</strong>, then <strong>Save</strong>.</li>
-          </ol>
-        </details>
-
-        <details>
-          <summary>Google Calendar or Outlook</summary>
-          <p>Use your calendar's <strong>Subscribe from URL</strong> or <strong>Add calendar from internet</strong> option and paste the secure URL.</p>
-        </details>
-
-        <p class="small">This is a read-only community feed sourced from Visit Wheeling. Always confirm important details with the event organizer.</p>
-      </section>
-    </article>
-  </main>
-  <script>
-    const feed = "https://wheelingfeeling.github.io/Events/wheeling-events.ics";
-    document.querySelector("#copy").addEventListener("click", async () => {
-      const status = document.querySelector("#copy-status");
-      try {
-        await navigator.clipboard.writeText(feed);
-        status.textContent = "Secure calendar URL copied.";
-      } catch {
-        window.prompt("Copy this secure calendar URL:", feed);
-      }
-    });
-  </script>
-</body>
-</html>
+<nav class="top"><span class="brand">Wheeling Feeling</span><a href="#support">Questions or feedback?</a></nav>
+<main>
+<p class="muted">THE OHIO VALLEY · COMMUNITY CALENDAR</p>
+<h1>Make the calendar yours.</h1>
+<p class="lede">Choose the places and kinds of events you want to follow. Each selection is its own live calendar subscription, so you can add or remove it anytime in your calendar app.</p>
+<div class="subhead"><h2>Choose your calendars</h2><span>Select one or more</span></div>
+<div class="grid" id="options">
+<label class="option"><input type="checkbox" value="all"><span><strong>All Events</strong><small>Every event in the community feed.</small></span></label>
+<label class="option"><input type="checkbox" value="smart-centre-market"><span><strong>SMART Centre Market</strong><small>Events associated with SMART Centre Market, including River Watches.</small></span></label>
+<label class="option"><input type="checkbox" value="family-friendly"><span><strong>Family Friendly · All Ages</strong><small>Events identified as welcoming to families or all ages.</small></span></label>
+<label class="option"><input type="checkbox" value="nightlife"><span><strong>Nightlife & Evening Events</strong><small>Evening social events, bars, pubs, and food and wine events. This label is not an age rating.</small></span></label>
+<label class="option"><input type="checkbox" value="arts-live"><span><strong>Arts & Live Entertainment</strong><small>Arts, music, theatre, and live performances.</small></span></label>
+</div>
+<div class="note"><strong>Calendar subscriptions update automatically.</strong> The event list is not displayed here. Add the feeds you want to your calendar app; they remain separate so you can show, hide, or remove each one.</div>
+<div class="actions"><button id="add" type="button">Show my subscription links</button><span id="status" class="muted" aria-live="polite"></span></div>
+<div id="result" aria-live="polite"></div>
+<details><summary>How to subscribe on iPhone or iPad</summary><ol><li>Tap a Subscribe link below.</li><li>In Calendar, choose Add Subscription Calendar and confirm the subscription.</li><li>Or copy the feed URL and add it under Settings → Calendar → Accounts → Add Account → Other → Add Subscribed Calendar.</li></ol></details>
+<details><summary>How to subscribe on Android</summary><ol><li>Copy a feed URL using its Copy link.</li><li>On a computer, open Google Calendar and choose Other calendars → Add other calendars → From URL.</li><li>Paste the URL. Once added, it appears in the Google Calendar app on Android. Google Calendar does not currently let you add an external URL subscription directly in its mobile app.</li></ol></details>
+<section id="support"><hr class="rule"><div class="subhead"><h2>Support</h2></div><p>Questions, suggestions, or found a bug? Send me a note at <a href="mailto:tdrosenthal@icloud.com">tdrosenthal@icloud.com</a>.</p></section>
+<footer>Wheeling Feeling is a community calendar subscription project. Event information is sourced from Visit Wheeling; confirm details with the event organizer.</footer>
+</main>
+<script>
+const base="./feeds/";
+const names={"all":"All Events","smart-centre-market":"SMART Centre Market","family-friendly":"Family Friendly · All Ages","nightlife":"Nightlife & Evening Events","arts-live":"Arts & Live Entertainment"};
+document.querySelector("#add").addEventListener("click",()=>{
+ const selected=[...document.querySelectorAll("#options input:checked")].map(x=>x.value);
+ const result=document.querySelector("#result"),status=document.querySelector("#status");
+ result.replaceChildren();
+ if(!selected.length){status.textContent="Choose at least one calendar first.";return}
+ status.textContent="Your live subscription links:";
+ for(const key of selected){
+  const url=new URL(base+key+".ics",location.href).href;
+  const row=document.createElement("div");row.className="feed-row";
+  const title=document.createElement("strong");title.textContent=names[key];
+  const actions=document.createElement("div");
+  const subscribe=document.createElement("a");subscribe.href="webcal://"+url.replace(/^https?:\/\//,"");subscribe.textContent="Subscribe";subscribe.style.marginRight="16px";
+  const copy=document.createElement("button");copy.type="button";copy.textContent="Copy link";copy.style.padding="8px 12px";
+  copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(url);copy.textContent="Copied"}catch{window.prompt("Copy calendar URL",url)}});
+  actions.append(subscribe,copy);row.append(title,actions);result.append(row);
+ }
+});
+</script>
+</body></html>
