@@ -60,7 +60,7 @@ li{margin:.4em 0}
 <div class="note"><strong>Calendar subscriptions update automatically.</strong> This is a subscription page, not an event listing. Add the feeds you want to your calendar app; they remain separate so you can show, hide, or remove each one.</div>
 <div class="actions"><button id="add" type="button">Show my subscription links</button><span id="status" class="muted" aria-live="polite"></span></div>
 <div id="result" aria-live="polite"></div>
-<details><summary>How to subscribe on iPhone or iPad</summary><ol><li>Tap a Subscribe link below.</li><li>In Calendar, choose Add Subscription Calendar and confirm the subscription.</li><li>Or copy the feed URL and add it under Settings → Calendar → Accounts → Add Account → Other → Add Subscribed Calendar.</li></ol></details>
+<details><summary>Subscribe on iPhone or iPad</summary><ol><li>Tap <strong>Copy link</strong> next to the calendar you want.</li><li>Open <strong>Settings → Apps → Calendar → Calendar Accounts → Add Account → Other → Add Subscribed Calendar</strong>.</li><li>Paste the secure HTTPS URL, tap <strong>Next</strong>, then <strong>Save</strong>.</li></ol><p class="muted">If iOS reports “Validation failed” after opening a link, use this Settings method with the copied HTTPS URL instead. Avoid copying a webcal:// link.</p></details>
 <details><summary>How to subscribe on Android</summary><ol><li>Copy a feed URL using its Copy link.</li><li>On a computer, open Google Calendar and choose Other calendars → Add other calendars → From URL.</li><li>Paste the URL. Once added, it appears in the Google Calendar app on Android. Google Calendar does not currently let you add an external URL subscription directly in its mobile app.</li></ol></details>
 <section id="support"><hr class="rule"><div class="subhead"><h2>Support</h2></div><p>Questions, suggestions, or found a bug? Send me a note at <a href="mailto:tdrosenthal@icloud.com">tdrosenthal@icloud.com</a>.</p></section>
 <footer>Wheeling Feeling is a community calendar subscription project. Event information is sourced from Visit Wheeling; confirm details with the event organizer.</footer>
@@ -73,13 +73,13 @@ document.querySelector("#add").addEventListener("click",()=>{
  const result=document.querySelector("#result"),status=document.querySelector("#status");
  result.replaceChildren();
  if(!selected.length){status.textContent="Choose at least one calendar first.";return}
- status.textContent="Your live subscription links:";
+ status.textContent="Copy a secure HTTPS feed URL, then add it in your calendar app:";
  for(const key of selected){
   const url=new URL(base+key+".ics",location.href).href;
   const row=document.createElement("div");row.className="feed-row";
   const title=document.createElement("strong");title.textContent=names[key];
   const actions=document.createElement("div");
-  const subscribe=document.createElement("a");subscribe.href="webcal://"+url.replace(/^https?:\/\//,"");subscribe.textContent="Subscribe";subscribe.style.marginRight="16px";
+  const subscribe=document.createElement("a");subscribe.href=url;subscribe.textContent="Open secure .ics";subscribe.style.marginRight="16px";
   const copy=document.createElement("button");copy.type="button";copy.textContent="Copy link";copy.style.padding="8px 12px";
   copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(url);copy.textContent="Copied"}catch{window.prompt("Copy calendar URL",url)}});
   actions.append(subscribe,copy);row.append(title,actions);result.append(row);
