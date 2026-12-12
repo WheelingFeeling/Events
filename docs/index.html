@@ -35,35 +35,27 @@ footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#
 </header>
 <main>
 <section class="hero" role="img" aria-label="Historic Wheeling Suspension Bridge"><h1>Wheeling Events</h1></section>
-<section aria-labelledby="calendar-title"><div class="section-title"><h2 id="calendar-title">Choose your calendars</h2><span>Select one or more</span></div>
-<div class="grid" id="options">
-<label class="option"><input type="checkbox" value="all"><span><strong>All Events</strong><small>Every event in the community feed.</small></span></label>
-<label class="option"><input type="checkbox" value="smart-centre-market"><span><strong>SMART Centre Market</strong><small>Events associated with SMART Centre Market, including River Watches.</small></span></label>
-<label class="option"><input type="checkbox" value="family-friendly"><span><strong>Family Friendly · All Ages</strong><small>Events identified as welcoming to families or all ages.</small></span></label>
-<label class="option"><input type="checkbox" value="nightlife"><span><strong>Nightlife & Evening Events</strong><small>Evening social events. This label is not an age rating.</small></span></label>
-<label class="option"><input type="checkbox" value="arts-live"><span><strong>Arts & Live Entertainment</strong><small>Arts, music, theatre, and live performances.</small></span></label>
+<section aria-label="Calendar subscriptions">
+<div class="calendar-list">
+<article class="calendar-option"><h2>All Events</h2><p>Every event in the community feed.</p><div class="calendar-actions" data-feed="all"></div></article>
+<article class="calendar-option"><h2>SMART Centre Market</h2><p>Events associated with SMART Centre Market, including River Watches.</p><div class="calendar-actions" data-feed="smart-centre-market"></div></article>
+<article class="calendar-option"><h2>Family Friendly · All Ages</h2><p>Events identified as welcoming to families or all ages.</p><div class="calendar-actions" data-feed="family-friendly"></div></article>
+<article class="calendar-option"><h2>Nightlife & Evening Events</h2><p>Evening social events. This label is not an age rating.</p><div class="calendar-actions" data-feed="nightlife"></div></article>
+<article class="calendar-option"><h2>Arts & Live Entertainment</h2><p>Arts, music, theatre, and live performances.</p><div class="calendar-actions" data-feed="arts-live"></div></article>
 </div>
-<div class="note"><strong>Live calendar subscriptions.</strong> Choose a calendar, then copy its secure link and add it in your calendar app. Each selected calendar stays separate and updates automatically.</div>
-<div class="actions"><button id="add" type="button">Show subscription links</button><span id="status" class="muted" aria-live="polite"></span></div><div id="result" aria-live="polite"></div>
 </section>
-<details class="help"><summary>Subscribe on iPhone or iPad</summary><ol><li>Copy the secure link for your selected calendar.</li><li>Open Settings → Apps → Calendar → Calendar Accounts → Add Account → Other → Add Subscribed Calendar.</li><li>Paste the link, tap Next, then Save.</li></ol></details>
-<details class="help"><summary>Subscribe on Android</summary><ol><li>Copy a secure calendar link.</li><li>On a computer, open Google Calendar and choose Other calendars → Add other calendars → From URL.</li><li>Paste the link. It will then appear in the Google Calendar app on Android.</li></ol></details>
 <footer>Wheeling Feeling · Wheeling, West Virginia · <a href="./faq.html">FAQ</a> · <a href="./support.html">Support</a><br>Bridge photograph: <a href="https://commons.wikimedia.org/wiki/File:Wheeling_Suspension_Bridge.jpg">Wikimedia Commons</a>, public domain (U.S. National Park Service / Library of Congress).</footer>
 </main>
 <script>
-const base="./feeds/";
-const names={"all":"All Events","smart-centre-market":"SMART Centre Market","family-friendly":"Family Friendly · All Ages","nightlife":"Nightlife & Evening Events","arts-live":"Arts & Live Entertainment"};
-document.querySelector("#menu-toggle").addEventListener("click",()=>{const m=document.querySelector("#menu");m.classList.toggle("open");document.querySelector("#menu-toggle").setAttribute("aria-expanded",m.classList.contains("open"))});
-document.addEventListener("click",e=>{const m=document.querySelector("#menu");if(!m.contains(e.target)){m.classList.remove("open");document.querySelector("#menu-toggle").setAttribute("aria-expanded","false")}});
-document.querySelector("#add").addEventListener("click",()=>{
- const selected=[...document.querySelectorAll("#options input:checked")].map(x=>x.value),result=document.querySelector("#result"),status=document.querySelector("#status");result.replaceChildren();
- if(!selected.length){status.textContent="Choose at least one calendar first.";return}
- status.textContent="Copy a secure HTTPS link, then add it in your calendar app:";
- for(const key of selected){const url=new URL(base+key+".ics",location.href).href,row=document.createElement("div");row.className="feed-row";
- const title=document.createElement("strong");title.textContent=names[key];const actions=document.createElement("div");
- const open=document.createElement("a");open.href=url;open.textContent="Open .ics";
- const copy=document.createElement("button");copy.type="button";copy.textContent="Copy link";copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(url);copy.textContent="Copied"}catch{window.prompt("Copy calendar URL",url)}});
- actions.append(open,copy);row.append(title,actions);result.append(row)}
-});
+const base=new URL("./feeds/",location.href);
+for(const row of document.querySelectorAll(".calendar-actions")){
+ const feed=row.dataset.feed+".ics";
+ const https=new URL(feed,base).href;
+ const webcal=https.replace(/^https:/,"webcal:");
+ const google="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(webcal);
+ const ios=document.createElement("a");ios.href=webcal;ios.textContent="Add to iPhone / iPad";
+ const android=document.createElement("a");android.href=google;android.target="_blank";android.rel="noopener";android.className="android";android.textContent="Add to Android / Google Calendar";
+ row.append(ios,android);
+}
 </script>
 </body></html>
