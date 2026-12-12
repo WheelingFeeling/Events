@@ -1,1 +1,33 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123a59"><title>Support — Wheeling Feeling</title><style>:root{--navy:#123a59;--orange:#e87832;--paper:#f6f3eb;--ink:#202a30;--line:#d8d3c7;--white:#fffefa}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}.top{background:var(--navy);border-bottom:5px solid var(--orange);padding:16px max(20px,calc((100% - 900px)/2));display:flex;justify-content:space-between;color:white}.top a{color:white;text-decoration:none}main{max-width:850px;margin:48px auto;padding:0 22px}h1{font:500 48px Georgia,serif;color:var(--navy)}.contact{background:var(--white);border-left:6px solid var(--orange);padding:24px;margin-top:26px}a{color:var(--navy)}footer{margin-top:36px;border-top:1px solid var(--line);padding-top:18px}</style></head><body><nav class="top"><a href="./">Wheeling Feeling</a><span><a href="./faq.html">FAQ</a> · <a href="./support.html">Support</a></span></nav><main><p>WHEELING, WEST VIRGINIA</p><h1>Support</h1><p>Have a question, suggestion, or bug to report? I’d like to hear from you.</p><div class="contact"><strong>Email</strong><p><a href="mailto:tdrosenthal@icloud.com">tdrosenthal@icloud.com</a></p></div><footer><a href="./">Back to calendar choices</a> · <a href="./faq.html">Frequently asked questions</a></footer></main></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123a59"><title>Support — Wheeling Feeling</title><style>:root{--navy:#123a59;--orange:#e87832;--green:#4b8c53;--paper:#f6f3eb;--ink:#202a30;--line:#d8d3c7;--white:#fffefa}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--navy)}
+.top{height:112px;background:var(--white);border-bottom:4px solid var(--orange);display:flex;align-items:center;justify-content:space-between;padding:0 max(18px,calc((100% - 1120px)/2));position:relative;z-index:5}
+.brand{display:flex;align-items:center;width:min(260px,70vw);height:96px;color:var(--navy);text-decoration:none;flex:0 0 min(260px,70vw)}.brand img{display:block;width:100%;height:100%;object-fit:contain}
+.menu{position:relative}.menu-button{width:46px;height:42px;background:transparent;border:1px solid var(--line);color:var(--navy);display:grid;place-content:center;gap:5px;cursor:pointer}
+.menu-button span{display:block;width:20px;height:2px;background:var(--navy)}.menu-button[aria-expanded=true]{background:#eee8dc}.menu-button:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.menu-panel{display:none;position:absolute;right:0;top:50px;min-width:170px;background:var(--white);border:1px solid var(--line);box-shadow:0 8px 22px #102b3b26}
+.menu.open .menu-panel{display:block}.menu-panel a{display:block;padding:12px 16px;text-decoration:none;color:var(--navy)}.menu-panel a:hover,.menu-panel a[aria-current=page]{background:#eee8dc}
+main{width:min(1120px,calc(100% - 36px));margin:36px auto 60px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;color:var(--navy)}
+h1{font-size:clamp(38px,5vw,52px);line-height:1.1;margin:0 0 24px}
+.intro{color:#625e57;margin:-12px 0 24px}
+.faq-item{background:var(--white);border:1px solid #c9c2b4;border-top:4px solid var(--green);padding:18px 20px;margin:12px 0;box-shadow:0 2px 5px rgba(32,42,48,.05)}
+.faq-item summary{cursor:pointer;color:var(--navy);font-weight:700}.faq-item p{margin:12px 0 0}
+.contact{background:var(--white);border:1px solid #c9c2b4;border-top:5px solid var(--green);padding:24px;max-width:680px;box-shadow:0 2px 5px rgba(32,42,48,.05)}
+.contact a{font-size:20px;font-weight:700}footer{border-top:1px solid var(--line);padding-top:18px;margin-top:36px;color:#625e57;font-size:13px}
+@media(max-width:600px){.top{height:94px;padding-inline:16px}.brand{width:min(220px,calc(100vw - 110px));height:78px;flex-basis:min(220px,calc(100vw - 110px))}main{margin-top:28px}.faq-item{padding:16px}}</style></head><body><header class="top">
+<a class="brand" href="./" aria-label="Wheeling Feeling home"><img src="./wheeling-wordmark-v2.svg" alt="Wheeling W. Va."></a>
+<div class="menu" id="menu"><button class="menu-button" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button><nav class="menu-panel" aria-label="Main navigation"><a href="./">Home</a><a href="./faq.html">FAQ</a><a href="./support.html" aria-current="page">Support</a></nav></div>
+</header><main><p class="intro">Questions, suggestions, or a bug to report?</p><h1>Support</h1><div class="contact"><p>Send me a note and I’ll get back to you.</p><a href="mailto:tdrosenthal@icloud.com">tdrosenthal@icloud.com</a></div><footer>Wheeling Feeling · Wheeling, West Virginia</footer></main><script>
+const menu=document.getElementById("menu");
+const toggle=document.getElementById("menu-toggle");
+function setMenuOpen(open){
+ menu.classList.toggle("open",open);
+ toggle.setAttribute("aria-expanded",String(open));
+ toggle.setAttribute("aria-label",open?"Close navigation menu":"Open navigation menu");
+}
+toggle.addEventListener("click",()=>setMenuOpen(!menu.classList.contains("open")));
+document.addEventListener("click",event=>{if(!menu.contains(event.target))setMenuOpen(false)});
+document.addEventListener("keydown",event=>{if(event.key==="Escape"&&menu.classList.contains("open")){setMenuOpen(false);toggle.focus()}});
+menu.querySelectorAll(".menu-panel a").forEach(link=>link.addEventListener("click",()=>setMenuOpen(false)));
+</script></body></html>
