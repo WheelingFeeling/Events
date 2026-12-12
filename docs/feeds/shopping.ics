@@ -1,0 +1,348 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wheeling Events Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+SOURCE;VALUE=URI:https://wheelingcvb.com/events/
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+NAME:Shopping & Markets
+X-WR-CALNAME:Shopping & Markets
+BEGIN:VEVENT
+UID:d828159226a9f1d6ca79005952fdd25e@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Holiday at the Market
+DTSTART:20261219T170000Z
+DTEND:20261219T200000Z
+DESCRIPTION:Join us to have a magical holiday at Centre Market with your 
+ family and friends! The fun begins with a performance with the Wheeling S
+ ymphony Auxiliary's Eighth Note at 12pm. Horse drawn carriage rides will 
+ begin at 1:00pm and will last for ~2 hours. The rides cannot be reserved 
+ ahead of time and are on a first come\, first served basis. Plus - this i
+ s the perfect time to get your last minute Christmas shopping done! We ca
+ n’t wait to see you today at Centre Market! You may even be lucky enoug
+ h to run into Santa himself as he takes a last-minute break and strolls a
+ round the market (between 12 and 2pm)!\nSchedule note: One Day Only\nCate
+ gories: Shopping\nSource: https://wheelingcvb.com/events/holiday-at-the-m
+ arket/
+LOCATION:Centre Market\, 2200 Market Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/holiday-at-the-market/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:43069665cc5945cead11851ce8565381@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Oglebay Winterfest
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:Celebrate Winterfest at Oglebay in Wheeling\, WV\, with the P
+ olar Plunge\, family activities\, live entertainment\, festive drinks\, a
+ nd winter fun all weekend long. Polar Plunge Schenk Lake Dive into Ogleba
+ y’s Schenk Lake to benefit Special Olympics WV. Donate $50 to participa
+ te—pledge yourself or raise funds from others. Enjoy fun incentives bas
+ ed on donations raised. Costumes are encouraged\, and don’t forget your
+  towel! Restrooms and changing facilities will be available. For details\
+ , contact Special Olympics WV at 304-345-9310 or visit sowv.org. Winterfe
+ st Party Pine Room Get ready for a night of live music\, laughter\, and h
+ igh-energy fun! Event is free of charge and open to the public. Movie Nig
+ ht Oglebay Lodge Join us at Oglebay Lodge for a cozy movie night featurin
+ g “Timeless” by Warren Miller\, a documentary that explores the excit
+ ement of winter sports\, featuring athletes from around the globe. Event 
+ is free of charge and open to the public. Skiing & Snowboarding Winter Sp
+ orts Complex Kick off the season with winter fun for all ages at our Wint
+ er Sports Complex\, offering skiing\, snowboarding\, and scenic West Virg
+ inia views. Winter sports activities weather dependent Ice Skating Wheeli
+ ng Park Hit the ice at the newly renovated J.B. Chambers Memorial Ice Rin
+ k at our sister park just a short drive away. Zoo Oglebay Zoo Journey int
+ o a wild winter at Oglebay's acclaimed zoo. Visit indoor animals includin
+ g red pandas\, lemurs\, and sloths—or venture outside to visit select a
+ nimal inhabitants who love the winter. Outdoor exhibits open weather perm
+ itting\nCategories: Family Fun\, Festivals\, Food And Wine\, Music\, Outd
+ oors\, Shopping\, Sports\nSource: https://wheelingcvb.com/events/winterfe
+ st/
+LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/winterfest/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2ab54819e08049f596ea50ab53d814b1@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Handmade Holiday: Spring Market
+DTSTART:20270424T140000Z
+DTEND:20270424T190000Z
+DESCRIPTION:Handmade Holiday Spring is a one-day makers’ market hosted 
+ by Wheeling Heritage\, bringing together local artisans and the community
+  for a fun and accessible shopping experience. Discover a wide variety of
+  high-quality\, handcrafted goods while supporting small businesses and c
+ elebrating regional creativity. This vibrant market offers a welcoming sp
+ ace to connect with makers and shop unique\, locally made products. Follo
+ w us on Facebook or Instagram for updates.\nSchedule note: One Day Only\n
+ Categories: Art\, Shopping\nSource: https://wheelingcvb.com/events/handma
+ de-holiday-spring-market/
+LOCATION:Wheeling Artisan Center\, 1400 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/handmade-holiday-spring-market/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd2be5826f7ce6a5ef860c3331ac1695@wheelingfeeling.github.io
+DTSTAMP:20261211T033554Z
+LAST-MODIFIED:20261211T033554Z
+SUMMARY:A Dolly Christmas Craft & Vendor Fair
+DTSTART:20261210T160000Z
+DTEND:20261211T000000Z
+DESCRIPTION:Come browse handmade gifts\, boutique finds\, and festive tre
+ ats from seven local vendors. CN SCeNts Crafty Classy Boutique Rebel Spla
+ sh The Bee’s T’s Two Gents Candles V’s Sweet Treats Load It Up Come
+  hungry! Load It Up will be here serving lunch\, with loaded potatoes\, f
+ ries\, tots\, and salads available for purchase. Swing by on your lunch b
+ reak\, grab a bite\, and get a little Christmas shopping done while you
+ ’re here.\nSchedule note: One Day Only\nCategories: Holiday\, Shopping\
+ nSource: https://wheelingcvb.com/events/a-dolly-christmas-craft-vendor-fa
+ ir/
+LOCATION:The Urban Collective\, 1070 Market Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/a-dolly-christmas-craft-vendor-fair/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c6cc1f9a586c8cfc9c02d734b63c99ab@wheelingfeeling.github.io
+DTSTAMP:20261211T033554Z
+LAST-MODIFIED:20261211T033554Z
+SUMMARY:Ladies' Night at Centre Market
+DTSTART:20261210T210000Z
+DTEND:20261211T000000Z
+DESCRIPTION:Show your love for local businesses by shopping small! Grab y
+ our girls and come out to enjoy another Ladies Night at Centre Market. Pa
+ rticipating shops will be open late from 4 PM – 7 PM. Grab a bite to ea
+ t\, have a drink\, and shop till you drop! Participating Businesses Inclu
+ de…* River Valley Designs (West Side of Market)* V.C. Wares (West Side 
+ of Market)* Almost Heaven Candle Company (East Side of Market)* East Whee
+ ling Clayworks (West Side of Market)* Stone Cottage Apothecary (North of 
+ Market Houses)* Under the Elder Tree Apothecary & Healing Arts Centre (We
+ st Side of Market)* Casa Da Vino (West Side of Market)* Market Vines (Wes
+ t Side of Market)* Later Alligator (North of Market Houses)* Nicky's Urba
+ n Garden Center (East Side of Market)* Ash & Tin (East Side of Market)\nS
+ chedule note: One Day Only\nCategories: Shopping\nSource: https://wheelin
+ gcvb.com/events/ladies-night-at-centre-market/
+LOCATION:Centre Market\, 2200 Market Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/ladies-night-at-centre-market/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5f259328ba99c5dacd229f3b9abe9163@wheelingfeeling.github.io
+DTSTAMP:20261205T184834Z
+LAST-MODIFIED:20261205T184834Z
+SUMMARY:Handmade Holiday: Winter Market
+DTSTART:20261205T150000Z
+DTEND:20261205T200000Z
+DESCRIPTION:Handmade Holiday Winter Market is a one-day makers’ market 
+ hosted by Wheeling Heritage\, bringing together local artisans and the co
+ mmunity for a fun and accessible shopping experience. Discover a wide var
+ iety of high-quality\, handcrafted goods while supporting small businesse
+ s and celebrating regional creativity. This vibrant market offers a welco
+ ming space to connect with makers and shop unique\, locally made products
+ . More details coming soon. Follow us on Facebook or Instagram for update
+ s.\nSchedule note: One Day Only\nCategories: Art\, Holiday\, Shopping\nSo
+ urce: https://wheelingcvb.com/events/handmade-holiday-winter-market/
+LOCATION:Wheeling Artisan Center\, 1400 Market Street\, Wheeling\, WV 260
+ 03
+URL:https://wheelingcvb.com/events/handmade-holiday-winter-market/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2b1787102356209b202b9865e6130954@wheelingfeeling.github.io
+DTSTAMP:20261128T181650Z
+LAST-MODIFIED:20261128T181650Z
+SUMMARY:Small Business Saturday at Centre Market
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+DESCRIPTION:Make a big impact and shop local at Centre Market for Small B
+ usiness Saturday! We will host a balloon drop at 10am! Gather around the 
+ north courtyard and snag a balloon! Each balloon is filled with a deal\, 
+ discount\, gift card\, or giveaway from our local businesses. Check back 
+ here for a list of participating shops! Participating Stores:* ReSTYLE (W
+ est Side of Market)* VC Wares (West Side of Market)* River Valley Designs
+  (West Side of Market)* Michael's Beef House (Lower Market House)* Ash & 
+ Tin (East Side of Market)* East Wheeling Clayworks (West Side of Market)*
+  Grandpa Joe's Candy Shop (East Side of Market)\nSchedule note: One Day O
+ nly\nCategories: Shopping\nSource: https://wheelingcvb.com/events/small-b
+ usiness-saturday-at-centre-market/
+LOCATION:Centre Market\, 2200 Market Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/small-business-saturday-at-centre-mark
+ et/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6dcb3232c6da67f1fcf59f2a8cb27766@wheelingfeeling.github.io
+DTSTAMP:20261004T152434Z
+LAST-MODIFIED:20261004T152434Z
+SUMMARY:Oglebayfest
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261005
+DESCRIPTION:Celebrate community spirit at the 49th annual Oglebayfest. En
+ joy artisan markets\, delicious local foods\, fun contests\, a parade\, f
+ ireworks\, and more. Our own unique version of Oktoberfest\, this special
+  event celebrates our local community\, and the historic legacy of our ic
+ onic park resort here in scenic Wheeling\, West Virginia. Oglebayfest is 
+ presented by WVU Medicine.\nCategories: Art\, Family Fun\, Festivals\, Fo
+ od And Wine\, Music\, Outdoors\, Parade\, Shopping\nSource: https://wheel
+ ingcvb.com/events/oglebayfest/
+LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/oglebayfest/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d91dce38aac244e77c0e667d548f921f@wheelingfeeling.github.io
+DTSTAMP:20260825T105302Z
+LAST-MODIFIED:20260825T105302Z
+SUMMARY:Warwood Farmers Market
+DTSTART:20260825T200000Z
+DTEND:20260825T230000Z
+DESCRIPTION:Creating a stronger\, healthier community - both physicially 
+ and in civics - by becoming a weekly consumer destination for locally gro
+ wn foods and artisans.Summer market located at Garden Park in Warwood.\nS
+ chedule note: Every Tuesday\nCategories: Agricultural\, Family Fun\, Free
+  Events\, Outdoors\, Shopping\nSource: https://wheelingcvb.com/events/war
+ wood-farmers-market/
+LOCATION:Warwood Garden Park\, 1501 Warwood Avenue\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/warwood-farmers-market/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:590160c3a4a00afe613bc014c9b0f706@wheelingfeeling.github.io
+DTSTAMP:20260820T105039Z
+LAST-MODIFIED:20260820T105039Z
+SUMMARY:Ladies' Night at Centre Market
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+DESCRIPTION:Grab your girls to check out new fall arrivals and for last-m
+ inute back to school shopping or to just enjoy some much-needed girl time
+  while you eat\, drink\, and shop LOCAL!\nSchedule note: One Day Only\nCa
+ tegories: Shopping\nSource: https://wheelingcvb.com/events/ladies-night-a
+ t-centre-market/
+LOCATION:Centre Market\, 2200 Market Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/ladies-night-at-centre-market/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ef363ef9b7f013b4fe3fbb52058ff24@wheelingfeeling.github.io
+DTSTAMP:20260818T104935Z
+LAST-MODIFIED:20260818T104935Z
+SUMMARY:Warwood Farmers Market
+DTSTART:20260818T200000Z
+DTEND:20260818T230000Z
+DESCRIPTION:Creating a stronger\, healthier community - both physicially 
+ and in civics - by becoming a weekly consumer destination for locally gro
+ wn foods and artisans.Summer market located at Garden Park in Warwood.\nS
+ chedule note: Every Tuesday\nCategories: Agricultural\, Family Fun\, Free
+  Events\, Outdoors\, Shopping\nSource: https://wheelingcvb.com/events/war
+ wood-farmers-market/
+LOCATION:Warwood Garden Park\, 1501 Warwood Avenue\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/warwood-farmers-market/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab8cda528070842c29cd7acf77956580@wheelingfeeling.github.io
+DTSTAMP:20260811T110746Z
+LAST-MODIFIED:20260811T110746Z
+SUMMARY:Warwood Farmers Market
+DTSTART:20260811T200000Z
+DTEND:20260811T230000Z
+DESCRIPTION:Creating a stronger\, healthier community - both physicially 
+ and in civics - by becoming a weekly consumer destination for locally gro
+ wn foods and artisans.Summer market located at Garden Park in Warwood.\nS
+ chedule note: Every Tuesday\nCategories: Agricultural\, Family Fun\, Free
+  Events\, Outdoors\, Shopping\nSource: https://wheelingcvb.com/events/war
+ wood-farmers-market/
+LOCATION:Warwood Garden Park\, 1501 Warwood Avenue\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/warwood-farmers-market/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f0f6c690ce4155bfaa0ebfe2c0418e9@wheelingfeeling.github.io
+DTSTAMP:20260804T122110Z
+LAST-MODIFIED:20260804T122110Z
+SUMMARY:Warwood Farmers Market
+DTSTART:20260804T200000Z
+DTEND:20260804T230000Z
+DESCRIPTION:Creating a stronger\, healthier community - both physicially 
+ and in civics - by becoming a weekly consumer destination for locally gro
+ wn foods and artisans.Summer market located at Garden Park in Warwood.\nS
+ chedule note: Every Tuesday\nCategories: Agricultural\, Family Fun\, Free
+  Events\, Outdoors\, Shopping\nSource: https://wheelingcvb.com/events/war
+ wood-farmers-market/
+LOCATION:Warwood Garden Park\, 1501 Warwood Avenue\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/warwood-farmers-market/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c8b188d03b30d25ed74053a2cf81a2b@wheelingfeeling.github.io
+DTSTAMP:20260801T113617Z
+LAST-MODIFIED:20260801T113617Z
+SUMMARY:Wheeling Arts & Cultural Commission Arts Festival
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+DESCRIPTION:Join us for our annual Wheeling Arts Festival on Saturday\, A
+ ugust 1st\, 2026 at Wheeling Park from 11am-8pm! This year\, we will host
+  more artist and community vendors than ever\, who will bring a unique va
+ riety of artistic pieces to you all in one place! We will provide enterta
+ inment with not one\, but TWO\, stages featuring some of the most talente
+ d musicians from right here in the Ohio Valley and region!\nSchedule note
+ : One Day Only\nCategories: Art\, Family Fun\, Festivals\, Food And Wine\
+ , Free Events\, Music\, Outdoors\, Shopping\nSource: https://wheelingcvb.
+ com/events/wheeling-arts-cultural-commission-arts-festival/
+LOCATION:Wheeling Park\, 1801 National Road\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-arts-cultural-commission-arts
+ -festival/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c91126ff05c8ebc71c4cc18c849fc1c@wheelingfeeling.github.io
+DTSTAMP:20260727T145626Z
+LAST-MODIFIED:20260727T145626Z
+SUMMARY:Warwood Farmers Market
+DTSTART:20260728T200000Z
+DTEND:20260728T230000Z
+DESCRIPTION:Creating a stronger\, healthier community - both physicially 
+ and in civics - by becoming a weekly consumer destination for locally gro
+ wn foods and artisans.Summer market located at Garden Park in Warwood.\nS
+ chedule note: Every Tuesday\nCategories: Agricultural\, Family Fun\, Free
+  Events\, Outdoors\, Shopping\nSource: https://wheelingcvb.com/events/war
+ wood-farmers-market/
+LOCATION:Warwood Garden Park\, 1501 Warwood Avenue\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/warwood-farmers-market/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,700 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wheeling Events Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+SOURCE;VALUE=URI:https://wheelingcvb.com/events/
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+NAME:Wheeling Nailers
+X-WR-CALNAME:Wheeling Nailers
+BEGIN:VEVENT
+UID:ab4b153ec65b3b001a7f3eb0c81d7df5@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
+DTSTART:20261220T001000Z
+DTEND:20261220T021000Z
+DESCRIPTION:Reindeer Games Holiday Themed Family Games Related Links: Wat
+ ch Live Listen Live Wheeling Nailers Facebook Wheeling Nailers Instagram\
+ nSchedule note: One Day Only\nCategories: Sports\nSource: https://wheelin
+ gcvb.com/events/wheeling-nailers-vs-cincinnati-cyclones-3/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-cincinnati-cyclone
+ s-3/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:24f8a343bd3634f5952be1950421e86a@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
+DTSTART:20261220T211000Z
+DTEND:20261220T231000Z
+DESCRIPTION:Sunday Skate Related Links: Watch Live Listen Live Wheeling N
+ ailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\n
+ Categories: Sports\nSource: https://wheelingcvb.com/events/wheeling-naile
+ rs-vs-cincinnati-cyclones-4/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-cincinnati-cyclone
+ s-4/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:999d886a756c1cb2d8f9f88f3a0186c8@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
+DTSTART:20261227T001000Z
+DTEND:20261227T021000Z
+DESCRIPTION:Bluey Night is back! Join us on Saturday\, December 26th\, an
+ d bring the kids out for a night of Nailers hockey and family fun. Plus\,
+  don’t miss the chance to meet Bluey in person! Meet Bluey! Related Lin
+ ks: Watch Live Listen Live Wheeling Nailers Facebook Wheeling Nailers Ins
+ tagram\nSchedule note: One Day Only\nCategories: Sports\nSource: https://
+ wheelingcvb.com/events/wheeling-nailers-vs-cincinnati-cyclones-5/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-cincinnati-cyclone
+ s-5/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e6fea68a72dbbac5f2d6615e64f65d65@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Bloomington Bison
+DTSTART:20261231T231000Z
+DTEND:20270101T011000Z
+DESCRIPTION:Kids NYE Ft. Air Entertainment Ramp Acrobatics Performance Po
+ st Game N.Y.E. Toast! Related Links: Watch Live Listen Live Wheeling Nail
+ ers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\nCat
+ egories: Sports\nSource: https://wheelingcvb.com/events/wheeling-nailers-
+ vs-bloomington-bison/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-bloomington-bison/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3926e9ffe329483a7a5e3b41fdeaa3d2@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Kalamazoo Wings
+DTSTART:20270103T001000Z
+DTEND:20270103T021000Z
+DESCRIPTION:FULL STRENGTH HEALTH NIGHT Related Links: Watch Live Listen L
+ ive Wheeling Nailers Facebook Wheeling Nailers Instagram\nSchedule note: 
+ One Day Only\nCategories: Sports\nSource: https://wheelingcvb.com/events/
+ wheeling-nailers-vs-kalamazoo-wings-3/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-kalamazoo-wings-3/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8aafffb78344d1bd6fe379253a96f9f7@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Toledo Walleye
+DTSTART:20270109T001000Z
+DTEND:20270109T021000Z
+DESCRIPTION:FROSTY FRIDAY Related Links: Watch Live Listen Live Wheeling 
+ Nailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\
+ nCategories: Sports\nSource: https://wheelingcvb.com/events/wheeling-nail
+ ers-vs-toledo-walleye-3/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-toledo-walleye-3/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67fa8568f3a7dfd80ef1f0aed3a713d8@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Tulsa Oilers
+DTSTART:20270123T001000Z
+DTEND:20270123T021000Z
+DESCRIPTION:FROSTY FRIDAY Related Links: Watch Live Listen Live Wheeling 
+ Nailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\
+ nCategories: Sports\nSource: https://wheelingcvb.com/events/wheeling-nail
+ ers-vs-toledo-walleye-4/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-toledo-walleye-4/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:200798ba50610b5ae762aec4744fac8b@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Tulsa Oilers
+DTSTART:20270124T001000Z
+DTEND:20270124T021000Z
+DESCRIPTION:Nailers Survival Night Scouts Night Arena Wide Tribal Competi
+ tion Related Links: Watch Live Listen Live Wheeling Nailers Facebook Whee
+ ling Nailers Instagram\nSchedule note: One Day Only\nCategories: Sports\n
+ Source: https://wheelingcvb.com/events/wheeling-nailers-vs-tulsa-oilers/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-tulsa-oilers/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b59cf5dd30a4784c5ce3cb5138fdb16@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Orlando Solar Bears
+DTSTART:20270130T001000Z
+DTEND:20270130T021000Z
+DESCRIPTION:FROSTY FRIDAY Related Links: Watch Live Listen Live Wheeling 
+ Nailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\
+ nCategories: Sports\nSource: https://wheelingcvb.com/events/wheeling-nail
+ ers-vs-orlando-solar-bears/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-orlando-solar-bear
+ s/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20dd8d7d5cd4f0e1ac540a9570c3da35@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Orlando Solar Bears
+DTSTART:20270131T001000Z
+DTEND:20270131T021000Z
+DESCRIPTION:Bluey Night Meet Bluey! Related Links: Watch Live Listen Live
+  Wheeling Nailers Facebook Wheeling Nailers Instagram\nSchedule note: One
+  Day Only\nCategories: Sports\nSource: https://wheelingcvb.com/events/whe
+ eling-nailers-vs-orlando-solar-bears-2/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-orlando-solar-bear
+ s-2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f3a3a628afa83b3e24de4e99fa455bb@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Orlando Solar Bears
+DTSTART:20270131T211000Z
+DTEND:20270131T231000Z
+DESCRIPTION:SUNDAY SKATE Related Links: Watch Live Listen Live Wheeling N
+ ailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\n
+ Categories: Sports\nSource: https://wheelingcvb.com/events/wheeling-naile
+ rs-vs-orlando-solar-bears-3/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-orlando-solar-bear
+ s-3/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc3ed2f98b586b0b919a4d517bb15316@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Trenton Ironhawks
+DTSTART:20270206T001000Z
+DTEND:20270206T021000Z
+DESCRIPTION:FROSTY FRIDAY Related Links: Watch Live Listen Live Wheeling 
+ Nailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\
+ nCategories: Sports\nSource: https://wheelingcvb.com/events/wheeling-nail
+ ers-vs-trenton-ironhawks/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-trenton-ironhawks/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:30e3c3e8f363603b4c6c8409bffa1b4a@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
+DTSTART:20270207T211000Z
+DTEND:20270207T231000Z
+DESCRIPTION:FAITH AND FAMILY NIGHT Related Links: Watch Live Listen Live 
+ Wheeling Nailers Facebook Wheeling Nailers Instagram\nSchedule note: One 
+ Day Only\nCategories: Sports\nSource: https://wheelingcvb.com/events/whee
+ ling-nailers-vs-cincinnati-cyclones-6/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-cincinnati-cyclone
+ s-6/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c4c09e72348d8d268976a612815b0f3d@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
+DTSTART:20270214T001000Z
+DTEND:20270214T021000Z
+DESCRIPTION:Backyard Sports Night Meet Pablo Sanchez Rep your Youth Sport
+  Try out the new Backyard Sports Games Related Links: Watch Live Listen L
+ ive Wheeling Nailers Facebook Wheeling Nailers Instagram\nSchedule note: 
+ One Day Only\nCategories: Sports\nSource: https://wheelingcvb.com/events/
+ wheeling-nailers-vs-cincinnati-cyclones-7/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-cincinnati-cyclone
+ s-7/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8424477b298fee62d7bacd3340545d42@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Bloomington Bison
+DTSTART:20270227T001000Z
+DTEND:20270227T021000Z
+DESCRIPTION:FROSTY FRIDAY Related Links: Watch Live Listen Live Wheeling 
+ Nailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\
+ nCategories: Sports\nSource: https://wheelingcvb.com/events/wheeling-nail
+ ers-vs-bloomington-bison-2/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-bloomington-bison-
+ 2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:653f867a799c5d3fbab826f17da137e7@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Bloomington Bison
+DTSTART:20270228T001000Z
+DTEND:20270228T021000Z
+DESCRIPTION:Wizards and Wands Wand Giveaway Related Links: Watch Live Lis
+ ten Live Wheeling Nailers Facebook Wheeling Nailers Instagram\nSchedule n
+ ote: One Day Only\nCategories: Sports\nSource: https://wheelingcvb.com/ev
+ ents/wheeling-nailers-vs-bloomington-bison-3/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-bloomington-bison-
+ 3/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5deef84b135c2590102d100a3265bc79@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Fort Wayne Komets
+DTSTART:20270228T211000Z
+DTEND:20270228T231000Z
+DESCRIPTION:SUNDAY SKATE Related Links: Watch Live Listen Live Wheeling N
+ ailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\n
+ Categories: Sports\nSource: https://wheelingcvb.com/events/wheeling-naile
+ rs-vs-fort-wayne-komets-2/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-fort-wayne-komets-
+ 2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15942d489f66ee830abc2dfe036059e8@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Norfolk Admirals
+DTSTART:20270313T001000Z
+DTEND:20270313T021000Z
+DESCRIPTION:FROSTY FRIDAY Related Links: Watch Live Listen Live Wheeling 
+ Nailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\
+ nCategories: Sports\nSource: https://wheelingcvb.com/events/wheeling-nail
+ ers-vs-norfolk-admirals/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-norfolk-admirals/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf882e0e461950ba9b40a131ddab80@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Norfolk Admirals
+DTSTART:20270314T001000Z
+DTEND:20270314T021000Z
+DESCRIPTION:Lucky to be a Nailer St. Patricks Day Celebration Related Lin
+ ks: Watch Live Listen Live Wheeling Nailers Facebook Wheeling Nailers Ins
+ tagram\nSchedule note: One Day Only\nCategories: Sports\nSource: https://
+ wheelingcvb.com/events/wheeling-nailers-vs-norfolk-admirals-2/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-norfolk-admirals-2
+ /
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:33c5d74911027282d5831b1ca8714cb9@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Norfolk Admirals
+DTSTART:20270314T201000Z
+DTEND:20270314T221000Z
+DESCRIPTION:SUNDAY SKATE Related Links: Watch Live Listen Live Wheeling N
+ ailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\n
+ Categories: Sports\nSource: https://wheelingcvb.com/events/wheeling-naile
+ rs-vs-norfolk-admirals-3/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-norfolk-admirals-3
+ /
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2b57f15d4718310a9e30574fb4b95332@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Trenton Ironhawks
+DTSTART:20270326T231000Z
+DTEND:20270327T011000Z
+DESCRIPTION:FROSTY FRIDAY Related Links: Watch Live Listen Live Wheeling 
+ Nailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\
+ nCategories: Sports\nSource: https://wheelingcvb.com/events/wheeling-nail
+ ers-vs-trenton-ironhawks-2/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-trenton-ironhawks-
+ 2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb0862141e2e2752f2c197597834d466@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Trenton Ironhawks
+DTSTART:20270327T231000Z
+DTEND:20270328T011000Z
+DESCRIPTION:NAILERSCRAFT Related Links: Watch Live Listen Live Wheeling N
+ ailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\n
+ Categories: Sports\nSource: https://wheelingcvb.com/events/wheeling-naile
+ rs-vs-trenton-ironhawks-3/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-trenton-ironhawks-
+ 3/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:37c0e5e2dc4e803a88d5ffbb3b5f2a30@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
+DTSTART:20270331T231000Z
+DTEND:20270401T011000Z
+DESCRIPTION:Related Links: Watch Live Listen Live Wheeling Nailers Facebo
+ ok Wheeling Nailers Instagram\nSchedule note: One Day Only\nCategories: S
+ ports\nSource: https://wheelingcvb.com/events/wheeling-nailers-vs-trenton
+ -ironhawks-4/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-trenton-ironhawks-
+ 4/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e111a9f1cd67e76fda34fb0e9d6d0ce@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Toledo Walleye
+DTSTART:20270402T231000Z
+DTEND:20270403T011000Z
+DESCRIPTION:Romance at the Rink Chance to Meet and Purchase from Indie Au
+ thors Related Links: Watch Live Listen Live Wheeling Nailers Facebook Whe
+ eling Nailers Instagram\nSchedule note: One Day Only\nCategories: Sports\
+ nSource: https://wheelingcvb.com/events/wheeling-nailers-vs-toledo-walley
+ e-5/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-toledo-walleye-5/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ff0a48684902e525d879d7142a3f4528@wheelingfeeling.github.io
+DTSTAMP:20261212T203317Z
+LAST-MODIFIED:20261212T203317Z
+SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
+DTSTART:20270410T231000Z
+DTEND:20270411T011000Z
+DESCRIPTION:Fan Appreciation Game Show Chance to win prizes through Game 
+ Show segments Related Links: Watch Live Listen Live Wheeling Nailers Face
+ book Wheeling Nailers Instagram\nSchedule note: One Day Only\nCategories:
+  Sports\nSource: https://wheelingcvb.com/events/wheeling-nailers-vs-cinci
+ nnati-cyclones-8/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-cincinnati-cyclone
+ s-8/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0487d333b50227acc0ba14a71ebbb00e@wheelingfeeling.github.io
+DTSTAMP:20261206T184532Z
+LAST-MODIFIED:20261206T184532Z
+SUMMARY:Wheeling Nailers vs. Fort Wayne Komets
+DTSTART:20261206T211000Z
+DTEND:20261206T231000Z
+DESCRIPTION:Sensory Day No Goal Horn and No Strobe/Flashing Lights Post G
+ ame Skating Related Links: Watch Live Listen Live Wheeling Nailers Facebo
+ ok Wheeling Nailers Instagram\nSchedule note: One Day Only\nCategories: S
+ ports\nSource: https://wheelingcvb.com/events/wheeling-nailers-vs-fort-wa
+ yne-komets/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-fort-wayne-komets/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e0d112698269fc3f9e416e55772bfa7@wheelingfeeling.github.io
+DTSTAMP:20261205T184834Z
+LAST-MODIFIED:20261205T184834Z
+SUMMARY:Wheeling Nailers vs. Indy Fuel
+DTSTART:20261206T001000Z
+DTEND:20261206T021000Z
+DESCRIPTION:Spike's Candy Kingdom Teddy Bear Toss Holiday Village Related
+  Links: Watch Live Listen Live Wheeling Nailers Facebook Wheeling Nailers
+  Instagram\nSchedule note: One Day Only\nCategories: Sports\nSource: http
+ s://wheelingcvb.com/events/wheeling-nailers-vs-indy-fuel-3/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-indy-fuel-3/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42a381dfef0b6be0ed3478948fde6ac5@wheelingfeeling.github.io
+DTSTAMP:20261204T191234Z
+LAST-MODIFIED:20261204T191234Z
+SUMMARY:Wheeling Nailers vs. Indy Fuel
+DTSTART:20261205T001000Z
+DTEND:20261205T021000Z
+DESCRIPTION:Frosty Friday Related Links: Watch Live Listen Live Wheeling 
+ Nailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\
+ nCategories: Sports\nSource: https://wheelingcvb.com/events/wheeling-nail
+ ers-vs-indy-fuel-2/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-indy-fuel-2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0e7254b4d1fdce68d3477cceabf3d931@wheelingfeeling.github.io
+DTSTAMP:20261125T195819Z
+LAST-MODIFIED:20261125T195819Z
+SUMMARY:Cranberry Crawl
+DTSTART:20261125T230000Z
+DTEND:20261126T010000Z
+DESCRIPTION:Call all of your friends & family because the night before Th
+ anksgiving it’s the Cranberry Crawl in downtown Wheeling.Hit all five b
+ ars —- Bridge Tavern & Grill- WesBanco Arena (The Club during the Naile
+ rs game)- Waterfront Hall- River Cityand end late at Esoterica* The Club 
+ stop at WesBanco Arena will require the purchase of a Wheeling Nailers ti
+ cket.No other bar stop requires a ticket.\nSchedule note: One Day Only\nC
+ ategories: Food And Wine\, Holiday\nSource: https://wheelingcvb.com/event
+ s/cranberry-crawl/
+URL:https://wheelingcvb.com/events/cranberry-crawl/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:414f5b79486b82318f618a89e8503054@wheelingfeeling.github.io
+DTSTAMP:20261125T195819Z
+LAST-MODIFIED:20261125T195819Z
+SUMMARY:Wheeling Nailers vs. Indy Fuel
+DTSTART:20261126T001000Z
+DTEND:20261126T021000Z
+DESCRIPTION:Thanksgiving Eve Wrestling Ft. IWC Wrestling [Pregame + Both 
+ Intermissions] Related Links: Watch Live Listen Live Wheeling Nailers Fac
+ ebook Wheeling Nailers Instagram\nSchedule note: One Day Only\nCategories
+ : Sports\nSource: https://wheelingcvb.com/events/wheeling-nailers-vs-indy
+ -fuel/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-indy-fuel/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c461512d54ce14daa1cb717c1a5f90fd@wheelingfeeling.github.io
+DTSTAMP:20261122T175242Z
+LAST-MODIFIED:20261122T175242Z
+SUMMARY:Wheeling Nailers vs. Kalamazoo Wings
+DTSTART:20261122T211000Z
+DTEND:20261122T231000Z
+DESCRIPTION:Sunday Skate Related Links: Watch Live Listen Live Wheeling N
+ ailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\n
+ Categories: Sports\nSource: https://wheelingcvb.com/events/wheeling-naile
+ rs-vs-kalamazoo-wings-2/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-kalamazoo-wings-2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af8d229aed9f185097395b7dd8e90dc8@wheelingfeeling.github.io
+DTSTAMP:20261121T173720Z
+LAST-MODIFIED:20261121T173720Z
+SUMMARY:Wheeling Nailers vs. Kalamazoo Wings
+DTSTART:20261122T001000Z
+DTEND:20261122T021000Z
+DESCRIPTION:Related Links: Watch Live Listen Live Wheeling Nailers Facebo
+ ok Wheeling Nailers Instagram\nSchedule note: One Day Only\nCategories: S
+ ports\nSource: https://wheelingcvb.com/events/wheeling-nailers-vs-kalamaz
+ oo-wings/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-kalamazoo-wings/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:814387dda8e181b5e45e3ef12cfea3bb@wheelingfeeling.github.io
+DTSTAMP:20261113T175037Z
+LAST-MODIFIED:20261113T175037Z
+SUMMARY:Wheeling Nailers vs. Toledo Walleye
+DTSTART:20261114T001000Z
+DTEND:20261114T021000Z
+DESCRIPTION:Military and First Responder Appreciation Night National Guar
+ d Repel Ceremony Frosty Friday Related Links: Watch Live Listen Live Whee
+ ling Nailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day 
+ Only\nCategories: Sports\nSource: https://wheelingcvb.com/events/wheeling
+ -nailers-vs-toledo-walleye-2/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-toledo-walleye-2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e10e2cf18f4c5092f4bc60df6c0761c0@wheelingfeeling.github.io
+DTSTAMP:20261101T165007Z
+LAST-MODIFIED:20261101T165007Z
+SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
+DTSTART:20261101T211000Z
+DTEND:20261101T231000Z
+DESCRIPTION:Sunday Skate Related Links: Watch Live Listen Live Wheeling N
+ ailers Facebook Wheeling Nailers Instagram\nSchedule note: One Day Only\n
+ Categories: Sports\nSource: https://wheelingcvb.com/events/wheeling-naile
+ rs-vs-cincinnati-cyclones-2/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-cincinnati-cyclone
+ s-2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:607b4348ca48bb3f32285f8fbcf28c79@wheelingfeeling.github.io
+DTSTAMP:20261031T154610Z
+LAST-MODIFIED:20261031T154610Z
+SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
+DTSTART:20261031T231000Z
+DTEND:20261101T011000Z
+DESCRIPTION:Nailers Nightmare Table and Treat from Partners of the Wheeli
+ ng Nailers Spooky and Sporty Haunted House Related Links Watch Live Liste
+ n Live Wheeling Nailers Facebook Wheeling Nailers Instagram\nSchedule not
+ e: One Day Only\nCategories: Sports\nSource: https://wheelingcvb.com/even
+ ts/wheeling-nailers-vs-cincinnati-cyclones/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-cincinnati-cyclone
+ s/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08b433f8dc4b3ffd03af7d70e8191a3e@wheelingfeeling.github.io
+DTSTAMP:20261024T140202Z
+LAST-MODIFIED:20261024T140202Z
+SUMMARY:Opening Night Pre-Party ft The Trainjumpers
+DTSTART:20261024T210000Z
+DTEND:20261024T230000Z
+DESCRIPTION:The party starts BEFORE the puck drops! We're kicking off Whe
+ eling Nailers Opening Night tomorrow\, October 24\, with live music from 
+ The Trainjumpers on the outdoor patio at WesBanco Arena! Pre-party starts
+  at 5 PM!Grab a drink\, enjoy some live music\, and get ready for a great
+  night of Nailers hockey! Puck drops at 7:10 PM against the Toledo Walley
+ e! A game ticket is required to enter the arena for the game.See you ther
+ e!\nSchedule note: One Day Only\nCategories: Food And Wine\, Free Events\
+ , Music\, Outdoors\, Sports\nSource: https://wheelingcvb.com/events/openi
+ ng-night-pre-party-ft-the-trainjumpers/
+LOCATION:WesBanco Arena Patio\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/opening-night-pre-party-ft-the-trainju
+ mpers/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5112349648c031ddbc0e6f5f72743c6b@wheelingfeeling.github.io
+DTSTAMP:20261024T140202Z
+LAST-MODIFIED:20261024T140202Z
+SUMMARY:Wheeling Nailers vs. Toledo Walleye
+DTSTART:20261024T231000Z
+DTEND:20261025T011000Z
+DESCRIPTION:The Opening Night Circus Ft. Rachel Clement Ice Skating and F
+ ire Act Related Links Watch Live Listen Live Wheeling Nailers Facebook Wh
+ eeling Nailers Instagram\nSchedule note: One Day Only\nCategories: Sports
+ \nSource: https://wheelingcvb.com/events/wheeling-nailers-vs-toledo-walle
+ ye/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/wheeling-nailers-vs-toledo-walleye/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26cbf80bf14f9d942681f4aac144400d@wheelingfeeling.github.io
+DTSTAMP:20261009T170153Z
+LAST-MODIFIED:20261009T170153Z
+SUMMARY:Preseason: Wheeling Nailers vs. Fort Wayne Komets
+DTSTART:20261009T231000Z
+DTEND:20261010T011000Z
+DESCRIPTION:PRESEASON GAME The game is FREE and will be general admission
+ \, with seating available on a first come\, first serve basis. Season Tic
+ ket Members will still have early access through the Season Ticket Member
+  door! Related Links Watch Live Listen Live Wheeling Nailers Facebook Whe
+ eling Nailers Instagram\nSchedule note: One Day Only\nCategories: Free Ev
+ ents\, Sports\nSource: https://wheelingcvb.com/events/preseason-wheeling-
+ nailers-vs-fort-wayne-komets/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/preseason-wheeling-nailers-vs-fort-way
+ ne-komets/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
