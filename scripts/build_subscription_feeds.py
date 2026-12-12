@@ -37,30 +37,24 @@ def event_properties(event: list[str]) -> dict[str,str]:
     return result
 
 def labels(props: dict[str,str]) -> set[str]:
+    """Return zero or one focused category per event; only All intentionally overlaps."""
     summary=props.get("SUMMARY","")
-    desc=props.get("DESCRIPTION","").replace("\\n"," ").replace("\\, ",", ")
-    location=props.get("LOCATION","").replace("\\, ",", ")
-    searchable=" ".join((summary,desc,location)).casefold()
+    description=props.get("DESCRIPTION","")
+    desc=description.replace("\\n"," ").replace("\\, ",", ").casefold()
+    location=props.get("LOCATION","").replace("\\, ",", ").casefold()
+    searchable=" ".join((summary.casefold(),desc,location))
     categories=set()
-    m=re.search(r"(?:^|\\n)Categories:\s*(.*?)(?:\\n|$)", props.get("DESCRIPTION",""), re.I)
+    m=re.search(r"(?:^|\\n)Categories:\s*(.*?)(?:\\n|$)", description, re.I)
     if m:
         categories={x.strip().casefold() for x in re.split(r"\\,",m.group(1))}
-    tags={"all"}
-    # Retain the original feeds so existing subscriber URLs continue updating.
-    if "smart centre market" in searchable or "river watch" in searchable or "river watches" in searchable:
-        tags.add("smart-centre-market")
-    family_terms=("family fun" in categories or "all ages" in searchable or "all-ages" in searchable
-                  or "families and children" in searchable or "children of all ages" in searchable
-                  or "family-friendly" in searchable or "family friendly" in searchable)
-    if family_terms: tags.add("family-friendly")
-    night_venues=("bar","pub","brewery","casino","wine","cocktail","lounge")
-    nightlife=("food and wine" in categories or any(x in searchable for x in night_venues)
-                              or re.search(r"\b(21\+|21 and over|adults only|nightlife|late night)\b",searchable))
-    if nightlife: tags.add("nightlife")
-    if any(x in categories for x in ("art","music","theater","theatre","comedy")):
-        tags.add("arts-live")
-    if re.search(r"\b(?:wheeling\s+)?nailers\b", searchable):
-        tags.add("nailers")
+
+    # Assign one primary bucket. The order keeps the named special-interest feeds distinct.
+    if re.search(r"\b(?:wheeling\s+)?nailers\b", summary, re.I):
+        return {"nailers"}
+    if ("smart centre market" in location
+            or "smart-centre-market" in desc
+            or re.search(r"\briver watches?\b", summary, re.I)):
+        return {"smart-centre-market"}
     shopping_terms=re.search(
         r"\b(craft\s+(?:fair|show|market)|holiday\s+(?:market|bazaar|craft\s+show)|"
         r"christmas\s+(?:market|bazaar|craft\s+show)|vendor\s+(?:fair|market|show)|"
@@ -69,8 +63,20 @@ def labels(props: dict[str,str]) -> set[str]:
         searchable,
     )
     if "shopping" in categories or "antiques" in categories or shopping_terms:
-        tags.add("shopping")
-    return tags
+        return {"shopping"}
+    nightlife=( "food and wine" in categories
+        or re.search(r"\b(?:bar|pub|brewery|casino|wine|cocktail|lounge|nightlife|late night)\b",searchable)
+        or re.search(r"\b(21\+|21 and over|adults only)\b",searchable))
+    if nightlife:
+        return {"nightlife"}
+    if any(x in categories for x in ("art","music","theater","theatre","comedy")):
+        return {"arts-live"}
+    family_terms=("family fun" in categories or "all ages" in searchable or "all-ages" in searchable
+                  or "families and children" in searchable or "children of all ages" in searchable
+                  or "family-friendly" in searchable or "family friendly" in searchable)
+    if family_terms:
+        return {"family-friendly"}
+    return set()
 
 def main() -> None:
     raw=MASTER.read_text(encoding="utf-8")
@@ -85,15 +91,15 @@ def main() -> None:
     if not events: raise SystemExit("Master calendar has no events")
 
     groups={
-        # Legacy URLs remain available for existing subscribers.
+        # All is a complete feed; focused feeds use exclusive primary buckets.
         "all":("All Wheeling Events",lambda tags: True),
         "smart-centre-market":("SMART Centre Market Events",lambda tags:"smart-centre-market" in tags),
+        "nailers":("Wheeling Nailers",lambda tags:"nailers" in tags),
         "family-friendly":("Family Friendly — All Ages",lambda tags:"family-friendly" in tags),
         "nightlife":("Nightlife & Evening Events",lambda tags:"nightlife" in tags),
         "arts-live":("Arts & Live Entertainment",lambda tags:"arts-live" in tags),
-        # New selections produce one combined feed, preventing repeats when groups overlap.
-        "nailers":("Wheeling Nailers",lambda tags:"nailers" in tags),
         "shopping":("Shopping & Markets",lambda tags:"shopping" in tags),
+        # Preserve this URL for anyone who used the earlier combined selection.
         "nailers-shopping":("Wheeling Nailers and Shopping & Markets",
                            lambda tags:bool(tags & {"nailers","shopping"})),
     }
