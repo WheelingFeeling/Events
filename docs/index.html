@@ -8,12 +8,12 @@
 <style>
 :root{--river:#123a59;--brick:#e87832;--brass:#e4b84b;--paper:#f6f3eb;--ink:#202a30;--line:#d8d3c7;--white:#fffefa;--green:#4b8c53}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}.top{border-bottom:5px solid var(--brick)}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}.top{border-bottom:5px solid var(--brick)}.navmenu{position:relative}.navmenu summary{list-style:none;color:#fff;cursor:pointer}.navmenu summary::-webkit-details-marker{display:none}.navmenu div{position:absolute;right:0;top:35px;z-index:5;min-width:150px;background:var(--white);border:1px solid var(--line);box-shadow:0 4px 12px #0002}.navmenu div a{display:block;padding:10px 14px;color:var(--river);text-decoration:none}.navmenu div a:hover{background:var(--paper)}
 a{color:var(--river)}
 .top{background:var(--river);color:#fff;padding:14px max(22px,calc((100% - 1040px)/2));display:flex;justify-content:space-between;align-items:center}
 .brand{font:700 19px Georgia,serif;letter-spacing:.02em}
 .top a{color:white;text-decoration:none;font-size:14px}
-main{width:min(1040px,calc(100% - 36px));margin:42px auto 72px}.hero{position:relative;padding:30px 30px 30px 34px;margin:0 0 28px;background:var(--river);color:#fff;border-left:8px solid var(--brick);overflow:hidden}.hero:after{content:"";position:absolute;width:270px;height:270px;right:-68px;top:-105px;border:2px solid rgb(255 255 255 / .18);border-radius:50%;box-shadow:0 0 0 18px rgb(255 255 255 / .04),0 0 0 38px rgb(255 255 255 / .04)}.hero .kicker{color:#f4c64d}.hero h1{color:white}.hero .lede{position:relative;z-index:1;max-width:700px}
+main{width:min(1040px,calc(100% - 36px));margin:42px auto 72px}.hero{min-height:390px;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(28px,6vw,58px);margin:0 0 38px;background:linear-gradient(0deg,rgba(7,27,42,.82),rgba(7,27,42,.06) 75%),url("https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Wheeling_Suspension_Bridge.jpg/1280px-Wheeling_Suspension_Bridge.jpg") center 48%/cover no-repeat;color:white;border-bottom:7px solid var(--brick)}.hero h1{color:white;font-size:clamp(44px,8vw,80px);max-width:760px;margin:0 0 6px}.hero .kicker{color:#f4c64d;font-weight:800;letter-spacing:.14em}.hero .lede{font-size:20px;margin:0 0 16px}.hero-link{position:relative;z-index:1;color:white;font-weight:700;text-decoration:none;border-bottom:2px solid #e87832;width:max-content;padding:0 0 5px}.hero{position:relative;padding:30px 30px 30px 34px;margin:0 0 28px;background:var(--river);color:#fff;border-left:8px solid var(--brick);overflow:hidden}.hero:after{content:"";position:absolute;width:270px;height:270px;right:-68px;top:-105px;border:2px solid rgb(255 255 255 / .18);border-radius:50%;box-shadow:0 0 0 18px rgb(255 255 255 / .04),0 0 0 38px rgb(255 255 255 / .04)}.hero .kicker{color:#f4c64d}.hero h1{color:white}.hero .lede{position:relative;z-index:1;max-width:700px}
 h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500}
 h1{font-size:clamp(36px,6vw,58px);line-height:1.04;color:var(--river);margin:0 0 14px}
 .lede{max-width:720px;font-size:19px;margin:0 0 30px}
@@ -44,12 +44,12 @@ li{margin:.4em 0}
 </style>
 </head>
 <body>
-<nav class="top"><span class="brand">Wheeling Feeling</span><a href="#support">Questions or feedback?</a></nav>
+<nav class="top"><a class="brand" href="./">Wheeling Feeling</a><details class="navmenu"><summary>More</summary><div><a href="./faq.html">FAQ</a><a href="./support.html">Support</a></div></details></nav>
 <main>
 <p class="muted">THE OHIO VALLEY · COMMUNITY CALENDAR</p>
 <h1>Make the calendar yours.</h1>
 <p class="lede">Choose the places and kinds of events you want to follow. Each selection is its own live calendar subscription, so you can add or remove it anytime in your calendar app.</p>
-<div class="subhead"><h2>Choose your calendars</h2><span>Select one or more</span></div>
+<div class="subhead" id="calendars"><h2>Choose your calendars</h2><span>Select one or more</span></div>
 <div class="grid" id="options">
 <label class="option"><input type="checkbox" value="all"><span><strong>All Events</strong><small>Every event in the community feed.</small></span></label>
 <label class="option"><input type="checkbox" value="smart-centre-market"><span><strong>SMART Centre Market</strong><small>Events associated with SMART Centre Market, including River Watches.</small></span></label>
@@ -62,8 +62,8 @@ li{margin:.4em 0}
 <div id="result" aria-live="polite"></div>
 <details><summary>Subscribe on iPhone or iPad</summary><ol><li>Tap <strong>Copy link</strong> next to the calendar you want.</li><li>Open <strong>Settings → Apps → Calendar → Calendar Accounts → Add Account → Other → Add Subscribed Calendar</strong>.</li><li>Paste the secure HTTPS URL, tap <strong>Next</strong>, then <strong>Save</strong>.</li></ol><p class="muted">If iOS reports “Validation failed” after opening a link, use this Settings method with the copied HTTPS URL instead. Avoid copying a webcal:// link.</p></details>
 <details><summary>How to subscribe on Android</summary><ol><li>Copy a feed URL using its Copy link.</li><li>On a computer, open Google Calendar and choose Other calendars → Add other calendars → From URL.</li><li>Paste the URL. Once added, it appears in the Google Calendar app on Android. Google Calendar does not currently let you add an external URL subscription directly in its mobile app.</li></ol></details>
-<section id="support"><hr class="rule"><div class="subhead"><h2>Support</h2></div><p>Questions, suggestions, or found a bug? Send me a note at <a href="mailto:tdrosenthal@icloud.com">tdrosenthal@icloud.com</a>.</p></section>
-<footer>Wheeling Feeling is a community calendar subscription project. Event information is sourced from Visit Wheeling; confirm details with the event organizer.</footer>
+
+<footer>Wheeling Feeling · Wheeling, West Virginia · <a href="./faq.html">FAQ</a> · <a href="./support.html">Support</a><br>Calendar feed sourced from Visit Wheeling. Confirm important details with the event organizer.<br><small>Bridge image: <a href="https://commons.wikimedia.org/wiki/File:Wheeling_Suspension_Bridge.jpg">Wikimedia Commons</a>, public domain (U.S. National Park Service / Library of Congress).</small></footer>
 </main>
 <script>
 const base="./feeds/";
