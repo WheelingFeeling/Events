@@ -6,8 +6,8 @@
 <style>
 :root{--navy:#123a59;--orange:#e87832;--green:#4b8c53;--paper:#f6f3eb;--ink:#202a30;--line:#d8d3c7;--white:#fffefa}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:var(--navy)}.top{height:72px;background:var(--white);border-bottom:4px solid var(--orange);display:flex;align-items:center;justify-content:space-between;padding:0 max(20px,calc((100% - 1120px)/2));position:relative;z-index:5}
-.brand{display:flex;align-items:center;width:min(340px,70vw);height:62px;color:var(--navy);text-decoration:none;flex:0 1 auto}.brand svg{display:block;width:100%;height:58px;overflow:visible;transform:perspective(300px) rotateY(11deg);transform-origin:left center}
+a{color:var(--navy)}.top{height:86px;background:var(--white);border-bottom:4px solid var(--orange);display:flex;align-items:center;justify-content:space-between;padding:0 max(20px,calc((100% - 1120px)/2));position:relative;z-index:5}
+.brand{display:flex;align-items:center;width:min(290px,70vw);height:68px;color:var(--navy);text-decoration:none;flex:0 1 auto}.brand img{display:block;width:100%;height:100%;object-fit:fill}
 .brand-mark{width:34px;height:34px;background:var(--navy);color:white;display:grid;place-items:center;border-radius:50%;font:700 19px Georgia,serif;border:3px solid var(--orange)}
 .menu{position:relative}.menu-button{width:46px;height:42px;background:transparent;border:1px solid var(--line);color:var(--navy);display:grid;place-content:center;gap:5px;cursor:pointer}
 .menu-button span{display:block;width:20px;height:2px;background:var(--navy)}
@@ -35,12 +35,12 @@ button{font:inherit;font-weight:700;padding:12px 18px;background:var(--orange);c
 #result{margin-top:16px}.feed-row{background:var(--white);border:1px solid var(--line);padding:13px 16px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:14px}.feed-row a{font-weight:700;margin-right:14px}.feed-row button{padding:8px 12px}
 details.help{margin-top:22px}details.help summary{cursor:pointer;font-weight:700;color:var(--navy)}
 footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;color:#625e57;font-size:13px}
-@media(max-width:600px){.top{height:68px;padding-inline:16px}.brand{width:min(290px,72vw);height:54px}.brand svg{height:50px}.hero{min-height:320px;background-position:center bottom}.calendar-list{grid-template-columns:1fr}.calendar-option{min-height:unset;padding:18px}.calendar-actions a{flex:1;min-width:120px}}
+@media(max-width:600px){.top{height:78px;padding-inline:16px}.brand{width:min(260px,70vw);height:62px}.hero{min-height:320px;background-position:center bottom}.calendar-list{grid-template-columns:1fr}.calendar-option{min-height:unset;padding:18px}.calendar-actions a{flex:1;min-width:120px}}
 </style>
 </head>
 <body>
 <header class="top">
-<a class="brand" href="./" aria-label="Wheeling Feeling home"><svg viewBox="0 0 340 58" role="img" aria-label="Wheeling W. Va."><g fill="#123a59" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" font-weight="900" text-anchor="middle"><text x="18" y="47" font-size="42">W</text><text x="47" y="46" font-size="39">H</text><text x="73" y="45" font-size="37">E</text><text x="97" y="44" font-size="35">E</text><text x="119" y="43" font-size="33">L</text><text x="138" y="42" font-size="31">I</text><text x="156" y="41" font-size="29">N</text><text x="179" y="40" font-size="27">G</text></g><text x="218" y="37" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" font-size="18" font-weight="900" fill="#123a59">W. Va.</text></svg></a>
+<a class="brand" href="./" aria-label="Wheeling Feeling home"><img src="./wheeling-wordmark.svg" alt="Wheeling W. Va."></a>
 <div class="menu" id="menu"><button class="menu-button" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><span></span><span></span><span></span></button><nav class="menu-panel" aria-label="Main navigation"><a href="./">Home</a><a href="./faq.html">FAQ</a><a href="./support.html">Support</a></nav></div>
 </header>
 <main>
@@ -63,8 +63,8 @@ for(const row of document.querySelectorAll(".calendar-actions")){
  const https=new URL(feed,base).href;
  const webcal=https.replace(/^https:/,"webcal:");
  const google="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(webcal);
- const ios=document.createElement("a");ios.href=webcal;ios.textContent="Subscribe iOS";ios.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on iPhone or iPad");
- const android=document.createElement("a");android.href=google;android.target="_blank";android.rel="noopener";android.className="android";android.textContent="Subscribe Android";android.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on Android or Google Calendar");
+ const ios=document.createElement("a");ios.href=webcal;ios.textContent="iOS";ios.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on iPhone or iPad");
+ const android=document.createElement("a");android.href=google;android.target="_blank";android.rel="noopener";android.className="android";android.textContent="Android";android.setAttribute("aria-label","Subscribe to "+row.parentElement.querySelector("h2").textContent+" on Android or Google Calendar");
  row.append(ios,android);
 }
 </script>
