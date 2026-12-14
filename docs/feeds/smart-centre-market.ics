@@ -9,25 +9,9 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 NAME:SMART Centre Market Events
 X-WR-CALNAME:SMART Centre Market Events
 BEGIN:VEVENT
-UID:9c627bafb3ff135e289224426a71eefa@wheelingfeeling.github.io
-DTSTAMP:20261213T020347Z
-LAST-MODIFIED:20261213T020347Z
-SUMMARY:Saturday Science Demonstrations
-DTSTART:20261212T180000Z
-DTEND:20261212T200000Z
-DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
- Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
- ps://wheelingcvb.com/events/saturday-science-demonstrations/
-LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:d422a68a30ad5defb6004712e5d6ab79@wheelingfeeling.github.io
-DTSTAMP:20261213T020347Z
-LAST-MODIFIED:20261213T020347Z
+DTSTAMP:20261214T015930Z
+LAST-MODIFIED:20261214T015930Z
 SUMMARY:Saturday Science Demonstrations
 DTSTART:20261219T180000Z
 DTEND:20261219T200000Z
@@ -42,11 +26,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ab7a92dc3f346a11ed50e26e325fb585@wheelingfeeling.github.io
-DTSTAMP:20261213T020347Z
-LAST-MODIFIED:20261213T020347Z
+DTSTAMP:20261214T015930Z
+LAST-MODIFIED:20261214T015930Z
 SUMMARY:Saturday Science Demonstrations
 DTSTART:20261226T180000Z
 DTEND:20261226T200000Z
+DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
+ Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
+ ps://wheelingcvb.com/events/saturday-science-demonstrations/
+LOCATION:SMART Centre Market\, 1410 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/saturday-science-demonstrations/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9c627bafb3ff135e289224426a71eefa@wheelingfeeling.github.io
+DTSTAMP:20261213T020347Z
+LAST-MODIFIED:20261213T020347Z
+SUMMARY:Saturday Science Demonstrations
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
 DESCRIPTION:Free for all ages! Open to the public!\nSchedule note: Every 
  Saturday\nCategories: Educational\, Family Fun\, Free Events\nSource: htt
  ps://wheelingcvb.com/events/saturday-science-demonstrations/
