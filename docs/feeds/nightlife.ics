@@ -10,8 +10,8 @@ NAME:Nightlife & Evening Events
 X-WR-CALNAME:Nightlife & Evening Events
 BEGIN:VEVENT
 UID:23edbde3612814fc34b563d5f31e0db0@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:The Igloos at WesBanco Arena
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261219
@@ -49,74 +49,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:c271bd07c7515b4d0f784db94415e01c@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
-SUMMARY:Lunch & A Movie: "It's a Wonderful Life"
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:Get into the Holiday Spirit with a luncheon and matinee of on
- e of the most iconic Christmas films of all time\, It’s a Wonderful Lif
- e! Lunch begins at 1pm with the film screening beginning at 2pm. Your $35
-  tickets get you lunch\, a movie ticket and popcorn and a drink to enjoy 
- during the film. Get your tickets early because this will sell out! Get t
- ickets online here or call 304-242-7700\nSchedule note: One Day Only\nCat
- egories: Food And Wine\, Holiday\, Theater\nSource: https://wheelingcvb.c
- om/events/lunch-a-movie-its-a-wonderful-life/
-LOCATION:Oglebay Institute's Towngate Theatre & Cinema\, 2118 Market Stre
- et\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/lunch-a-movie-its-a-wonderful-life/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e4693a70edc96446ef7f21bd668341ed@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
-DTSTART:20261214T000000Z
-DTEND:20261214T030000Z
-DESCRIPTION:Why celebrate the holidays for just one night when you can SL
- EIGH all week long? From Monday through Sunday\, the festive fun never st
- ops. Join us for live music every Sunday and Wednesday through Festival o
- f Lights! Live Music | 7 - 10 PM Sip on seasonal cocktails and enjoy an e
- vening of live entertainment in SLEIGH's festive atmosphere. Explore more
-  of Sleigh: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule
-  note: Every Sunday\nCategories: Food And Wine\, Holiday\, Music\nSource:
-  https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3f5e374802d0867ecd03f2ead001d99b@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
-DTSTART:20261215T000000Z
-DTEND:20261215T013000Z
-DESCRIPTION:Sip\, Craft & SLEIGH Holiday Workshop Series | 7 PMGet creati
- ve with a new hands-on holiday workshop each week. From seasonal paint & 
- sips and wreath making to festive décor and more\, there's always someth
- ing new to create while enjoying a holiday cocktail from SLEIGH. Advance 
- registration required. Space is limited. Purchase Tickets: https://runsig
- nup.com/.../SleighCreateHolidayWorkshopSeries\nSchedule note: Every Monda
- y\nCategories: Food And Wine\, Holiday\, Music\nSource: https://wheelingc
- vb.com/events/sleigh-holiday-pop-up-bar-gingerbread-house-decorating-2/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-gingerbread-
- house-decorating-2/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:65cdafe52ed96fcbfee0b929af8c52e3@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
 DTSTART:20261216T000000Z
 DTEND:20261216T013000Z
@@ -140,8 +75,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cba8450ade12105030b1551b423f0c71@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261217T000000Z
 DTEND:20261217T030000Z
@@ -163,8 +98,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c66c26f9b93965f26f8abe8d3246c0fd@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
 DTSTART:20261218T000000Z
 DTEND:20261218T013000Z
@@ -184,8 +119,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e7ae58c76f6ef7959e77ad9b1e670288@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261219T000000Z
 DTEND:20261219T013000Z
@@ -205,8 +140,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:73d503120fa8c960cf4757e6d654ffe5@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:Weekly Wine Tasting
 DTSTART:20261218T220000Z
 DTEND:20261219T010000Z
@@ -221,8 +156,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:62a419e399512d09c49c16a234b46584@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261220T000000Z
 DTEND:20261220T013000Z
@@ -243,8 +178,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bded7a175f7de756a6a22c94252a317d@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261221T000000Z
 DTEND:20261221T030000Z
@@ -264,8 +199,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:36ec28c59ec4fcf649bc27846254aa22@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
 DTSTART:20261222T000000Z
 DTEND:20261222T013000Z
@@ -286,8 +221,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:617de796d0058ddc3a5718fca2ae2e0a@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
 DTSTART:20261223T000000Z
 DTEND:20261223T013000Z
@@ -311,8 +246,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a2d8bc024150de480f2aea1062e3c946@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261224T000000Z
 DTEND:20261224T030000Z
@@ -334,8 +269,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b01a9f161e3dae85b9d39454b032a653@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
 DTSTART:20261225T000000Z
 DTEND:20261225T013000Z
@@ -355,8 +290,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d795fe730728e75aa380f7565c788f4e@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261226T000000Z
 DTEND:20261226T013000Z
@@ -376,8 +311,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c25d5b3a24dd9990c8fc0b6da4b91e06@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261227T000000Z
 DTEND:20261227T013000Z
@@ -398,8 +333,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e1ba6263fac03e671e7a5c78ef780ca5@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261228T000000Z
 DTEND:20261228T030000Z
@@ -419,8 +354,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:200f2429794471865296eb90a84556c3@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261231T000000Z
 DTEND:20261231T030000Z
@@ -442,8 +377,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c438fcefe05f9089bebd06be73fb6ce5@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
 DTSTART:20270101T000000Z
 DTEND:20270101T013000Z
@@ -463,8 +398,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:214ddf6cbe5fae782095528855d76011@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:Pepperoni Roll Festival
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
@@ -482,8 +417,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1d5c557527a9d765d20651d9dbf269ca@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:Bill Engvall
 DTSTART:20270523T200000Z
 DTEND:20270523T220000Z
@@ -549,8 +484,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:11682e157e0fc1b9f58125be36a10e68@wheelingfeeling.github.io
-DTSTAMP:20261214T015930Z
-LAST-MODIFIED:20261214T015930Z
+DTSTAMP:20261215T074423Z
+LAST-MODIFIED:20261215T074423Z
 SUMMARY:Backyard BBQ Festival
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
@@ -561,6 +496,71 @@ DESCRIPTION:Fire up your appetite for a weekend of smoky barbecue\, live
  bq-festival/
 LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/backyard-bbq-festival/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c271bd07c7515b4d0f784db94415e01c@wheelingfeeling.github.io
+DTSTAMP:20261214T015930Z
+LAST-MODIFIED:20261214T015930Z
+SUMMARY:Lunch & A Movie: "It's a Wonderful Life"
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+DESCRIPTION:Get into the Holiday Spirit with a luncheon and matinee of on
+ e of the most iconic Christmas films of all time\, It’s a Wonderful Lif
+ e! Lunch begins at 1pm with the film screening beginning at 2pm. Your $35
+  tickets get you lunch\, a movie ticket and popcorn and a drink to enjoy 
+ during the film. Get your tickets early because this will sell out! Get t
+ ickets online here or call 304-242-7700\nSchedule note: One Day Only\nCat
+ egories: Food And Wine\, Holiday\, Theater\nSource: https://wheelingcvb.c
+ om/events/lunch-a-movie-its-a-wonderful-life/
+LOCATION:Oglebay Institute's Towngate Theatre & Cinema\, 2118 Market Stre
+ et\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/lunch-a-movie-its-a-wonderful-life/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e4693a70edc96446ef7f21bd668341ed@wheelingfeeling.github.io
+DTSTAMP:20261214T015930Z
+LAST-MODIFIED:20261214T015930Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
+DTSTART:20261214T000000Z
+DTEND:20261214T030000Z
+DESCRIPTION:Why celebrate the holidays for just one night when you can SL
+ EIGH all week long? From Monday through Sunday\, the festive fun never st
+ ops. Join us for live music every Sunday and Wednesday through Festival o
+ f Lights! Live Music | 7 - 10 PM Sip on seasonal cocktails and enjoy an e
+ vening of live entertainment in SLEIGH's festive atmosphere. Explore more
+  of Sleigh: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule
+  note: Every Sunday\nCategories: Food And Wine\, Holiday\, Music\nSource:
+  https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f5e374802d0867ecd03f2ead001d99b@wheelingfeeling.github.io
+DTSTAMP:20261214T015930Z
+LAST-MODIFIED:20261214T015930Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
+DTSTART:20261215T000000Z
+DTEND:20261215T013000Z
+DESCRIPTION:Sip\, Craft & SLEIGH Holiday Workshop Series | 7 PMGet creati
+ ve with a new hands-on holiday workshop each week. From seasonal paint & 
+ sips and wreath making to festive décor and more\, there's always someth
+ ing new to create while enjoying a holiday cocktail from SLEIGH. Advance 
+ registration required. Space is limited. Purchase Tickets: https://runsig
+ nup.com/.../SleighCreateHolidayWorkshopSeries\nSchedule note: Every Monda
+ y\nCategories: Food And Wine\, Holiday\, Music\nSource: https://wheelingc
+ vb.com/events/sleigh-holiday-pop-up-bar-gingerbread-house-decorating-2/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-gingerbread-
+ house-decorating-2/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
