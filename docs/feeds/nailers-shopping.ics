@@ -10,8 +10,8 @@ NAME:Wheeling Nailers and Shopping & Markets
 X-WR-CALNAME:Wheeling Nailers and Shopping & Markets
 BEGIN:VEVENT
 UID:d828159226a9f1d6ca79005952fdd25e@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Holiday at the Market
 DTSTART:20261219T170000Z
 DTEND:20261219T200000Z
@@ -34,8 +34,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ab4b153ec65b3b001a7f3eb0c81d7df5@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
 DTSTART:20261220T001000Z
 DTEND:20261220T021000Z
@@ -52,8 +52,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:24f8a343bd3634f5952be1950421e86a@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
 DTSTART:20261220T211000Z
 DTEND:20261220T231000Z
@@ -70,8 +70,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:999d886a756c1cb2d8f9f88f3a0186c8@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
 DTSTART:20261227T001000Z
 DTEND:20261227T021000Z
@@ -90,8 +90,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e6fea68a72dbbac5f2d6615e64f65d65@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Bloomington Bison
 DTSTART:20261231T231000Z
 DTEND:20270101T011000Z
@@ -108,8 +108,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3926e9ffe329483a7a5e3b41fdeaa3d2@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Kalamazoo Wings
 DTSTART:20270103T001000Z
 DTEND:20270103T021000Z
@@ -125,8 +125,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8aafffb78344d1bd6fe379253a96f9f7@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Toledo Walleye
 DTSTART:20270109T001000Z
 DTEND:20270109T021000Z
@@ -141,9 +141,66 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cc8fbeaddc75fde67fbad1910e32ca2c@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:"All About Glass" Class
+DTSTART:20270112T203000Z
+DTEND:20270112T223000Z
+DESCRIPTION:These classes are an overview of the five major companies tha
+ t operated in Wheeling during the height of local glass production: Ritch
+ ie (1829-1837) and Sweeney (1835-1868)\; Hobbs\, Brockunier (1845-1893)\;
+  Central (1863-1939)\; and Northwood (1902-1925). Participants will have 
+ the rare opportunity to handle and study historic glass pieces from each 
+ of these glass houses. Mix ‘n match or attend all four sessions. Class 
+ meets at Oglebay Institute’s Glass Museum\, located below the Carriage 
+ House Glass Gift Shop in Oglebay Park. Pre-registration required. (Limit 
+ 10) Ages: Adults Meets: 3:30pm – 5pm Jan. 12: Pre-Civil War Wheeling 
+ – Ritchie and Sweeney Jan. 20: Hobbs\, Brockunier Jan. 27: Central Feb.
+  3: Northwood Duration: 1 1/2 hours Instructor(s): Holly McCluskey\, Cura
+ tor of Glass $15/$12.75 OI members (per class) CLICK HERE TO REGISTER OR 
+ CALL 304-242-7272\nSchedule note: One Day Only\nCategories: Antiques\, Ed
+ ucational\nSource: https://wheelingcvb.com/events/all-about-glass-class/
+LOCATION:Oglebay Institute's Glass Museum\, 465 Lodge Drive\, Wheeling\, 
+ WV 26003
+URL:https://wheelingcvb.com/events/all-about-glass-class/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ade4530bbc2a0fd3fefdefb916458a3b@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:"All About Glass" Class
+DTSTART:20270120T203000Z
+DTEND:20270120T223000Z
+DESCRIPTION:These classes are an overview of the five major companies tha
+ t operated in Wheeling during the height of local glass production: Ritch
+ ie (1829-1837) and Sweeney (1835-1868)\; Hobbs\, Brockunier (1845-1893)\;
+  Central (1863-1939)\; and Northwood (1902-1925). Participants will have 
+ the rare opportunity to handle and study historic glass pieces from each 
+ of these glass houses. Mix ‘n match or attend all four sessions. Class 
+ meets at Oglebay Institute’s Glass Museum\, located below the Carriage 
+ House Glass Gift Shop in Oglebay Park. Pre-registration required. (Limit 
+ 10) Ages: Adults Meets: 3:30pm – 5pm Jan. 12: Pre-Civil War Wheeling 
+ – Ritchie and Sweeney Jan. 20: Hobbs\, Brockunier Jan. 27: Central Feb.
+  3: Northwood Duration: 1 1/2 hours Instructor(s): Holly McCluskey\, Cura
+ tor of Glass $15/$12.75 OI members (per class) CLICK HERE TO REGISTER OR 
+ CALL 304-242-7272\nSchedule note: Every Wednesday\nCategories: Antiques\,
+  Educational\nSource: https://wheelingcvb.com/events/all-about-glass-clas
+ s-2/
+LOCATION:Oglebay Institute's Glass Museum\, 465 Lodge Drive\, Wheeling\, 
+ WV 26003
+URL:https://wheelingcvb.com/events/all-about-glass-class-2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:67fa8568f3a7dfd80ef1f0aed3a713d8@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Tulsa Oilers
 DTSTART:20270123T001000Z
 DTEND:20270123T021000Z
@@ -159,8 +216,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:200798ba50610b5ae762aec4744fac8b@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Tulsa Oilers
 DTSTART:20270124T001000Z
 DTEND:20270124T021000Z
@@ -175,9 +232,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:24dbb4dbf1e32a9db5fa681d63a5047d@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:"All About Glass" Class
+DTSTART:20270127T203000Z
+DTEND:20270127T223000Z
+DESCRIPTION:These classes are an overview of the five major companies tha
+ t operated in Wheeling during the height of local glass production: Ritch
+ ie (1829-1837) and Sweeney (1835-1868)\; Hobbs\, Brockunier (1845-1893)\;
+  Central (1863-1939)\; and Northwood (1902-1925). Participants will have 
+ the rare opportunity to handle and study historic glass pieces from each 
+ of these glass houses. Mix ‘n match or attend all four sessions. Class 
+ meets at Oglebay Institute’s Glass Museum\, located below the Carriage 
+ House Glass Gift Shop in Oglebay Park. Pre-registration required. (Limit 
+ 10) Ages: Adults Meets: 3:30pm – 5pm Jan. 12: Pre-Civil War Wheeling 
+ – Ritchie and Sweeney Jan. 20: Hobbs\, Brockunier Jan. 27: Central Feb.
+  3: Northwood Duration: 1 1/2 hours Instructor(s): Holly McCluskey\, Cura
+ tor of Glass $15/$12.75 OI members (per class) CLICK HERE TO REGISTER OR 
+ CALL 304-242-7272\nSchedule note: Every Wednesday\nCategories: Antiques\,
+  Educational\nSource: https://wheelingcvb.com/events/all-about-glass-clas
+ s-2/
+LOCATION:Oglebay Institute's Glass Museum\, 465 Lodge Drive\, Wheeling\, 
+ WV 26003
+URL:https://wheelingcvb.com/events/all-about-glass-class-2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:43069665cc5945cead11851ce8565381@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Oglebay Winterfest
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
@@ -214,8 +300,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6b59cf5dd30a4784c5ce3cb5138fdb16@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Orlando Solar Bears
 DTSTART:20270130T001000Z
 DTEND:20270130T021000Z
@@ -232,8 +318,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20dd8d7d5cd4f0e1ac540a9570c3da35@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Orlando Solar Bears
 DTSTART:20270131T001000Z
 DTEND:20270131T021000Z
@@ -250,8 +336,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3f3a3a628afa83b3e24de4e99fa455bb@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Orlando Solar Bears
 DTSTART:20270131T211000Z
 DTEND:20270131T231000Z
@@ -267,9 +353,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:45c6a444b1304116fbfda2e95f09b7dc@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:"All About Glass" Class
+DTSTART:20270203T203000Z
+DTEND:20270203T223000Z
+DESCRIPTION:These classes are an overview of the five major companies tha
+ t operated in Wheeling during the height of local glass production: Ritch
+ ie (1829-1837) and Sweeney (1835-1868)\; Hobbs\, Brockunier (1845-1893)\;
+  Central (1863-1939)\; and Northwood (1902-1925). Participants will have 
+ the rare opportunity to handle and study historic glass pieces from each 
+ of these glass houses. Mix ‘n match or attend all four sessions. Class 
+ meets at Oglebay Institute’s Glass Museum\, located below the Carriage 
+ House Glass Gift Shop in Oglebay Park. Pre-registration required. (Limit 
+ 10) Ages: Adults Meets: 3:30pm – 5pm Jan. 12: Pre-Civil War Wheeling 
+ – Ritchie and Sweeney Jan. 20: Hobbs\, Brockunier Jan. 27: Central Feb.
+  3: Northwood Duration: 1 1/2 hours Instructor(s): Holly McCluskey\, Cura
+ tor of Glass $15/$12.75 OI members (per class) CLICK HERE TO REGISTER OR 
+ CALL 304-242-7272\nSchedule note: Every Wednesday\nCategories: Antiques\,
+  Educational\nSource: https://wheelingcvb.com/events/all-about-glass-clas
+ s-2/
+LOCATION:Oglebay Institute's Glass Museum\, 465 Lodge Drive\, Wheeling\, 
+ WV 26003
+URL:https://wheelingcvb.com/events/all-about-glass-class-2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:fc3ed2f98b586b0b919a4d517bb15316@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Trenton Ironhawks
 DTSTART:20270206T001000Z
 DTEND:20270206T021000Z
@@ -285,8 +400,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:30e3c3e8f363603b4c6c8409bffa1b4a@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
 DTSTART:20270207T211000Z
 DTEND:20270207T231000Z
@@ -303,8 +418,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c4c09e72348d8d268976a612815b0f3d@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
 DTSTART:20270214T001000Z
 DTEND:20270214T021000Z
@@ -322,8 +437,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8424477b298fee62d7bacd3340545d42@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Bloomington Bison
 DTSTART:20270227T001000Z
 DTEND:20270227T021000Z
@@ -340,8 +455,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:653f867a799c5d3fbab826f17da137e7@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Bloomington Bison
 DTSTART:20270228T001000Z
 DTEND:20270228T021000Z
@@ -358,8 +473,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5deef84b135c2590102d100a3265bc79@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Fort Wayne Komets
 DTSTART:20270228T211000Z
 DTEND:20270228T231000Z
@@ -376,8 +491,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:15942d489f66ee830abc2dfe036059e8@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Norfolk Admirals
 DTSTART:20270313T001000Z
 DTEND:20270313T021000Z
@@ -393,8 +508,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf882e0e461950ba9b40a131ddab80@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Norfolk Admirals
 DTSTART:20270314T001000Z
 DTEND:20270314T021000Z
@@ -411,8 +526,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:33c5d74911027282d5831b1ca8714cb9@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Norfolk Admirals
 DTSTART:20270314T201000Z
 DTEND:20270314T221000Z
@@ -429,8 +544,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2b57f15d4718310a9e30574fb4b95332@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Trenton Ironhawks
 DTSTART:20270326T231000Z
 DTEND:20270327T011000Z
@@ -447,8 +562,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eb0862141e2e2752f2c197597834d466@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Trenton Ironhawks
 DTSTART:20270327T231000Z
 DTEND:20270328T011000Z
@@ -465,8 +580,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:37c0e5e2dc4e803a88d5ffbb3b5f2a30@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
 DTSTART:20270331T231000Z
 DTEND:20270401T011000Z
@@ -483,8 +598,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7e111a9f1cd67e76fda34fb0e9d6d0ce@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Toledo Walleye
 DTSTART:20270402T231000Z
 DTEND:20270403T011000Z
@@ -500,9 +615,67 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:30f0cc49169b6cd2e6b91752bcb61c34@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:Oglebay Institute Antiques Show & Sale
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+DESCRIPTION:Oglebay Institute’s 70th annual Antiques Show & Sale at Wil
+ son Lodge in Oglebay takes place April 3 & 4. (Special preview events tak
+ e place Friday\, April 10.) Among the oldest in the country\, the show is
+  also the largest and longest-running in West Virginia. Not only a shoppi
+ ng experience\, dealers are eager to share their knowledge with patrons. 
+ Quality merchandise and diverse inventory will appeal to both experienced
+  collectors and novice buyers. More than 50 dealers from 10 states are fe
+ atured. This annual antiques extravaganza raises funds to support the Mus
+ eums of Oglebay Institute. Antiques for sale include: American\, English\
+ , Primitive and Period Furniture\, American Art\, Folk Art\, Western Art\
+ , pottery\, quilts\, jewelry\, rugs\, baskets\, pewter\, silver\, glass\,
+  china\, books and endless decorative items. General Admission Antiques S
+ how Hours: 10 a.m. – 5 p.m. Saturday\, April 3 11 a.m. – 4 p.m. Sunda
+ y\, April 4 General admission is just $20. Friday Night (April 2) Preview
+  & Social Events: The Antiques Show and Sale is also a social event. The 
+ Friday night cocktail party and dessert preview are always popular and ne
+ ver disappoint. The cocktail Preview Party takes place in Oglebay Institu
+ te’s shimmering\, newly renovated Glass Museum. Guests enjoy great food
+  and an open bar and get to roam the Museums’ 4000 examples of historic
+  Wheeling glass. Antiques Show Preview Party at the Glass Museum. Limos t
+ hen drive guests to Wilson Lodge where they get a first-peek at the show 
+ during the Dessert with Antiques Preview Party and enjoy an enticing arra
+ y of cakes\, cookies\, pies\, candy and a cash bar. Attend both events fo
+ r $75 or purchase tickets for the Dessert Preview Party only for $40. Tic
+ ket prices include admission to the show all weekend long\, admission to 
+ the Mansion and Glass Museums\, and a door prize entry. Dessert with Anti
+ ques Preview Party at Wilson Lodge. Patron Level Perks For those seeking 
+ additional perks and a more in-depth Antiques Show experience\, the Patro
+ n Package ticket level is available for $100. The Patron Package includes
+  all the benefits of the Dessert Party & Preview Party ticket levels PLUS
+  open bar at the Dessert Party as well as entry into a special prize draw
+ ing for Patron Level ticket holders. Also\, patrons can attend an exclusi
+ ve Dealer’s Tour of the show at 9am Saturday morning\, complete with mo
+ rning libations. Enjoy a mimosa\, Irish Coffee or Blood Mary to start off
+  your day of antique shopping. On Saturday evening\, patrons can attend a
+  Dealer Meet & Greet at the Glass Museum. Get Tickets Purchase tickets to
+  preview events online or call 304-242-7272. General admission tickets an
+ d tickets for Dessert with Antiques Preview Party can be purchased at the
+  door. Accommodations Enjoy accommodations at the world-class Oglebay Par
+ k Resort. Make yourself comfortable at Oglebay Lodge. It’s the perfect 
+ opportunity to plan your stay and settle in for a relaxing weekend. Call 
+ 304-243-4000 or visit www.oglebay.com for more information on lodging.\nC
+ ategories: Antiques\, Shopping\nSource: https://wheelingcvb.com/events/og
+ lebay-institute-antiques-show-sale/
+LOCATION:Oglebay Park Resort - Wilson Lodge\, 465 Lodge Drive\, Wheeling\
+ , WV 26003
+URL:https://wheelingcvb.com/events/oglebay-institute-antiques-show-sale/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ff0a48684902e525d879d7142a3f4528@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Wheeling Nailers vs. Cincinnati Cyclones
 DTSTART:20270410T231000Z
 DTEND:20270411T011000Z
@@ -520,8 +693,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2ab54819e08049f596ea50ab53d814b1@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Handmade Holiday: Spring Market
 DTSTART:20270424T140000Z
 DTEND:20270424T190000Z

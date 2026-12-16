@@ -10,8 +10,8 @@ NAME:Nightlife & Evening Events
 X-WR-CALNAME:Nightlife & Evening Events
 BEGIN:VEVENT
 UID:23edbde3612814fc34b563d5f31e0db0@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:The Igloos at WesBanco Arena
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261219
@@ -50,8 +50,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:65cdafe52ed96fcbfee0b929af8c52e3@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
 DTSTART:20261216T000000Z
 DTEND:20261216T013000Z
@@ -75,8 +75,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cba8450ade12105030b1551b423f0c71@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261217T000000Z
 DTEND:20261217T030000Z
@@ -98,8 +98,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c66c26f9b93965f26f8abe8d3246c0fd@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
 DTSTART:20261218T000000Z
 DTEND:20261218T013000Z
@@ -119,8 +119,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e7ae58c76f6ef7959e77ad9b1e670288@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261219T000000Z
 DTEND:20261219T013000Z
@@ -140,8 +140,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:73d503120fa8c960cf4757e6d654ffe5@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Weekly Wine Tasting
 DTSTART:20261218T220000Z
 DTEND:20261219T010000Z
@@ -155,9 +155,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:817ade76ac8881eac24465b727123e19@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:Live Music: Dad & Company
+DTSTART:20261220T020000Z
+DTEND:20261220T040000Z
+DESCRIPTION:Dad & Company takes the Generations stage Saturday\, December
+  19th at 9 PM! Get your crew together\, grab a cold one and enjoy a night
+  of live music and good times!\nSchedule note: One Day Only\nCategories: 
+ Music\nSource: https://wheelingcvb.com/events/live-music-dad-company-2/
+LOCATION:Generations Restaurant & Pub\, 336 National Road\, Wheeling\, WV
+  26003
+URL:https://wheelingcvb.com/events/live-music-dad-company-2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:62a419e399512d09c49c16a234b46584@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261220T000000Z
 DTEND:20261220T013000Z
@@ -178,8 +196,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bded7a175f7de756a6a22c94252a317d@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261221T000000Z
 DTEND:20261221T030000Z
@@ -198,9 +216,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:32c639a91cab6a75d7d38cdef0f143a0@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:Customer Appreciation Day
+DTSTART:20261221T200000Z
+DTEND:20261222T030000Z
+DESCRIPTION:Our annual Customer Appreciation Day is Monday\, December 21s
+ t\, from 3–10 PM!FREE food buffet\, tons of drink specials and giveaway
+ s! $25\,000 estimated Queen of Hearts jackpot — drawing at 7 PM!Thank y
+ ou for another great year. See you at Generations!\nSchedule note: One Da
+ y Only\nCategories: Food And Wine\nSource: https://wheelingcvb.com/events
+ /customer-appreciation-day/
+LOCATION:Generations Restaurant & Pub\, 336 National Road\, Wheeling\, WV
+  26003
+URL:https://wheelingcvb.com/events/customer-appreciation-day/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:36ec28c59ec4fcf649bc27846254aa22@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
 DTSTART:20261222T000000Z
 DTEND:20261222T013000Z
@@ -221,8 +259,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:617de796d0058ddc3a5718fca2ae2e0a@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
 DTSTART:20261223T000000Z
 DTEND:20261223T013000Z
@@ -245,9 +283,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:b2b9dd654618d37de4f5be3246e48ddd@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:Christmas Eve Eve Bash
+DTSTART:20261224T020000Z
+DTEND:20261224T040000Z
+DESCRIPTION:One more party before Santa comes to town! Christmas Eve Eve 
+ Bash at Generations! DJ D-Té takes over Wednesday\, December 23rd at 9 P
+ M. Get the crew together and let’s pack the place!\nSchedule note: One 
+ Day Only\nCategories: Dance\, Food And Wine\nSource: https://wheelingcvb.
+ com/events/christmas-eve-eve-bash/
+LOCATION:Generations Restaurant & Pub\, 336 National Road\, Wheeling\, WV
+  26003
+URL:https://wheelingcvb.com/events/christmas-eve-eve-bash/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a2d8bc024150de480f2aea1062e3c946@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261224T000000Z
 DTEND:20261224T030000Z
@@ -269,8 +326,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b01a9f161e3dae85b9d39454b032a653@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
 DTSTART:20261225T000000Z
 DTEND:20261225T013000Z
@@ -290,8 +347,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d795fe730728e75aa380f7565c788f4e@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261226T000000Z
 DTEND:20261226T013000Z
@@ -310,9 +367,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:71c463e9fda29c05d32555bccd017f1d@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:Live Music: Hollow
+DTSTART:20261227T023000Z
+DTEND:20261227T043000Z
+DESCRIPTION:Hollow returns to Generations Saturday\, December 26th at 9:3
+ 0 PM! Keep the holiday party rolling with cold drinks\, live music and a 
+ packed dance floor. Let's end the year with a bang!\nSchedule note: One D
+ ay Only\nCategories: Music\nSource: https://wheelingcvb.com/events/live-m
+ usic-hollow/
+LOCATION:Generations Restaurant & Pub\, 336 National Road\, Wheeling\, WV
+  26003
+URL:https://wheelingcvb.com/events/live-music-hollow/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c25d5b3a24dd9990c8fc0b6da4b91e06@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261227T000000Z
 DTEND:20261227T013000Z
@@ -333,8 +409,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e1ba6263fac03e671e7a5c78ef780ca5@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261228T000000Z
 DTEND:20261228T030000Z
@@ -354,8 +430,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:200f2429794471865296eb90a84556c3@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261231T000000Z
 DTEND:20261231T030000Z
@@ -377,8 +453,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c438fcefe05f9089bebd06be73fb6ce5@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
 DTSTART:20270101T000000Z
 DTEND:20270101T013000Z
@@ -397,9 +473,240 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e8fa48905d7bac657dafd941e383237d@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:Mountain Moon Coffeehouse: Brother Randall & Friends
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+DESCRIPTION:Enjoy bluegrass in Wheeling at the historic Stifel Fine Arts 
+ Center! Mountain Moon Coffeehouse presents the Brother Randall and Friend
+ s on Saturday\, Jan. 9th. Doors open at 6:30 p.m.\, music begins at 7 p.m
+ . Brother Randall & Friends love pickin’ Bluegrass\, Bluegrass Gospel a
+ nd a variety of entertaining tunes. Even throw in a few originals. We hav
+ e a great time when we get together and you will too! This year marks Mou
+ ntain Moon Coffeehouse’s 41st anniversary\, celebrating over four decad
+ es of live music\, tradition\, and unforgettable performances in Wheeling
+ . Admission is $20 ($15 OI members) and includes coffee\, tea and light s
+ nacks. Beer\, wine\, soft drinks\, and merchandise available for purchase
+ . Purchase tickets online or call 304-242-7700. Experience a toe-tappin
+ ’ good time! Some of the region’s best bluegrass\, Americana and root
+ s music artists perform in Wheeling as part of the popular Mountain Moon 
+ Coffeehouse series. Crowd-pleasing performers\, expert pickers\, talented
+  vocalists and captivating storytellers entertain crowds with foot-stompi
+ ng tunes and expressive ballads. Shows take place in the historic 100-yea
+ r-old Stifel Fine Arts Center. Come early to explore the grand mansion. Y
+ ou’ll see why it’s a popular venue with performers and audiences alik
+ e. Meet other music fans\, too. Enjoy some light snacks and non-alcoholic
+  beverages\, included in your ticket price. You can purchase a brew or a 
+ glass of wine\, if that’s more to your liking. Mountain Moon Coffeehous
+ e Schedule: January 9\, 2027: Brother Randall and Friends February 6\, 20
+ 27: Mountain Moon – Band TBD March 6\, 2027: Mountain Moon – Band TBD
+  *Performers subject to change. Stifel Center Art Center The Stifel Fine 
+ Arts Center is a vibrant hub for creativity in our region\, offering year
+ -round exhibitions\, classes\, and cultural experiences for all ages. Thr
+ ough its galleries and education programs\, the Stifel fosters artistic e
+ xpression\, lifelong learning\, and community connection.\nSchedule note:
+  One Day Only\nCategories: Music\nSource: https://wheelingcvb.com/events/
+ mountain-moon-coffeehouse-brother-randall-friends/
+LOCATION:Oglebay Institute's Stifel Fine Arts Center\, 1330 National Road
+ \, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/mountain-moon-coffeehouse-brother-rand
+ all-friends/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36e122090719251ec937b47aef15776b@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:Dinner & A Movie: "Planes\, Trains and Automobiles"
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DESCRIPTION:Dinner\, 6:30 p.m. Friday\, January 15th at Towngate prior to
+  the screening of “Planes\, Trains & Automobiles” that begins at 7:30
+  p.m. Cost for dinner is $35 and includes movie ticket\, all food\, coffe
+ e\, tea\, water and a box of popcorn. Menu: Baked Ham or Pork Loin (Selec
+ t one) Scalloped Potatoes Mixed Veggies Garden Salad Almond Cake Reservat
+ ions for dinner must be made by 1 p.m. Wednesday prior to the screening. 
+ Call 304-242-7700 or CLICK HERE for tickets. Planes\, Trains & Automobile
+ s is a beloved movie classic with a lot of laughs! Buckle up! Neal Page j
+ ust wants to get home for Thanksgiving… but the universe has other plan
+ s. A rerouted flight\, a blizzard\, and one overly chatty shower‑curtai
+ n‑ring salesman later\, he’s on the wildest road trip of his life. Wa
+ tch sparks fly as uptight Neal and relentlessly upbeat Del stumble throug
+ h planes\, trains\, automobiles — and every travel disaster imaginable 
+ — in this hilarious\, heartwarming holiday classic. It’s chaos. It’
+ s comedy. It’s travel at its absolute worst… and its very best.\nSche
+ dule note: One Day Only\nCategories: Food And Wine\, Theater\nSource: htt
+ ps://wheelingcvb.com/events/dinner-a-movie-planes-trains-and-automobiles/
+LOCATION:Oglebay Institute's Towngate Theatre & Cinema\, 2118 Market Stre
+ et\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/dinner-a-movie-planes-trains-and-autom
+ obiles/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aebc4571f7fbe0a247771bea8878fac6@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:Live Music: Punching Oswald
+DTSTART:20270117T020000Z
+DTEND:20270117T040000Z
+DESCRIPTION:Punching Oswald will be rockin' Generations Saturday January 
+ 16 from 9 to 12 with classic\, alternative\, grunge\, and dance rock musi
+ c from the 70s\, 80s\, and 90s that is guaranteed to appeal to a wide ran
+ ge of audiences. So come check out one of the most diverse rock bands aro
+ und.\nSchedule note: One Day Only\nCategories: Music\nSource: https://whe
+ elingcvb.com/events/live-music-punching-oswald/
+LOCATION:Generations Restaurant & Pub\, 336 National Road\, Wheeling\, WV
+  26003
+URL:https://wheelingcvb.com/events/live-music-punching-oswald/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c4ef0989729a58762bf1d86305770ee@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:Live Music: Day One
+DTSTART:20270207T020000Z
+DTEND:20270207T040000Z
+DESCRIPTION:Pop Rock and Dance from the 80s-today!\nSchedule note: One Da
+ y Only\nCategories: Music\nSource: https://wheelingcvb.com/events/live-mu
+ sic-day-one/
+LOCATION:Generations Restaurant & Pub\, 336 National Road\, Wheeling\, WV
+  26003
+URL:https://wheelingcvb.com/events/live-music-day-one/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a951aff82b25c97b4ed879c08bed87c1@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:The Art of Wine: A Valentine’s Celebration of Love\, Wine & Fin
+ e Dining
+DTSTART:20270212T233000Z
+DTEND:20270213T013000Z
+DESCRIPTION:Love is in the air at the historic Stifel Fine Arts Center! C
+ elebrate the Valentine’s season with an unforgettable evening of except
+ ional wines\, an exquisite five-course dinner and the timeless elegance o
+ f one of Wheeling’s most beautiful historic mansions. Join Oglebay Inst
+ itute at 6:30 p.m. Friday\, February 12\, 2027\, for a special Valentine
+ ’s edition of The Art of Wine. Whether you’re celebrating with someon
+ e special\, sharing an evening with dear friends or simply indulging your
+  love of fine wine and great food\, this is the perfect occasion to savor
+  life’s finer things. Enjoy a thoughtfully curated selection of wines p
+ aired with a delicious five-course meal\, all served in the elegant and i
+ ntimate setting of the historic Edemar Mansion\, now home to Oglebay Inst
+ itute’s Stifel Fine Arts Center. With its magnificent stained-glass win
+ dows\, grand central staircase\, marble floors and majestic fireplaces\, 
+ this century-old mansion provides a picture-perfect backdrop for an eveni
+ ng of romance\, conversation and culinary delights. Make this Valentine
+ ’s season a celebration to remember. Admission is $80 ($75 for OI membe
+ rs). Register online or call 304-242-7700. Advance reservations are encou
+ raged. This event is sponsored by Belmont Savings Bank. More Than Just Wi
+ ne… Oglebay Institute hosts some of Wheeling’s most popular wine even
+ ts. The Art of Wine series brings together exceptional wines\, culinary e
+ xperiences\, art\, history and good company in a truly distinctive settin
+ g. Discover new wines\, learn tips on selecting and serving your favorite
+  vintages\, explore the artwork on display in the gallery and experience 
+ the architectural beauty of a mansion listed on the National Register of 
+ Historic Places. Most of all\, take time to unwind\, raise a glass and en
+ joy the company of those who make life a little sweeter. Here’s to love
+ \, laughter\, fine wine and unforgettable evenings at Stifel!\nSchedule n
+ ote: One Day Only\nCategories: Food And Wine\, Holiday\nSource: https://w
+ heelingcvb.com/events/the-art-of-wine-a-valentines-celebration-of-love-wi
+ ne-fine-dining/
+LOCATION:Oglebay Institute's Stifel Fine Arts Center\, 1330 National Road
+ \, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/the-art-of-wine-a-valentines-celebrati
+ on-of-love-wine-fine-dining/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb80fd1a336a4dceb02f32829bc2bd7e@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:Dinner & A Movie: "Casablanca"
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+DESCRIPTION:Join us at Oglebay Institute’s Towngate Theatre for dinner 
+ and a screening of Casablanca (1942)\, the classic romantic drama starrin
+ g Humphrey Bogart and Ingrid Bergman. In wartime Morocco\, American night
+ club owner Rick Blaine (Bogart) has learned to keep his distance from oth
+ er people’s troubles. That changes when his former love\, Ilsa Lund (Be
+ rgman)\, walks into his club with her husband\, resistance leader Victor 
+ Laszlo (Paul Henreid). When Rick realizes he can help them escape the Naz
+ is\, he must decide what he’s willing to give up for the woman he still
+  loves. Directed by Michael Curtiz\, Casablanca won three Academy Awards\
+ , including Best Picture. With its unforgettable dialogue and the bitters
+ weet melody of “As Time Goes By\,” it’s a love story made for the b
+ ig screen. Dinner\, 6:30 p.m. Friday\, February 16th at Towngate prior to
+  the screening of “Casablanca” that begins at 7:30 p.m. Cost for dinn
+ er is $35 and includes movie ticket\, all food\, coffee\, tea\, water and
+  a box of popcorn. Menu: Fried Fish or Fried Chicken (select one) Macaron
+ i & Cheese Green Beans Cole Slaw Banana Pudding Reservations for dinner m
+ ust be made by 1 p.m. Wednesday prior to the screening. Buy Tickets onlin
+ e here or call 304-242-7700\nSchedule note: One Day Only\nCategories: Foo
+ d And Wine\, Theater\nSource: https://wheelingcvb.com/events/dinner-a-mov
+ ie-casablanca/
+LOCATION:Oglebay Institute's Towngate Theatre & Cinema\, 2118 Market Stre
+ et\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/dinner-a-movie-casablanca/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f29909b26fc6ad629259364f6014eac8@wheelingfeeling.github.io
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
+SUMMARY:Distill My Beating Heart - Bourbon Tasting
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+DESCRIPTION:“Distill My Beating Heart– Bourbon Tasting” returns to 
+ Oglebay Institute’s Mansion Museum. 5-7pm Saturday\, February 20\, 2027
+  Sample small batch\, unusual and hard-to-find bourbons paired with food 
+ selections. You’ll also learn some bourbon basics and meet & sip with o
+ ther bourbon enthusiasts. Located in the picturesque Oglebay Park\, the 1
+ 846 Mansion\, and former home of American industrialist Earl W. Oglebay\,
+  is the ideal venue to imbibe America’s original spirit. Purchase Ticke
+ ts: 5-7pm Saturday\, February 20: Register online or call 304-242-7272. B
+ ourbon Basics Bourbon is decidedly American\, rich with our country’s h
+ istory and craftsmanship. Recent years have seen a bourbon boom\, with a 
+ renewed interest in this corn-based whiskey. Bourbon is one of the fastes
+ t growing categories in the beverage alcohol world. Bourbon tastings are 
+ popular in cities across the U.S. What makes bourbon bourbon? By law\, bo
+ urbon can only be produced in the United States\, must be made with at le
+ ast 51 percent corn\, which provides sweetness. It must be distilled at 1
+ 60 proof or less\, put into the barrel at 125 proof or less and contain n
+ o additives. Furthermore\, it must be aged in a new\, oak-charred barrel 
+ for at least two years What categories should I consider when tasting? Wh
+ en tasting bourbon consider appearance\, aroma\, taste and finish. For mo
+ re information\, click here to read a helpful article from Modern\nSchedu
+ le note: One Day Only\nCategories: Food And Wine\nSource: https://wheelin
+ gcvb.com/events/distill-my-beating-heart-bourbon-tasting/
+LOCATION:Oglebay Institute's Mansion Museum\, 465 Lodge Drive\, Wheeling\
+ , WV 26003
+URL:https://wheelingcvb.com/events/distill-my-beating-heart-bourbon-tasti
+ ng/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:214ddf6cbe5fae782095528855d76011@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Pepperoni Roll Festival
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
@@ -417,8 +724,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1d5c557527a9d765d20651d9dbf269ca@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Bill Engvall
 DTSTART:20270523T200000Z
 DTEND:20270523T220000Z
@@ -484,8 +791,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:11682e157e0fc1b9f58125be36a10e68@wheelingfeeling.github.io
-DTSTAMP:20261215T074423Z
-LAST-MODIFIED:20261215T074423Z
+DTSTAMP:20261216T044623Z
+LAST-MODIFIED:20261216T044623Z
 SUMMARY:Backyard BBQ Festival
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
