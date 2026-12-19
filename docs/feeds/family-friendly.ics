@@ -10,8 +10,8 @@ NAME:Family Friendly — All Ages
 X-WR-CALNAME:Family Friendly — All Ages
 BEGIN:VEVENT
 UID:638ccbbf6f686cd37601acddf0bbb6e3@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:Candy Cane Hunt
 DTSTART:20261217T210000Z
 DTEND:20261217T230000Z
@@ -26,6 +26,304 @@ DESCRIPTION:Oh no – Santa did it again! Appalachian winter winds swirle
 LOCATION:Oglebay Institute's Schrader Environmental Education Center\, 46
  5 Lodge Drive\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/candy-cane-hunt/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab21c2ee51882f5488cf3363542d0b93@wheelingfeeling.github.io
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
+SUMMARY:Game Night
+DTSTART:20261219T000000Z
+DTEND:20261219T030000Z
+DESCRIPTION:Level Up Your Friday Nights! Every third Friday of the month 
+ is Game Night at the Highlands Sports Complex Three hours of UNLIMITED GA
+ ME PLAY Monthly Tournaments & Prizes Music\, Good Vibes & Good Times Febr
+ uary Tournament: Air Hockey $50 Arcade Card for the winner! Tournament wi
+ ll begin at 7:30\, and you must check-in by 7:20 p.m. REGISTER EARLY & SA
+ VE! $25 for preregistration $35 at the door *Unlimited play does not incl
+ ude crane\, pusher\, or cut-to-win games. No prize redemption available w
+ ith unlimited play cards.\nSchedule note: One Day Only\nCategories: Famil
+ y Fun\, Sports\nSource: https://wheelingcvb.com/events/game-night-3/
+LOCATION:Highlands Sports Complex\, 225 McCormick Way\, Triadelphia\, WV 
+ 26059
+URL:https://wheelingcvb.com/events/game-night-3/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dea3ef7246e07ab314273331edea4faa@wheelingfeeling.github.io
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
+SUMMARY:Sensory Story Time
+DTSTART:20261218T153000Z
+DTEND:20261218T173000Z
+DESCRIPTION:Join us for Sensory Story Time! Children will enjoy books\, s
+ ongs\, and interactive activities in a welcoming environment designed to 
+ support a variety of sensory needs. This program is especially suited for
+  children with special needs or those who benefit from a gentler\, flexib
+ le storytime experience. All ages and abilities are welcome. Sensory Stor
+ y Time takes place on Fridays at 10:30 am in our Auditorium.\nSchedule no
+ te: Every Friday\nCategories: Educational\, Family Fun\, Free Events\nSou
+ rce: https://wheelingcvb.com/events/preschool-story-time/
+LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
+ 3
+URL:https://wheelingcvb.com/events/preschool-story-time/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:94186b7c7677b4cadd5ab0c583ca60f0@wheelingfeeling.github.io
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
+SUMMARY:Family Story Time
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+DESCRIPTION:Can't make it to our weekday activities? Families and childre
+ n of all ages are welcome to join us for our weekend story time—stories
+ \, songs\, and crafts fill this interactive 30-minute program. Family Sto
+ ry Time takes place on Saturdays at 11:00 AM in our Children's Area.\nSch
+ edule note: Every Saturday\nCategories: Educational\, Family Fun\, Free E
+ vents\nSource: https://wheelingcvb.com/events/family-story-time-3/
+LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
+ 3
+URL:https://wheelingcvb.com/events/family-story-time-3/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9e66fa790c9d39e4825539f2be8d04ac@wheelingfeeling.github.io
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
+SUMMARY:Junior Graphic Novel Book Club
+DTSTART:20261221T230000Z
+DTEND:20261222T010000Z
+DESCRIPTION:Junior Graphic Book Club - On the third Monday of each month\
+ , this is an exciting book club for 3rd\, 4th and 5th grade students to e
+ xplore and discuss fun\, age-appropriate graphic novels. Register by emai
+ l: dianna.cornett@ohiocountylibrary.org\nSchedule note: One Day Only\nCat
+ egories: Educational\, Family Fun\, Free Events\nSource: https://wheeling
+ cvb.com/events/junior-graphic-novel-book-club/
+LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
+ 3
+URL:https://wheelingcvb.com/events/junior-graphic-novel-book-club/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba5651a6c2650023df9a5986016d5fd0@wheelingfeeling.github.io
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
+SUMMARY:Mother Goose on the Loose
+DTSTART:20261221T153000Z
+DTEND:20261221T173000Z
+DESCRIPTION:Mother Goose on the Loose programs are 30 minute early litera
+ cy programs that support your child's development through stories\, songs
+ \, rhymes\, movement\, and more. Designed for children ages birth through
+  2 years and their caregivers. These programs take place every week at 10
+ :30AM on Mondays in our lower level auditorium. For more information on t
+ he official Mother Goose on the Loose cirriculum\, please visit their off
+ icial homepage!\nSchedule note: Every Monday\nCategories: Educational\, F
+ amily Fun\, Free Events\nSource: https://wheelingcvb.com/events/mother-go
+ ose-on-the-loose/
+LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
+ 3
+URL:https://wheelingcvb.com/events/mother-goose-on-the-loose/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46d491af911048ad132f556a25d5589a@wheelingfeeling.github.io
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
+SUMMARY:Game Night
+DTSTART:20261222T220000Z
+DTEND:20261223T010000Z
+DESCRIPTION:Join us for game nights at the library! Every 2nd and 4th Tue
+ sday evening\, every month. Bring a group of friends or just come on your
+  own and find some players to join! Bring your favorite game or choose fr
+ om the dozens we have here at the library. Gamers of all ages are invited
+ . XBox\, Nintendo Switch\, role playing\, and board games provided by the
+  library—though we encourage you to bring anything you would like to pl
+ ay! The library has a large and growing collection of games\, some of whi
+ ch are available to borrow through our Library of Things collection! See 
+ our list of games here: https://www.ohiocountylibrary.org/programs/7809 I
+ f you have any questions\, visit our website to learn more or call the li
+ brary at 304-232-0244 and ask for Nayt.\nSchedule note: One Day Only\nCat
+ egories: Family Fun\, Free Events\, Sports\nSource: https://wheelingcvb.c
+ om/events/game-night-2/
+LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
+ 3
+URL:https://wheelingcvb.com/events/game-night-2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:905a9950d8d09345cbd4f2e7b1a0af34@wheelingfeeling.github.io
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
+SUMMARY:Toddler Tuesdays
+DTSTART:20261222T153000Z
+DTEND:20261222T173000Z
+DESCRIPTION:Join us for Toddler Tuesdays! Toddlers and young children wil
+ l enjoy books based on a theme along with songs\, movement activities\, a
+ nd fingerplays. Designed for children ages 2 and 3 years and their caregi
+ vers. These programs take place on Tuesdays at 10:30AM in our Children's 
+ Area.\nSchedule note: Every Tuesday\nCategories: Educational\, Family Fun
+ \, Free Events\nSource: https://wheelingcvb.com/events/toddler-tuesdays/
+LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
+ 3
+URL:https://wheelingcvb.com/events/toddler-tuesdays/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17ca0c8ec7de2669904eb17123dad793@wheelingfeeling.github.io
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
+SUMMARY:Family Story Time
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+DESCRIPTION:Can't make it to our weekday activities? Families and childre
+ n of all ages are welcome to join us for our weekend story time—stories
+ \, songs\, and crafts fill this interactive 30-minute program. Family Sto
+ ry Time takes place on Saturdays at 11:00 AM in our Children's Area.\nSch
+ edule note: Every Saturday\nCategories: Educational\, Family Fun\, Free E
+ vents\nSource: https://wheelingcvb.com/events/family-story-time-3/
+LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
+ 3
+URL:https://wheelingcvb.com/events/family-story-time-3/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3addd803fdb3f2e42e4ef7dc23cef781@wheelingfeeling.github.io
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
+SUMMARY:Moon River StarWatch
+DTSTART:20261227T010000Z
+DTEND:20261227T030000Z
+DESCRIPTION:Moon River StarWatch! These family-friendly events will be he
+ ld on the fourth Saturday of each month from 8-10pm when the Earth’s Mo
+ on will be visible in Wheeling’s evening sky. Telescopes will be made a
+ vailable for viewing Earth’s Moon\, the planets Mars and Jupiter\, and 
+ brighter Deep Space Objects. If you have your own telescope bring it alon
+ g – the more the merrier. Meet at the Wheeling Walking Trail at Wheelin
+ g’s Waterfront just north of the Walter Reuther statue and just south o
+ f the “Wooden Swing”. In case of clouds\, amateur astronomers will st
+ ill be on hand to discuss and answer your astronomically related question
+ s. Sponsored by SMART-Center\, SMART Centre Market\, Near Earth Object Fo
+ undation\, Wheeling Parks and Recreation\, and a partnership grant with W
+ heeling National Heritage Corporation.\nSchedule note: One Day Only\nCate
+ gories: Educational\, Free Events\, Outdoors\nSource: https://wheelingcvb
+ .com/events/moon-river-starwatch/
+LOCATION:Wheeling Heritage Port\, 1201 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/moon-river-starwatch/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7ec5cae90ab5808c1d0b82802096792@wheelingfeeling.github.io
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
+SUMMARY:Mother Goose on the Loose
+DTSTART:20261228T153000Z
+DTEND:20261228T173000Z
+DESCRIPTION:Mother Goose on the Loose programs are 30 minute early litera
+ cy programs that support your child's development through stories\, songs
+ \, rhymes\, movement\, and more. Designed for children ages birth through
+  2 years and their caregivers. These programs take place every week at 10
+ :30AM on Mondays in our lower level auditorium. For more information on t
+ he official Mother Goose on the Loose cirriculum\, please visit their off
+ icial homepage!\nSchedule note: Every Monday\nCategories: Educational\, F
+ amily Fun\, Free Events\nSource: https://wheelingcvb.com/events/mother-go
+ ose-on-the-loose/
+LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
+ 3
+URL:https://wheelingcvb.com/events/mother-goose-on-the-loose/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1bba883415d9d186998ff499e4702f87@wheelingfeeling.github.io
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
+SUMMARY:Toddler Tuesdays
+DTSTART:20261229T153000Z
+DTEND:20261229T173000Z
+DESCRIPTION:Join us for Toddler Tuesdays! Toddlers and young children wil
+ l enjoy books based on a theme along with songs\, movement activities\, a
+ nd fingerplays. Designed for children ages 2 and 3 years and their caregi
+ vers. These programs take place on Tuesdays at 10:30AM in our Children's 
+ Area.\nSchedule note: Every Tuesday\nCategories: Educational\, Family Fun
+ \, Free Events\nSource: https://wheelingcvb.com/events/toddler-tuesdays/
+LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
+ 3
+URL:https://wheelingcvb.com/events/toddler-tuesdays/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f30f398de8ece4c55f3f0cc59feef9c2@wheelingfeeling.github.io
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
+SUMMARY:Professional Championship Bullriders
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270321
+DESCRIPTION:Professional Championship Bull Riders brings exciting\, famil
+ y-friendly entertainment with professional bull riding\, cowgirl barrel r
+ acing\, and nonstop fun for fans of all ages. It’s a high-energy event 
+ the whole family will love. Experience any PCB event and you’ll see why
+  bull riding is more than just a sport—it’s a way of life. Deeply-roo
+ ted in American history and culture\, it embodies the very spirit of dete
+ rmination\, courage and resilience. And at PCB\, we are proud to honor an
+ d uphold that tradition. Join us at one of our upcoming competitions—an
+ d be part of the action! 🤠 BONUS FOR KIDS: The first 300 kids through 
+ the doors each night receive a FREE cowboy hat!\nCategories: Sports\nSour
+ ce: https://wheelingcvb.com/events/professional-championship-bullriders/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/professional-championship-bullriders/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:414aa0ab97a5ce86c58010d0ea967666@wheelingfeeling.github.io
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
+SUMMARY:The Harlem Globetrotters Rivalry Tour
+DTSTART:20270325T230000Z
+DTEND:20270326T010000Z
+DESCRIPTION:Have the Harlem Globetrotters finally met their match? The Wa
+ shington Generals and a new lineup of rivals step onto the court - hungry
+  for a win\, and out to prove it! This year\, new challenges enter the ga
+ me too. The Harlem Globetrotters - the team that invented basketball cult
+ ure - bring the Rivalry Tour to your city as part of their all-new 2027 w
+ orld tour\, with a roster of stars who turn every possession into showtim
+ e\, quarter after quarter. This is a whole new experience - you're not ju
+ st watching\, you're part of it. You help decide. Get pulled onto the cou
+ rt. Join the squad. Own the jumbotron. Because anything can happen at a G
+ lobetrotters game. A free\, all-new pre-game tip-off party kicks off the 
+ moment doors open\, packed with new surprises for longtime fans and first
+ -time families. This is Globetrotters joy - electric\, and built for YOU!
+  New rivals. New challenges. An all-new show. The rivalry is theirs. The 
+ thrill is yours. Get your tickets now.\nSchedule note: One Day Only\nCate
+ gories: Family Fun\, Sports\nSource: https://wheelingcvb.com/events/the-h
+ arlem-globetrotters-rivalry-tour/
+LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/the-harlem-globetrotters-rivalry-tour/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -85,304 +383,6 @@ DESCRIPTION:Can't make it to our Tuesday morning Toddler Time? No problem
 LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
  3
 URL:https://wheelingcvb.com/events/toddler-thursdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ab21c2ee51882f5488cf3363542d0b93@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Game Night
-DTSTART:20261219T000000Z
-DTEND:20261219T030000Z
-DESCRIPTION:Level Up Your Friday Nights! Every third Friday of the month 
- is Game Night at the Highlands Sports Complex Three hours of UNLIMITED GA
- ME PLAY Monthly Tournaments & Prizes Music\, Good Vibes & Good Times Febr
- uary Tournament: Air Hockey $50 Arcade Card for the winner! Tournament wi
- ll begin at 7:30\, and you must check-in by 7:20 p.m. REGISTER EARLY & SA
- VE! $25 for preregistration $35 at the door *Unlimited play does not incl
- ude crane\, pusher\, or cut-to-win games. No prize redemption available w
- ith unlimited play cards.\nSchedule note: One Day Only\nCategories: Famil
- y Fun\, Sports\nSource: https://wheelingcvb.com/events/game-night-3/
-LOCATION:Highlands Sports Complex\, 225 McCormick Way\, Triadelphia\, WV 
- 26059
-URL:https://wheelingcvb.com/events/game-night-3/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dea3ef7246e07ab314273331edea4faa@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Sensory Story Time
-DTSTART:20261218T153000Z
-DTEND:20261218T173000Z
-DESCRIPTION:Join us for Sensory Story Time! Children will enjoy books\, s
- ongs\, and interactive activities in a welcoming environment designed to 
- support a variety of sensory needs. This program is especially suited for
-  children with special needs or those who benefit from a gentler\, flexib
- le storytime experience. All ages and abilities are welcome. Sensory Stor
- y Time takes place on Fridays at 10:30 am in our Auditorium.\nSchedule no
- te: Every Friday\nCategories: Educational\, Family Fun\, Free Events\nSou
- rce: https://wheelingcvb.com/events/preschool-story-time/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/preschool-story-time/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:94186b7c7677b4cadd5ab0c583ca60f0@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Family Story Time
-DTSTART:20261219T160000Z
-DTEND:20261219T180000Z
-DESCRIPTION:Can't make it to our weekday activities? Families and childre
- n of all ages are welcome to join us for our weekend story time—stories
- \, songs\, and crafts fill this interactive 30-minute program. Family Sto
- ry Time takes place on Saturdays at 11:00 AM in our Children's Area.\nSch
- edule note: Every Saturday\nCategories: Educational\, Family Fun\, Free E
- vents\nSource: https://wheelingcvb.com/events/family-story-time-3/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/family-story-time-3/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:9e66fa790c9d39e4825539f2be8d04ac@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Junior Graphic Novel Book Club
-DTSTART:20261221T230000Z
-DTEND:20261222T010000Z
-DESCRIPTION:Junior Graphic Book Club - On the third Monday of each month\
- , this is an exciting book club for 3rd\, 4th and 5th grade students to e
- xplore and discuss fun\, age-appropriate graphic novels. Register by emai
- l: dianna.cornett@ohiocountylibrary.org\nSchedule note: One Day Only\nCat
- egories: Educational\, Family Fun\, Free Events\nSource: https://wheeling
- cvb.com/events/junior-graphic-novel-book-club/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/junior-graphic-novel-book-club/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ba5651a6c2650023df9a5986016d5fd0@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Mother Goose on the Loose
-DTSTART:20261221T153000Z
-DTEND:20261221T173000Z
-DESCRIPTION:Mother Goose on the Loose programs are 30 minute early litera
- cy programs that support your child's development through stories\, songs
- \, rhymes\, movement\, and more. Designed for children ages birth through
-  2 years and their caregivers. These programs take place every week at 10
- :30AM on Mondays in our lower level auditorium. For more information on t
- he official Mother Goose on the Loose cirriculum\, please visit their off
- icial homepage!\nSchedule note: Every Monday\nCategories: Educational\, F
- amily Fun\, Free Events\nSource: https://wheelingcvb.com/events/mother-go
- ose-on-the-loose/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/mother-goose-on-the-loose/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:46d491af911048ad132f556a25d5589a@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Game Night
-DTSTART:20261222T220000Z
-DTEND:20261223T010000Z
-DESCRIPTION:Join us for game nights at the library! Every 2nd and 4th Tue
- sday evening\, every month. Bring a group of friends or just come on your
-  own and find some players to join! Bring your favorite game or choose fr
- om the dozens we have here at the library. Gamers of all ages are invited
- . XBox\, Nintendo Switch\, role playing\, and board games provided by the
-  library—though we encourage you to bring anything you would like to pl
- ay! The library has a large and growing collection of games\, some of whi
- ch are available to borrow through our Library of Things collection! See 
- our list of games here: https://www.ohiocountylibrary.org/programs/7809 I
- f you have any questions\, visit our website to learn more or call the li
- brary at 304-232-0244 and ask for Nayt.\nSchedule note: One Day Only\nCat
- egories: Family Fun\, Free Events\, Sports\nSource: https://wheelingcvb.c
- om/events/game-night-2/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/game-night-2/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:905a9950d8d09345cbd4f2e7b1a0af34@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Toddler Tuesdays
-DTSTART:20261222T153000Z
-DTEND:20261222T173000Z
-DESCRIPTION:Join us for Toddler Tuesdays! Toddlers and young children wil
- l enjoy books based on a theme along with songs\, movement activities\, a
- nd fingerplays. Designed for children ages 2 and 3 years and their caregi
- vers. These programs take place on Tuesdays at 10:30AM in our Children's 
- Area.\nSchedule note: Every Tuesday\nCategories: Educational\, Family Fun
- \, Free Events\nSource: https://wheelingcvb.com/events/toddler-tuesdays/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/toddler-tuesdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:17ca0c8ec7de2669904eb17123dad793@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Family Story Time
-DTSTART:20261226T160000Z
-DTEND:20261226T180000Z
-DESCRIPTION:Can't make it to our weekday activities? Families and childre
- n of all ages are welcome to join us for our weekend story time—stories
- \, songs\, and crafts fill this interactive 30-minute program. Family Sto
- ry Time takes place on Saturdays at 11:00 AM in our Children's Area.\nSch
- edule note: Every Saturday\nCategories: Educational\, Family Fun\, Free E
- vents\nSource: https://wheelingcvb.com/events/family-story-time-3/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/family-story-time-3/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3addd803fdb3f2e42e4ef7dc23cef781@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Moon River StarWatch
-DTSTART:20261227T010000Z
-DTEND:20261227T030000Z
-DESCRIPTION:Moon River StarWatch! These family-friendly events will be he
- ld on the fourth Saturday of each month from 8-10pm when the Earth’s Mo
- on will be visible in Wheeling’s evening sky. Telescopes will be made a
- vailable for viewing Earth’s Moon\, the planets Mars and Jupiter\, and 
- brighter Deep Space Objects. If you have your own telescope bring it alon
- g – the more the merrier. Meet at the Wheeling Walking Trail at Wheelin
- g’s Waterfront just north of the Walter Reuther statue and just south o
- f the “Wooden Swing”. In case of clouds\, amateur astronomers will st
- ill be on hand to discuss and answer your astronomically related question
- s. Sponsored by SMART-Center\, SMART Centre Market\, Near Earth Object Fo
- undation\, Wheeling Parks and Recreation\, and a partnership grant with W
- heeling National Heritage Corporation.\nSchedule note: One Day Only\nCate
- gories: Educational\, Free Events\, Outdoors\nSource: https://wheelingcvb
- .com/events/moon-river-starwatch/
-LOCATION:Wheeling Heritage Port\, 1201 Water Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/moon-river-starwatch/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a7ec5cae90ab5808c1d0b82802096792@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Mother Goose on the Loose
-DTSTART:20261228T153000Z
-DTEND:20261228T173000Z
-DESCRIPTION:Mother Goose on the Loose programs are 30 minute early litera
- cy programs that support your child's development through stories\, songs
- \, rhymes\, movement\, and more. Designed for children ages birth through
-  2 years and their caregivers. These programs take place every week at 10
- :30AM on Mondays in our lower level auditorium. For more information on t
- he official Mother Goose on the Loose cirriculum\, please visit their off
- icial homepage!\nSchedule note: Every Monday\nCategories: Educational\, F
- amily Fun\, Free Events\nSource: https://wheelingcvb.com/events/mother-go
- ose-on-the-loose/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/mother-goose-on-the-loose/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1bba883415d9d186998ff499e4702f87@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Toddler Tuesdays
-DTSTART:20261229T153000Z
-DTEND:20261229T173000Z
-DESCRIPTION:Join us for Toddler Tuesdays! Toddlers and young children wil
- l enjoy books based on a theme along with songs\, movement activities\, a
- nd fingerplays. Designed for children ages 2 and 3 years and their caregi
- vers. These programs take place on Tuesdays at 10:30AM in our Children's 
- Area.\nSchedule note: Every Tuesday\nCategories: Educational\, Family Fun
- \, Free Events\nSource: https://wheelingcvb.com/events/toddler-tuesdays/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/toddler-tuesdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f30f398de8ece4c55f3f0cc59feef9c2@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Professional Championship Bullriders
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270321
-DESCRIPTION:Professional Championship Bull Riders brings exciting\, famil
- y-friendly entertainment with professional bull riding\, cowgirl barrel r
- acing\, and nonstop fun for fans of all ages. It’s a high-energy event 
- the whole family will love. Experience any PCB event and you’ll see why
-  bull riding is more than just a sport—it’s a way of life. Deeply-roo
- ted in American history and culture\, it embodies the very spirit of dete
- rmination\, courage and resilience. And at PCB\, we are proud to honor an
- d uphold that tradition. Join us at one of our upcoming competitions—an
- d be part of the action! 🤠 BONUS FOR KIDS: The first 300 kids through 
- the doors each night receive a FREE cowboy hat!\nCategories: Sports\nSour
- ce: https://wheelingcvb.com/events/professional-championship-bullriders/
-LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/professional-championship-bullriders/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:414aa0ab97a5ce86c58010d0ea967666@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:The Harlem Globetrotters Rivalry Tour
-DTSTART:20270325T230000Z
-DTEND:20270326T010000Z
-DESCRIPTION:Have the Harlem Globetrotters finally met their match? The Wa
- shington Generals and a new lineup of rivals step onto the court - hungry
-  for a win\, and out to prove it! This year\, new challenges enter the ga
- me too. The Harlem Globetrotters - the team that invented basketball cult
- ure - bring the Rivalry Tour to your city as part of their all-new 2027 w
- orld tour\, with a roster of stars who turn every possession into showtim
- e\, quarter after quarter. This is a whole new experience - you're not ju
- st watching\, you're part of it. You help decide. Get pulled onto the cou
- rt. Join the squad. Own the jumbotron. Because anything can happen at a G
- lobetrotters game. A free\, all-new pre-game tip-off party kicks off the 
- moment doors open\, packed with new surprises for longtime fans and first
- -time families. This is Globetrotters joy - electric\, and built for YOU!
-  New rivals. New challenges. An all-new show. The rivalry is theirs. The 
- thrill is yours. Get your tickets now.\nSchedule note: One Day Only\nCate
- gories: Family Fun\, Sports\nSource: https://wheelingcvb.com/events/the-h
- arlem-globetrotters-rivalry-tour/
-LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/the-harlem-globetrotters-rivalry-tour/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -10,8 +10,8 @@ NAME:Nightlife & Evening Events
 X-WR-CALNAME:Nightlife & Evening Events
 BEGIN:VEVENT
 UID:23edbde3612814fc34b563d5f31e0db0@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:The Igloos at WesBanco Arena
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261219
@@ -49,30 +49,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:c66c26f9b93965f26f8abe8d3246c0fd@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
-DTSTART:20261218T000000Z
-DTEND:20261218T013000Z
-DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
- e's invited to play in these reindeer games. Gather your friends\, sip on
-  festive cocktails\, and put your holiday spirit to the test with holiday
-  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
- of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
- note: Every Thursday\nCategories: Food And Wine\, Holiday\nSource: https:
- //wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-games/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-gam
- es/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:e7ae58c76f6ef7959e77ad9b1e670288@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261219T000000Z
 DTEND:20261219T013000Z
@@ -92,8 +71,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:73d503120fa8c960cf4757e6d654ffe5@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:Weekly Wine Tasting
 DTSTART:20261218T220000Z
 DTEND:20261219T010000Z
@@ -107,27 +86,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:817ade76ac8881eac24465b727123e19@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Live Music: Dad & Company
-DTSTART:20261220T020000Z
-DTEND:20261220T040000Z
-DESCRIPTION:Dad & Company takes the Generations stage Saturday\, December
-  19th at 9 PM! Get your crew together\, grab a cold one and enjoy a night
-  of live music and good times!\nSchedule note: One Day Only\nCategories: 
- Music\nSource: https://wheelingcvb.com/events/live-music-dad-company-2/
-LOCATION:Generations Restaurant & Pub\, 336 National Road\, Wheeling\, WV
-  26003
-URL:https://wheelingcvb.com/events/live-music-dad-company-2/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:62a419e399512d09c49c16a234b46584@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261220T000000Z
 DTEND:20261220T013000Z
@@ -148,8 +109,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bded7a175f7de756a6a22c94252a317d@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261221T000000Z
 DTEND:20261221T030000Z
@@ -168,29 +129,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:32c639a91cab6a75d7d38cdef0f143a0@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Customer Appreciation Day
-DTSTART:20261221T200000Z
-DTEND:20261222T030000Z
-DESCRIPTION:Our annual Customer Appreciation Day is Monday\, December 21s
- t\, from 3–10 PM!FREE food buffet\, tons of drink specials and giveaway
- s! $25\,000 estimated Queen of Hearts jackpot — drawing at 7 PM!Thank y
- ou for another great year. See you at Generations!\nSchedule note: One Da
- y Only\nCategories: Food And Wine\nSource: https://wheelingcvb.com/events
- /customer-appreciation-day/
-LOCATION:Generations Restaurant & Pub\, 336 National Road\, Wheeling\, WV
-  26003
-URL:https://wheelingcvb.com/events/customer-appreciation-day/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:36ec28c59ec4fcf649bc27846254aa22@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
 DTSTART:20261222T000000Z
 DTEND:20261222T013000Z
@@ -211,8 +152,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:617de796d0058ddc3a5718fca2ae2e0a@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
 DTSTART:20261223T000000Z
 DTEND:20261223T013000Z
@@ -235,28 +176,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b2b9dd654618d37de4f5be3246e48ddd@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Christmas Eve Eve Bash
-DTSTART:20261224T020000Z
-DTEND:20261224T040000Z
-DESCRIPTION:One more party before Santa comes to town! Christmas Eve Eve 
- Bash at Generations! DJ D-Té takes over Wednesday\, December 23rd at 9 P
- M. Get the crew together and let’s pack the place!\nSchedule note: One 
- Day Only\nCategories: Dance\, Food And Wine\nSource: https://wheelingcvb.
- com/events/christmas-eve-eve-bash/
-LOCATION:Generations Restaurant & Pub\, 336 National Road\, Wheeling\, WV
-  26003
-URL:https://wheelingcvb.com/events/christmas-eve-eve-bash/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:a2d8bc024150de480f2aea1062e3c946@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261224T000000Z
 DTEND:20261224T030000Z
@@ -278,8 +200,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b01a9f161e3dae85b9d39454b032a653@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
 DTSTART:20261225T000000Z
 DTEND:20261225T013000Z
@@ -299,8 +221,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d795fe730728e75aa380f7565c788f4e@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261226T000000Z
 DTEND:20261226T013000Z
@@ -319,28 +241,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:71c463e9fda29c05d32555bccd017f1d@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Live Music: Hollow
-DTSTART:20261227T023000Z
-DTEND:20261227T043000Z
-DESCRIPTION:Hollow returns to Generations Saturday\, December 26th at 9:3
- 0 PM! Keep the holiday party rolling with cold drinks\, live music and a 
- packed dance floor. Let's end the year with a bang!\nSchedule note: One D
- ay Only\nCategories: Music\nSource: https://wheelingcvb.com/events/live-m
- usic-hollow/
-LOCATION:Generations Restaurant & Pub\, 336 National Road\, Wheeling\, WV
-  26003
-URL:https://wheelingcvb.com/events/live-music-hollow/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:c25d5b3a24dd9990c8fc0b6da4b91e06@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261227T000000Z
 DTEND:20261227T013000Z
@@ -361,8 +264,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e1ba6263fac03e671e7a5c78ef780ca5@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261228T000000Z
 DTEND:20261228T030000Z
@@ -382,8 +285,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:200f2429794471865296eb90a84556c3@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261231T000000Z
 DTEND:20261231T030000Z
@@ -405,8 +308,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c438fcefe05f9089bebd06be73fb6ce5@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
 DTSTART:20270101T000000Z
 DTEND:20270101T013000Z
@@ -426,8 +329,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e8fa48905d7bac657dafd941e383237d@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:Mountain Moon Coffeehouse: Brother Randall & Friends
 DTSTART:20270110T000000Z
 DTEND:20270110T020000Z
@@ -471,8 +374,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:36e122090719251ec937b47aef15776b@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:Dinner & A Movie: "Planes\, Trains and Automobiles"
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -502,29 +405,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:aebc4571f7fbe0a247771bea8878fac6@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
-SUMMARY:Live Music: Punching Oswald
-DTSTART:20270117T020000Z
-DTEND:20270117T040000Z
-DESCRIPTION:Punching Oswald will be rockin' Generations Saturday January 
- 16 from 9 to 12 with classic\, alternative\, grunge\, and dance rock musi
- c from the 70s\, 80s\, and 90s that is guaranteed to appeal to a wide ran
- ge of audiences. So come check out one of the most diverse rock bands aro
- und.\nSchedule note: One Day Only\nCategories: Music\nSource: https://whe
- elingcvb.com/events/live-music-punching-oswald/
-LOCATION:Generations Restaurant & Pub\, 336 National Road\, Wheeling\, WV
-  26003
-URL:https://wheelingcvb.com/events/live-music-punching-oswald/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:0169aed240543f1199190bcfa69d8233@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:Robert Burns Supper
 DTSTART:20270123T230000Z
 DTEND:20270124T010000Z
@@ -548,8 +431,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6c4ef0989729a58762bf1d86305770ee@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:Live Music: Day One
 DTSTART:20270207T020000Z
 DTEND:20270207T040000Z
@@ -565,8 +448,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a951aff82b25c97b4ed879c08bed87c1@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:The Art of Wine: A Valentine’s Celebration of Love\, Wine & Fin
  e Dining
 DTSTART:20270212T233000Z
@@ -611,8 +494,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eb80fd1a336a4dceb02f32829bc2bd7e@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:Dinner & A Movie: "Casablanca"
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -645,8 +528,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f29909b26fc6ad629259364f6014eac8@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:Distill My Beating Heart - Bourbon Tasting
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -682,8 +565,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:214ddf6cbe5fae782095528855d76011@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:Pepperoni Roll Festival
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
@@ -701,8 +584,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1d5c557527a9d765d20651d9dbf269ca@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:Bill Engvall
 DTSTART:20270523T200000Z
 DTEND:20270523T220000Z
@@ -768,8 +651,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:11682e157e0fc1b9f58125be36a10e68@wheelingfeeling.github.io
-DTSTAMP:20261217T164033Z
-LAST-MODIFIED:20261217T164033Z
+DTSTAMP:20261219T024450Z
+LAST-MODIFIED:20261219T024450Z
 SUMMARY:Backyard BBQ Festival
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
@@ -780,6 +663,27 @@ DESCRIPTION:Fire up your appetite for a weekend of smoky barbecue\, live
  bq-festival/
 LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/backyard-bbq-festival/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c66c26f9b93965f26f8abe8d3246c0fd@wheelingfeeling.github.io
+DTSTAMP:20261217T164033Z
+LAST-MODIFIED:20261217T164033Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
+DTSTART:20261218T000000Z
+DTEND:20261218T013000Z
+DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
+ e's invited to play in these reindeer games. Gather your friends\, sip on
+  festive cocktails\, and put your holiday spirit to the test with holiday
+  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
+ of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
+ note: Every Thursday\nCategories: Food And Wine\, Holiday\nSource: https:
+ //wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-games/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-gam
+ es/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2943,26 +2847,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:c76dae48fc97512f3b1e1fbdec2add8c@wheelingfeeling.github.io
-DTSTAMP:20260815T104301Z
-LAST-MODIFIED:20260815T104301Z
-SUMMARY:Live Music: Return To 1985!
-DTSTART:20260816T000000Z
-DTEND:20260816T020000Z
-DESCRIPTION:Wheeling… get ready! On Saturday\, August 15\, we’re taki
- ng Generations back to 1985 for a full night of Sunset Strip chaos. Steel
-  City Crüe and Say Ahh hit the stage for a co-headlining show featuring 
- full sets from both bands. Nothing but the biggest Mötley Crüe and Pois
- on hits all night long.\nSchedule note: One Day Only\nCategories: Music\n
- Source: https://wheelingcvb.com/events/live-music-return-to-1985/
-LOCATION:Generations Restaurant & Pub\, 336 National Road\, Wheeling\, WV
-  26003
-URL:https://wheelingcvb.com/events/live-music-return-to-1985/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:49a76d611a0b1d33daba978b86400947@wheelingfeeling.github.io
 DTSTAMP:20260815T104301Z
 LAST-MODIFIED:20260815T104301Z
@@ -3269,24 +3153,6 @@ DESCRIPTION:Enjoy free Sunday night concerts at Oglebay with live music\,
  s\nSource: https://wheelingcvb.com/events/sunday-funday-concert-series/
 LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/sunday-funday-concert-series/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3eac1041657c7ac21ba76574ba006fb3@wheelingfeeling.github.io
-DTSTAMP:20260808T105410Z
-LAST-MODIFIED:20260808T105410Z
-SUMMARY:Live Music: Justin Taylor
-DTSTART:20260809T020000Z
-DTEND:20260809T040000Z
-DESCRIPTION:A fast fan favorite in Wheeling WV\, the Justin Taylor band r
- eturns to Generations in 2026 !!\nSchedule note: One Day Only\nCategories
- : Holiday\, Music\nSource: https://wheelingcvb.com/events/live-music-just
- in-taylor-2/
-LOCATION:Generations Restaurant & Pub\, 336 National Road\, Wheeling\, WV
-  26003
-URL:https://wheelingcvb.com/events/live-music-justin-taylor-2/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
