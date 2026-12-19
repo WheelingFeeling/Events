@@ -10,8 +10,8 @@ NAME:Nightlife & Evening Events
 X-WR-CALNAME:Nightlife & Evening Events
 BEGIN:VEVENT
 UID:23edbde3612814fc34b563d5f31e0db0@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:The Igloos at WesBanco Arena
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261219
@@ -50,8 +50,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e7ae58c76f6ef7959e77ad9b1e670288@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261219T000000Z
 DTEND:20261219T013000Z
@@ -71,8 +71,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:73d503120fa8c960cf4757e6d654ffe5@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:Weekly Wine Tasting
 DTSTART:20261218T220000Z
 DTEND:20261219T010000Z
@@ -87,8 +87,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:62a419e399512d09c49c16a234b46584@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261220T000000Z
 DTEND:20261220T013000Z
@@ -109,8 +109,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bded7a175f7de756a6a22c94252a317d@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261221T000000Z
 DTEND:20261221T030000Z
@@ -130,8 +130,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:36ec28c59ec4fcf649bc27846254aa22@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
 DTSTART:20261222T000000Z
 DTEND:20261222T013000Z
@@ -152,8 +152,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:617de796d0058ddc3a5718fca2ae2e0a@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
 DTSTART:20261223T000000Z
 DTEND:20261223T013000Z
@@ -177,8 +177,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a2d8bc024150de480f2aea1062e3c946@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261224T000000Z
 DTEND:20261224T030000Z
@@ -200,8 +200,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b01a9f161e3dae85b9d39454b032a653@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
 DTSTART:20261225T000000Z
 DTEND:20261225T013000Z
@@ -221,8 +221,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d795fe730728e75aa380f7565c788f4e@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261226T000000Z
 DTEND:20261226T013000Z
@@ -242,8 +242,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c25d5b3a24dd9990c8fc0b6da4b91e06@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261227T000000Z
 DTEND:20261227T013000Z
@@ -264,8 +264,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e1ba6263fac03e671e7a5c78ef780ca5@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261228T000000Z
 DTEND:20261228T030000Z
@@ -285,8 +285,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:200f2429794471865296eb90a84556c3@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261231T000000Z
 DTEND:20261231T030000Z
@@ -307,9 +307,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:7fd80fa7cf40314efad91b9a6e8b537c@wheelingfeeling.github.io
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
+SUMMARY:New Years Eve Early Ball Drop Party
+DTSTART:20261231T203000Z
+DTEND:20261231T233000Z
+DESCRIPTION:6PM Paris Ball Drop LIVE STREAMED! Champaign toast included f
+ or all attendees over 21 years of age!\nSchedule note: One Day Only\nSour
+ ce: https://tickets.venuepilot.com/e/new-years-eve-early-ball-drop-party-
+ 2027-01-01-waterfront-hall-wheeling-339b21
+LOCATION:Waterfront Hall\, 1230 Water St.\, Wheeling\, WV 26003
+URL:https://tickets.venuepilot.com/e/new-years-eve-early-ball-drop-party-
+ 2027-01-01-waterfront-hall-wheeling-339b21
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c438fcefe05f9089bebd06be73fb6ce5@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
 DTSTART:20270101T000000Z
 DTEND:20270101T013000Z
@@ -329,8 +347,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e8fa48905d7bac657dafd941e383237d@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:Mountain Moon Coffeehouse: Brother Randall & Friends
 DTSTART:20270110T000000Z
 DTEND:20270110T020000Z
@@ -374,8 +392,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:36e122090719251ec937b47aef15776b@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:Dinner & A Movie: "Planes\, Trains and Automobiles"
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -406,8 +424,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0169aed240543f1199190bcfa69d8233@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:Robert Burns Supper
 DTSTART:20270123T230000Z
 DTEND:20270124T010000Z
@@ -431,8 +449,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a951aff82b25c97b4ed879c08bed87c1@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:The Art of Wine: A Valentine’s Celebration of Love\, Wine & Fin
  e Dining
 DTSTART:20270212T233000Z
@@ -477,8 +495,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eb80fd1a336a4dceb02f32829bc2bd7e@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:Dinner & A Movie: "Casablanca"
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -510,9 +528,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:53862497c37b55977159098295ff25eb@wheelingfeeling.github.io
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
+SUMMARY:Queer As Folk
+DTSTART:20270220T013000Z
+DTEND:20270220T070000Z
+DESCRIPTION:Doors: 7:30 PM With: Stefan Weiner with the Allegheny Roses M
+ inimum age: 18\nSchedule note: One Day Only\nCategories: Music\nSource: h
+ ttps://tickets.venuepilot.com/e/stefan-weiner-2027-02-19-waterfront-hall-
+ wheeling-3518cc
+LOCATION:Waterfront Hall\, 1230 Water St.\, Wheeling\, WV 26003
+URL:https://tickets.venuepilot.com/e/stefan-weiner-2027-02-19-waterfront-
+ hall-wheeling-3518cc
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f29909b26fc6ad629259364f6014eac8@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:Distill My Beating Heart - Bourbon Tasting
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -547,9 +583,41 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:df95e90751d176f290325edf8705f638@wheelingfeeling.github.io
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
+SUMMARY:The Dead Revival Band - Night 1
+DTSTART:20270313T013000Z
+DTEND:20270313T070000Z
+DESCRIPTION:Doors: 7:30 PM With: Night 1 Minimum age: 18\nSchedule note: 
+ One Day Only\nCategories: Music\nSource: https://tickets.venuepilot.com/e
+ /the-dead-revival-band-2027-03-12-waterfront-hall-wheeling-0af71f
+LOCATION:Waterfront Hall\, 1230 Water St.\, Wheeling\, WV 26003
+URL:https://tickets.venuepilot.com/e/the-dead-revival-band-2027-03-12-wat
+ erfront-hall-wheeling-0af71f
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:84ca8e15f07f6a1686df30790e116457@wheelingfeeling.github.io
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
+SUMMARY:The Dead Revival Band - Night 2
+DTSTART:20270314T013000Z
+DTEND:20270314T070000Z
+DESCRIPTION:Doors: 7:30 PM With: Night 2\nSchedule note: One Day Only\nCa
+ tegories: Music\nSource: https://waterfronthall.com/calendar-of-events/
+LOCATION:Waterfront Hall\, 1230 Water St.\, Wheeling\, WV 26003
+URL:https://waterfronthall.com/calendar-of-events/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:214ddf6cbe5fae782095528855d76011@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:Pepperoni Roll Festival
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
@@ -567,8 +635,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1d5c557527a9d765d20651d9dbf269ca@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:Bill Engvall
 DTSTART:20270523T200000Z
 DTEND:20270523T220000Z
@@ -634,8 +702,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:11682e157e0fc1b9f58125be36a10e68@wheelingfeeling.github.io
-DTSTAMP:20261219T024638Z
-LAST-MODIFIED:20261219T024638Z
+DTSTAMP:20261219T024820Z
+LAST-MODIFIED:20261219T024820Z
 SUMMARY:Backyard BBQ Festival
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
@@ -646,6 +714,38 @@ DESCRIPTION:Fire up your appetite for a weekend of smoky barbecue\, live
  bq-festival/
 LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/backyard-bbq-festival/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70f944a9b423d4f89de6a8011344a8a0@wheelingfeeling.github.io
+DTSTAMP:20261217T164033Z
+LAST-MODIFIED:20261217T164033Z
+SUMMARY:Jam Night
+DTSTART:20261218T000000Z
+DTEND:20261218T030000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -844,6 +944,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:047be909c82a7e9051a60b92d42f19e6@wheelingfeeling.github.io
+DTSTAMP:20261211T033554Z
+LAST-MODIFIED:20261211T033554Z
+SUMMARY:Jam Night
+DTSTART:20261211T000000Z
+DTEND:20261211T030000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5b28ddf8c706d319cf229d3f14e82457@wheelingfeeling.github.io
 DTSTAMP:20261211T033554Z
 LAST-MODIFIED:20261211T033554Z
@@ -956,6 +1088,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:7581b2a8146ab3004cd5ee5038556049@wheelingfeeling.github.io
+DTSTAMP:20261205T184834Z
+LAST-MODIFIED:20261205T184834Z
+SUMMARY:A Very Bridge + Tunnel Christmas Concert
+DTSTART:20261206T003000Z
+DTEND:20261206T023000Z
+DESCRIPTION:We have added the link to tickets right here on the event pag
+ e!! We also changed the time for us geezers. The show will now kick off a
+ t 7:30pm!! As always\, this concert benefits a local nonprofit\, charity\
+ , or other community organization. This year’s recipient is us\, the Wh
+ eeling Arts and Cultural Commission! We know Wheeling and the Ohio Valley
+  love the arts\, and your ticket will help fund our annual Arts Fest. Com
+ e\, celebrate\, and help support the arts!!\nSchedule note: One Day Only\
+ nCategories: Holiday\, Music\nSource: https://wheelingcvb.com/events/a-ve
+ ry-bridge-tunnel-christmas-concert/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/a-very-bridge-tunnel-christmas-concert
+ /
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:489c622df756e6183e3aff291587405c@wheelingfeeling.github.io
 DTSTAMP:20261205T184834Z
 LAST-MODIFIED:20261205T184834Z
@@ -1010,6 +1165,38 @@ DESCRIPTION:Start your weekend off with our weekly wine tasting!\nSchedul
  cvb.com/events/first-friday-wine-tasting/
 LOCATION:Casa di Vino\, 2269 Market Street\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/first-friday-wine-tasting/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3da714769cfafa75e8c90522506330c0@wheelingfeeling.github.io
+DTSTAMP:20261203T124012Z
+LAST-MODIFIED:20261203T124012Z
+SUMMARY:Jam Night
+DTSTART:20261204T000000Z
+DTEND:20261204T030000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1181,6 +1368,38 @@ DESCRIPTION:Start your weekend off with our weekly wine tasting!\nSchedul
  cvb.com/events/first-friday-wine-tasting/
 LOCATION:Casa di Vino\, 2269 Market Street\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/first-friday-wine-tasting/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0910ee9d493ec16159de3cbbfa9ba183@wheelingfeeling.github.io
+DTSTAMP:20261126T194201Z
+LAST-MODIFIED:20261126T194201Z
+SUMMARY:Jam Night
+DTSTART:20261127T000000Z
+DTEND:20261127T030000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1444,6 +1663,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:3d3b938ea3508dbdfd1ed79f5721cef2@wheelingfeeling.github.io
+DTSTAMP:20261119T190148Z
+LAST-MODIFIED:20261119T190148Z
+SUMMARY:Jam Night
+DTSTART:20261120T000000Z
+DTEND:20261120T030000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:7c717bbe849c0aac28770eb4ce2b4671@wheelingfeeling.github.io
 DTSTAMP:20261119T190148Z
 LAST-MODIFIED:20261119T190148Z
@@ -1642,6 +1893,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:b69c111ab97dbb3ccfdb2dccbca3e4a4@wheelingfeeling.github.io
+DTSTAMP:20261112T182302Z
+LAST-MODIFIED:20261112T182302Z
+SUMMARY:Jam Night
+DTSTART:20261113T000000Z
+DTEND:20261113T030000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a4f00eb44270f77a2b9d280ee6dd3bf9@wheelingfeeling.github.io
 DTSTAMP:20261112T182302Z
 LAST-MODIFIED:20261112T182302Z
@@ -1697,6 +1980,38 @@ DESCRIPTION:Start your weekend off with our weekly wine tasting!\nSchedul
  cvb.com/events/first-friday-wine-tasting/
 LOCATION:Casa di Vino\, 2269 Market Street\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/first-friday-wine-tasting/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fd9bc65fae3670350737576096bcbf74@wheelingfeeling.github.io
+DTSTAMP:20261105T180503Z
+LAST-MODIFIED:20261105T180503Z
+SUMMARY:Jam Night
+DTSTART:20261106T000000Z
+DTEND:20261106T030000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1780,6 +2095,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f8e4731f296f8caca9261dfd685f7569@wheelingfeeling.github.io
+DTSTAMP:20261029T165754Z
+LAST-MODIFIED:20261029T165754Z
+SUMMARY:Jam Night
+DTSTART:20261029T230000Z
+DTEND:20261030T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:08b433f8dc4b3ffd03af7d70e8191a3e@wheelingfeeling.github.io
 DTSTAMP:20261024T140202Z
 LAST-MODIFIED:20261024T140202Z
@@ -1840,6 +2187,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:de2e8089b4afa19a39d1509d06668e69@wheelingfeeling.github.io
+DTSTAMP:20261022T152053Z
+LAST-MODIFIED:20261022T152053Z
+SUMMARY:Jam Night
+DTSTART:20261022T230000Z
+DTEND:20261023T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:3ff975c9a194532464ea72f16b2d0918@wheelingfeeling.github.io
 DTSTAMP:20261017T134703Z
 LAST-MODIFIED:20261017T134703Z
@@ -1869,6 +2248,38 @@ DESCRIPTION:Start your weekend off with our weekly wine tasting!\nSchedul
  cvb.com/events/first-friday-wine-tasting/
 LOCATION:Casa di Vino\, 2269 Market Street\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/first-friday-wine-tasting/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b9d75b2937b3b137523635a39c7a1c18@wheelingfeeling.github.io
+DTSTAMP:20261015T150606Z
+LAST-MODIFIED:20261015T150606Z
+SUMMARY:Jam Night
+DTSTART:20261015T230000Z
+DTEND:20261016T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1932,6 +2343,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:b4d847285e6233446f826c0c596ba1e9@wheelingfeeling.github.io
+DTSTAMP:20261008T172543Z
+LAST-MODIFIED:20261008T172543Z
+SUMMARY:Jam Night
+DTSTART:20261008T230000Z
+DTEND:20261009T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:4043b09d62b27e34f45a687e4108df0a@wheelingfeeling.github.io
 DTSTAMP:20261004T152434Z
 LAST-MODIFIED:20261004T152434Z
@@ -1987,6 +2430,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:8fa7073f5399e28e142fbdafe86152b9@wheelingfeeling.github.io
+DTSTAMP:20261001T170306Z
+LAST-MODIFIED:20261001T170306Z
+SUMMARY:Jam Night
+DTSTART:20261001T230000Z
+DTEND:20261002T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:457abb3ca1cbffe6e5fbda237d059c5e@wheelingfeeling.github.io
 DTSTAMP:20260926T143252Z
 LAST-MODIFIED:20260926T143252Z
@@ -2000,6 +2475,38 @@ DESCRIPTION:Sip\, savor\, and stay awhile. Join us at Lakeview Cantina fo
 LOCATION:Oglebay Park Resort - Lakeview Cantina\, 465 Lodge Drive\, Wheel
  ing\, WV 26003
 URL:https://wheelingcvb.com/events/sunset-saturdays/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64920df55c73c2da7b4c30a35b00a72e@wheelingfeeling.github.io
+DTSTAMP:20260924T151305Z
+LAST-MODIFIED:20260924T151305Z
+SUMMARY:Jam Night
+DTSTART:20260924T230000Z
+DTEND:20260925T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2122,6 +2629,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:d5fe97ff0707fdf482b30621fc0dcf75@wheelingfeeling.github.io
+DTSTAMP:20260917T150420Z
+LAST-MODIFIED:20260917T150420Z
+SUMMARY:Jam Night
+DTSTART:20260917T230000Z
+DTEND:20260918T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:4497107f5be827cdc41fc4ebd506ca71@wheelingfeeling.github.io
 DTSTAMP:20260912T133751Z
 LAST-MODIFIED:20260912T133751Z
@@ -2135,6 +2674,75 @@ DESCRIPTION:Sip\, savor\, and stay awhile. Join us at Lakeview Cantina fo
 LOCATION:Oglebay Park Resort - Lakeview Cantina\, 465 Lodge Drive\, Wheel
  ing\, WV 26003
 URL:https://wheelingcvb.com/events/sunset-saturdays/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bafd959b3d5adfb0a2491abbf2f12f40@wheelingfeeling.github.io
+DTSTAMP:20260911T142840Z
+LAST-MODIFIED:20260911T142840Z
+SUMMARY:Live Music: Selwyn Birchwood
+DTSTART:20260912T003000Z
+DTEND:20260912T023000Z
+DESCRIPTION:Rolling Stone calls award-winning Florida musician Selwyn Bir
+ chwood “a remarkable\, contemporary bluesman…a powerhouse young guita
+ rist and soulful vocalist.” Now\, this mesmerizing guitarist\, lap stee
+ l master and cinematic songwriter unleashes the powerful new self-produce
+ d album\, Electric Swamp Funkin’ Blues\, further blazing his own musica
+ l trail. Birchwood’s sound is an intoxicating mix of deep blues\, blist
+ ering\, psychedelic-tinged rock\, booty-shaking funk and sweet Southern s
+ oul\, played and sung with true blues passion. From an emotionally devast
+ ating whisper to a soul-baring scream\, Birchwood’s vocals command atte
+ ntion. Schooled in the blues’ storied traditions (he toured with and wa
+ s mentored by the famed Sonny Rhodes)\, Birchwood maps out a dazzling fut
+ ure for the blues with his visionary music. Electric Swamp Funkin’ Blue
+ s features 10 wildly imaginative\, laser-focused\, vibrant original songs
+ \, produced by Birchwood and recorded in Florida. From the psychedelic so
+ ul sermon The Church Of Electric Swamp Funkin’ Blues to the wide-open h
+ onesty of Damaged Goods to the up-to-the-minute observations of All Hail 
+ The Algorithm and Talking Heads\, Birchwood and his band play with relent
+ less intensity. On Labour Of Love he looks at the pains and joys of paren
+ ting\, while The Struggle Is Real serves as an anthem for our times. Birc
+ hwood’s tough\, slide guitar opus\, What I’ve Been Accused Of\, the s
+ low burning\, romantic Soulmate and the blazing Should’ve Never Gotten 
+ Out Of Bed\, all show Birchwood as one of contemporary blues’ most prol
+ ific\, significant and innovative artists. Electric Swamp Funkin’ Blues
+  is Birchwood’s own fully realized artistic statement\, and the first o
+ f his Alligator albums that he has produced by himself. “Producing allo
+ wed me to really take the wheel and steer the music to the exact destinat
+ ions that I wanted to go. It allowed me to present these songs with the f
+ ull\, three-dimensional sound that I have wanted all along. This album is
+  the full realization of the sound I have been cultivating. It tiptoes th
+ e tightrope between gritty gutbucket blues and contemporary grooves to cr
+ eate a soundscape that honors the roots but allows listeners to experienc
+ e the music from a modern vantage point. Sharing songs with this much hon
+ esty allows us all to connect to music on a higher level…to feel a litt
+ le less isolated and a little more ‘seen’ in what can be a hard life 
+ at times.” Live\, Birchwood is a true force of nature. A favorite among
+  blues fans and jam band fans alike\, his ability to win over an audience
+ —any audience—is proven night after night. With his warm\, magnetic p
+ ersonality\, Birchwood is as down-to-earth as his music is electrifyingly
+  jaw-dropping. With his band feeding off his energy\, the 6’3” musici
+ an roams the stage barefoot\, ripping out memorable guitar licks with eas
+ e\, his soulful\, rocks-and-gravel vocals impossible to ignore. When he s
+ its down to play his signature model Caladesi lap steel\, he magically li
+ fts the crowd into a sweat-soaked state of blissful elation. Mega-star Jo
+ e Bonamassa raves\, “Selwyn Birchwood has become one of my favorite dis
+ coveries. He puts on a great show.” With Electric Swamp Funkin’ Blues
+ \, Selwyn Birchwood and his band perform with an irresistible urgency. Li
+ ve\, as they travel the world\, they bring the joyful intensity of their 
+ music directly to their fans. As Birchwood sings in the title track\, “
+ the music is the mission.” It’s a “creation of joyful jubilation.
+ ” Says Birchwood\, “You would be hard-pressed to find an album or a b
+ and that sounds exactly like mine\, and that has been and always will be 
+ the goal. I pride myself in writing songs so that when you hear a band li
+ ke us\, you hear a band that sounds just like…US!”\nSchedule note: On
+ e Day Only\nCategories: Music\nSource: https://wheelingcvb.com/events/liv
+ e-music-dalchord-james-mclaughlin-and-the-allegheny-roses/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/live-music-dalchord-james-mclaughlin-a
+ nd-the-allegheny-roses/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2171,6 +2779,38 @@ DESCRIPTION:Start your weekend off with our weekly wine tasting!\nSchedul
  cvb.com/events/first-friday-wine-tasting/
 LOCATION:Casa di Vino\, 2269 Market Street\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/first-friday-wine-tasting/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2dd734e2179f52bd60c3bc7c822fcc00@wheelingfeeling.github.io
+DTSTAMP:20260910T142938Z
+LAST-MODIFIED:20260910T142938Z
+SUMMARY:Jam Night
+DTSTART:20260910T230000Z
+DTEND:20260911T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2379,6 +3019,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f7cd29622e9503ea837e60b0837e5618@wheelingfeeling.github.io
+DTSTAMP:20260903T143709Z
+LAST-MODIFIED:20260903T143709Z
+SUMMARY:Jam Night
+DTSTART:20260903T230000Z
+DTEND:20260904T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:9941a28be37839d3eac5b160d964b1f4@wheelingfeeling.github.io
 DTSTAMP:20260901T145707Z
 LAST-MODIFIED:20260901T145707Z
@@ -2534,6 +3206,38 @@ DESCRIPTION:Start your weekend off with our weekly wine tasting!\nSchedul
  cvb.com/events/first-friday-wine-tasting/
 LOCATION:Casa di Vino\, 2269 Market Street\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/first-friday-wine-tasting/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05e7c22e364fce673bc281663c64cf08@wheelingfeeling.github.io
+DTSTAMP:20260827T203445Z
+LAST-MODIFIED:20260827T203445Z
+SUMMARY:Jam Night
+DTSTART:20260827T230000Z
+DTEND:20260828T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2732,6 +3436,38 @@ DESCRIPTION:Start your weekend off with our weekly wine tasting!\nSchedul
  cvb.com/events/first-friday-wine-tasting/
 LOCATION:Casa di Vino\, 2269 Market Street\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/first-friday-wine-tasting/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab3df2437ddf8355ac4d93a11b9995fc@wheelingfeeling.github.io
+DTSTAMP:20260820T105039Z
+LAST-MODIFIED:20260820T105039Z
+SUMMARY:Jam Night
+DTSTART:20260820T230000Z
+DTEND:20260821T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2956,6 +3692,38 @@ DESCRIPTION:Start your weekend off with our weekly wine tasting!\nSchedul
  cvb.com/events/first-friday-wine-tasting/
 LOCATION:Casa di Vino\, 2269 Market Street\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/first-friday-wine-tasting/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:607eebfeb19915a29512f47f6fe9d067@wheelingfeeling.github.io
+DTSTAMP:20260813T111304Z
+LAST-MODIFIED:20260813T111304Z
+SUMMARY:Jam Night
+DTSTART:20260813T230000Z
+DTEND:20260814T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3217,6 +3985,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ea0dfed0939182490137b9179d311cae@wheelingfeeling.github.io
+DTSTAMP:20260806T122142Z
+LAST-MODIFIED:20260806T122142Z
+SUMMARY:Jam Night
+DTSTART:20260806T230000Z
+DTEND:20260807T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:b553bbfc6338b8ef06de1afc190e4b8e@wheelingfeeling.github.io
 DTSTAMP:20260803T132144Z
 LAST-MODIFIED:20260803T132144Z
@@ -3446,6 +4246,38 @@ DESCRIPTION:Summer dinners will be both eat-in and take-out. Meals includ
 LOCATION:Warwood United Methodist Church\, 1438 Warwood Avenue\, Wheeling
  \, WV 26003
 URL:https://wheelingcvb.com/events/summer-dinner-series-4/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3a2931dd6df3f43e756b4a971e9195f@wheelingfeeling.github.io
+DTSTAMP:20260727T145626Z
+LAST-MODIFIED:20260727T145626Z
+SUMMARY:Jam Night
+DTSTART:20260730T230000Z
+DTEND:20260731T020000Z
+DESCRIPTION:Join Ohio Valley Gigs every Thursday night for the premier mu
+ sician’s jam session at the historic Waterfront Hall. Whether you are a
+  seasoned pro looking to network or a rising talent ready to take the sta
+ ge for the first time\, this is the place to connect with the local music
+  community. The SetupLeave the heavy lifting to us! We provide a full pro
+ fessional stage equipped with:Full drum kitGuitar and bass amplifiers pia
+ no.Professional PA system and microphones How to PlayThe night is designe
+ d for maximum flexibility. You can:Perform Solo: Show off your latest ori
+ ginal or a favorite cover.Bring Your Band: Get some stage time with your 
+ full group.Jam with the Pros: Don't have a band? Our talented House Band 
+ is on standby to sit in and back you up on any style—from blues and roc
+ k to jazz and country. Networking & CommunityThis isn't just a concert\; 
+ it’s a hub for the Ohio Valley music scene. Use this night to meet pote
+ ntial bandmates\, book future gigs\, and support your fellow local artist
+ s in a collaborative\, high-energy environment. What to Bring: Just your 
+ instrument (guitar\, bass\, horns\, etc.) and your talent! Admission is f
+ ree for performers and spectators. Come for the music\, stay for the comm
+ unity.\nSchedule note: Every Thursday\nCategories: Music\nSource: https:/
+ /wheelingcvb.com/events/jam-night/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/jam-night/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
