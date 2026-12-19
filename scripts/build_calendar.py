@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a subscribable iCalendar feed from Visit Wheeling's events page."""
+"""Build a subscribable iCalendar feed from Wheeling-area event sources."""
 
 from __future__ import annotations
 
@@ -18,6 +18,55 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 SOURCE_URL = "https://wheelingcvb.com/events/"
+WATERFRONT_URL = "https://waterfronthall.com/calendar-of-events/"
+VENUEPILOT_GRAPHQL_URL = "https://www.venuepilot.co/graphql"
+WATERFRONT_LOCATION = "Waterfront Hall, 1230 Water St., Wheeling, WV 26003"
+EXCLUDED_EVENT_TERMS = ("generations",)
+
+VENUEPILOT_EVENTS_QUERY = """
+query (
+  $accountIds: [Int!]!
+  $startDate: String!
+  $endDate: String
+  $search: String
+  $searchScope: String
+  $page: Int
+) {
+  paginatedEvents(
+    arguments: {
+      accountIds: $accountIds
+      startDate: $startDate
+      endDate: $endDate
+      search: $search
+      searchScope: $searchScope
+      page: $page
+    }
+  ) {
+    collection {
+      id
+      name
+      date
+      doorTime
+      startTime
+      endTime
+      minimumAge
+      promoter
+      support
+      description
+      ticketsUrl
+      websiteUrl
+      status
+      announceArtists { name }
+      venue { name }
+    }
+    metadata {
+      currentPage
+      totalPages
+    }
+  }
+}
+"""
+
 LOCAL_TZ = ZoneInfo("America/New_York")
 USER_AGENT = "WheelingEventsCalendar/1.0 (+GitHub Actions)"
 MAX_ALL_DAY_SPAN_DAYS = 14
@@ -46,6 +95,33 @@ def fetch(url: str, attempts: int = 3) -> str:
     raise RuntimeError(f"Unable to download {url}: {last_error}")
 
 
+def post_json(url: str, payload: dict, attempts: int = 3) -> dict:
+    """POST JSON with retries for the VenuePilot event API."""
+    body = json.dumps(payload).encode("utf-8")
+    last_error: Exception | None = None
+    for attempt in range(1, attempts + 1):
+        try:
+            request = urllib.request.Request(
+                url,
+                data=body,
+                method="POST",
+                headers={
+                    "User-Agent": USER_AGENT,
+                    "Accept": "application/json",
+                    "Content-Type": "application/json",
+                    "Origin": "https://waterfronthall.com",
+                    "Referer": WATERFRONT_URL,
+                },
+            )
+            with urllib.request.urlopen(request, timeout=45) as response:
+                return json.loads(response.read().decode("utf-8", errors="replace"))
+        except Exception as exc:
+            last_error = exc
+            if attempt < attempts:
+                time_module.sleep(attempt)
+    raise RuntimeError(f"Unable to query {url}: {last_error}")
+
+
 def extract_events(page: str) -> list[dict]:
     marker = re.search(r"\bvar\s+postThumbnails\s*=\s*", page)
     if not marker:
@@ -59,6 +135,202 @@ def extract_events(page: str) -> list[dict]:
 def strip_markup(value: str) -> str:
     value = re.sub(r"<[^>]+>", " ", value or "")
     return re.sub(r"\s+", " ", html.unescape(value)).strip()
+
+
+def flatten_text(value: object) -> str:
+    if value is None:
+        return ""
+    if isinstance(value, dict):
+        return " ".join(flatten_text(item) for item in value.values())
+    if isinstance(value, (list, tuple, set)):
+        return " ".join(flatten_text(item) for item in value)
+    return str(value)
+
+
+def is_excluded_event(value: object) -> bool:
+    """Hard exclusion used for current and historical calendar data."""
+    searchable = strip_markup(flatten_text(value)).casefold()
+    return any(
+        re.search(rf"\b{re.escape(term.casefold())}\b", searchable)
+        for term in EXCLUDED_EVENT_TERMS
+    )
+
+
+def normalized_title(value: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", strip_markup(value).casefold()).strip()
+
+
+def venuepilot_time_text(value: object) -> str:
+    """Normalize VenuePilot time strings to something parse_clock understands."""
+    raw = strip_markup(str(value or "")).strip()
+    if not raw:
+        return ""
+
+    if re.fullmatch(r"\d{1,2}:\d{2}(?::\d{2})?", raw):
+        pieces = raw.split(":")
+        hour = int(pieces[0])
+        minute = int(pieces[1])
+        suffix = "AM" if hour < 12 else "PM"
+        display_hour = hour % 12 or 12
+        return f"{display_hour}:{minute:02d} {suffix}"
+
+    iso_match = re.match(r"^\d{4}-\d{2}-\d{2}T(\d{2}):(\d{2})", raw)
+    if iso_match:
+        hour = int(iso_match.group(1))
+        minute = int(iso_match.group(2))
+        suffix = "AM" if hour < 12 else "PM"
+        display_hour = hour % 12 or 12
+        return f"{display_hour}:{minute:02d} {suffix}"
+
+    return raw
+
+
+def extract_venuepilot_account_ids(page: str) -> list[int]:
+    """Read VenuePilot account IDs from inline settings or the widget script."""
+    pattern = re.compile(
+        r'["\']?accountIds["\']?\s*:\s*\[\s*([\d,\s]+)\s*\]',
+        re.I | re.S,
+    )
+
+    def parse_ids(text: str) -> list[int]:
+        match = pattern.search(text)
+        if not match:
+            return []
+        return sorted(
+            {
+                int(value.strip())
+                for value in match.group(1).split(",")
+                if value.strip().isdigit()
+            }
+        )
+
+    direct = parse_ids(page)
+    if direct:
+        return direct
+
+    widget_urls = sorted(
+        set(
+            re.findall(
+                r'https?://(?:www\.)?venuepilot\.co/widgets/[A-Za-z0-9_.-]+\.js(?:\?[^"\'< >]*)?',
+                page,
+                flags=re.I,
+            )
+        )
+    )
+    for widget_url in widget_urls:
+        try:
+            ids = parse_ids(fetch(html.unescape(widget_url)))
+            if ids:
+                return ids
+        except Exception as exc:
+            print(f"VenuePilot widget lookup skipped for {widget_url}: {exc}", file=sys.stderr)
+    return []
+
+
+def fetch_waterfront_events(page: str) -> list[dict]:
+    """Fetch Waterfront Hall's client-rendered events from VenuePilot."""
+    account_ids = extract_venuepilot_account_ids(page)
+    if not account_ids:
+        raise ValueError("Could not find Waterfront Hall VenuePilot account IDs")
+
+    all_events: list[dict] = []
+    page_number = 1
+    start_date = datetime.now(LOCAL_TZ).date().isoformat()
+
+    while page_number <= 10:
+        response = post_json(
+            VENUEPILOT_GRAPHQL_URL,
+            {
+                "query": VENUEPILOT_EVENTS_QUERY,
+                "variables": {
+                    "accountIds": account_ids,
+                    "startDate": start_date,
+                    "page": page_number,
+                },
+            },
+        )
+        if response.get("errors"):
+            raise RuntimeError(f"VenuePilot returned errors: {response['errors']}")
+
+        paginated = (response.get("data") or {}).get("paginatedEvents") or {}
+        collection = paginated.get("collection") or []
+        if not collection:
+            break
+
+        all_events.extend(item for item in collection if isinstance(item, dict))
+        metadata = paginated.get("metadata") or {}
+        if int(metadata.get("currentPage") or page_number) >= int(metadata.get("totalPages") or 1):
+            break
+        page_number += 1
+
+    normalized: list[dict] = []
+    for event in all_events:
+        venue_name = strip_markup((event.get("venue") or {}).get("name", ""))
+        status = strip_markup(str(event.get("status") or "")).casefold()
+        if venue_name and "waterfront hall" not in venue_name.casefold():
+            continue
+        if "cancel" in status or is_excluded_event(event):
+            continue
+
+        title = strip_markup(str(event.get("name") or ""))
+        raw_date = strip_markup(str(event.get("date") or ""))
+        if not title or not raw_date:
+            continue
+        try:
+            event_date = date.fromisoformat(raw_date)
+        except ValueError:
+            continue
+
+        door_time = venuepilot_time_text(event.get("doorTime"))
+        show_time = venuepilot_time_text(event.get("startTime"))
+        end_time = venuepilot_time_text(event.get("endTime"))
+        clock_text = show_time or door_time
+        if clock_text and end_time:
+            clock_text = f"{clock_text} - {end_time}"
+
+        ticket_url = strip_markup(
+            str(event.get("ticketsUrl") or event.get("websiteUrl") or WATERFRONT_URL)
+        )
+        description_parts = [strip_markup(str(event.get("description") or ""))]
+        support = strip_markup(str(event.get("support") or ""))
+        promoter = strip_markup(str(event.get("promoter") or ""))
+        minimum_age = strip_markup(str(event.get("minimumAge") or ""))
+        if door_time and door_time != show_time:
+            description_parts.append(f"Doors: {door_time}")
+        if support:
+            description_parts.append(f"With: {support}")
+        if promoter:
+            description_parts.append(f"Presented by: {promoter}")
+        if minimum_age:
+            description_parts.append(f"Minimum age: {minimum_age}")
+
+        category = ""
+        combined = " ".join((title, " ".join(description_parts))).casefold()
+        if re.search(r"\b(?:comedy|comedian)\b", combined):
+            category = "comedy"
+        elif event.get("announceArtists") or re.search(r"\b(?:music|band|dj|jam night)\b", combined):
+            category = "music"
+
+        template = (
+            f'<a href="{html.escape(ticket_url, quote=True)}">'
+            f'<div class="post-thumbnail-title">{html.escape(title)}</div>'
+            f'<div class="post-thumbnail-time">{html.escape(clock_text)}</div>'
+            '<div class="post-thumbnail-recurrence">One Day Only</div>'
+            '</a>'
+        )
+        normalized.append(
+            {
+                "title": title,
+                "startDate": event_date.strftime("%m/%d/%Y"),
+                "endDate": event_date.strftime("%m/%d/%Y"),
+                "description": " ".join(x for x in description_parts if x),
+                "categories": [category] if category else [],
+                "template": template,
+                "_source": "waterfront",
+            }
+        )
+
+    return normalized
 
 
 class VisibleTextParser(HTMLParser):
@@ -292,6 +564,8 @@ def load_historical_events(path: Path, now: datetime) -> list[list[str]]:
     cutoff = now - timedelta(days=HISTORY_RETENTION_DAYS)
     retained: list[list[str]] = []
     for event in events:
+        if is_excluded_event(event):
+            continue
         try:
             start_property = event_value(event, "DTSTART")
             end_property = event_value(event, "DTEND")
@@ -393,16 +667,23 @@ def make_event(
 
 def build(
     page: str,
+    waterfront_events: list[dict] | None = None,
     include_locations: bool = False,
     historical_events: list[list[str]] | None = None,
 ) -> tuple[str, int]:
-    raw_events = extract_events(page)
+    raw_events = extract_events(page) + list(waterfront_events or [])
     generated_at = datetime.now(tz=ZoneInfo("UTC"))
     unique: dict[tuple[str, str], dict] = {}
+    excluded_count = 0
     for item in raw_events:
-        key = (strip_markup(item.get("title", "")), item.get("startDate", ""))
+        if is_excluded_event(item):
+            excluded_count += 1
+            continue
+        key = (normalized_title(item.get("title", "")), item.get("startDate", ""))
         if key[0] and key[1]:
-            unique[key] = item
+            # Waterfront Hall is the direct source, so it wins a same-title/same-date duplicate.
+            if key not in unique or item.get("_source") == "waterfront":
+                unique[key] = item
     ordered = sorted(
         unique.values(),
         key=lambda x: (
@@ -411,10 +692,19 @@ def build(
         ),
     )
     locations = (
-        fetch_locations({template_url(item.get("template", "")) for item in ordered})
+        fetch_locations(
+            {
+                template_url(item.get("template", ""))
+                for item in ordered
+                if item.get("_source") != "waterfront"
+            }
+        )
         if include_locations
         else {}
     )
+    for item in ordered:
+        if item.get("_source") == "waterfront":
+            locations[template_url(item.get("template", ""))] = WATERFRONT_LOCATION
 
     lines = [
         "BEGIN:VCALENDAR",
@@ -438,12 +728,18 @@ def build(
     retained_history = [
         event
         for event in historical_events or []
-        if event_uid_key(event) and event_uid_key(event) not in current_keys
+        if not is_excluded_event(event)
+        and event_uid_key(event)
+        and event_uid_key(event) not in current_keys
     ]
     for event in current_events:
         lines.extend(event)
     for event in retained_history:
         lines.extend(event)
+    if excluded_count:
+        print(f"Excluded {excluded_count} Generations-associated event(s)")
+    if waterfront_events is not None:
+        print(f"Waterfront Hall source supplied {len(waterfront_events)} event(s)")
     if retained_history:
         print(f"Preserved {len(retained_history)} completed historical events")
 
@@ -469,6 +765,19 @@ def main() -> int:
     args = parser.parse_args()
     try:
         page = args.input.read_text(encoding="utf-8", errors="replace") if args.input else fetch(SOURCE_URL)
+
+        waterfront_events: list[dict] = []
+        if not args.input:
+            try:
+                waterfront_page = fetch(WATERFRONT_URL)
+                waterfront_events = fetch_waterfront_events(waterfront_page)
+                print(f"Fetched {len(waterfront_events)} upcoming Waterfront Hall event(s)")
+            except Exception as exc:
+                print(
+                    f"Waterfront Hall source skipped; Visit Wheeling will still publish: {exc}",
+                    file=sys.stderr,
+                )
+
         generated_at = datetime.now(tz=ZoneInfo("UTC"))
         history = (
             []
@@ -477,6 +786,7 @@ def main() -> int:
         )
         calendar, count = build(
             page,
+            waterfront_events=waterfront_events,
             include_locations=not args.no_locations and not args.input,
             historical_events=history,
         )
