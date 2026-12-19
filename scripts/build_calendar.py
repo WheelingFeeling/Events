@@ -721,8 +721,14 @@ def build(
     current_events: list[list[str]] = []
     for item in ordered:
         event_lines = make_event(item, generated_at, locations)
-        if event_lines is not None:
-            current_events.append(event_lines)
+        if event_lines is None:
+            continue
+        # Some exclusions (especially venue-based ones such as Generations)
+        # are only visible after detail-page location enrichment.
+        if is_excluded_event(event_lines):
+            excluded_count += 1
+            continue
+        current_events.append(event_lines)
 
     current_keys = {event_uid_key(event) for event in current_events}
     retained_history = [
