@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wheeling Feeling — Events Calendar</title>
+<style>
+  :root{--navy:#0b2f4f;--gold:#e6a11a;--ink:#17212b;--paper:#f7f4ee;}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#d9d5cf;font-family:Arial,Helvetica,sans-serif;color:var(--ink)}
+  body{padding:32px}
+  .sheet{width:min(100%,850px);aspect-ratio:8.5/11;margin:auto;background:var(--paper);box-shadow:0 14px 40px #0002;overflow:hidden;display:grid;grid-template-rows:39% 61%;}
+  .photo{position:relative;overflow:hidden;background:#333}
+  .photo img{width:100%;height:100%;object-fit:cover;object-position:center 51%;display:block;filter:saturate(.92) contrast(1.02)}
+  .photo:after{content:"";position:absolute;inset:auto 0 0;height:38%;background:linear-gradient(transparent,rgba(0,0,0,.22));pointer-events:none}
+  .tag{position:absolute;left:42px;bottom:28px;z-index:2;color:white;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;text-shadow:0 1px 10px #0008}
+  .content{padding:44px 48px 38px;display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}
+  .brand{width:84%;max-width:360px;margin-bottom:28px;display:block}
+  h1{font-family:Georgia,'Times New Roman',serif;font-size:48px;line-height:1.02;margin:0 0 18px;color:var(--navy);font-weight:700;letter-spacing:-.025em}
+  .dek{font-size:20px;line-height:1.42;margin:0 0 26px;max-width:420px}
+  .rule{width:54px;height:5px;background:var(--gold);margin:0 0 24px}
+  .small{font-size:13px;line-height:1.5;color:#59616a;max-width:390px}
+  .qrcol{border-left:1px solid #d8d1c5;padding-left:36px;text-align:center;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+  .qrwrap{background:white;padding:18px;border:1px solid #dad4c9;box-shadow:0 5px 16px #00000012;display:inline-block;margin:0 auto 18px}
+  .qrwrap img{width:100%;max-width:290px;display:block}
+  .scan{font-size:23px;line-height:1.1;font-weight:800;color:var(--navy);margin:0 0 9px}
+  .sub{font-size:14px;color:#4f5963;margin:0 0 22px}
+  .url{font:700 12px/1.35 'Courier New',monospace;color:var(--navy);word-break:break-all;border-top:3px solid var(--gold);padding-top:14px}
+  .foot{grid-column:1/-1;align-self:end;display:flex;justify-content:space-between;gap:20px;border-top:1px solid #d8d1c5;padding-top:14px;font-size:11px;color:#6d716f;letter-spacing:.04em;text-transform:uppercase}
+  @media (max-width:700px){body{padding:0}.sheet{width:100%;min-height:100vh;aspect-ratio:auto;grid-template-rows:34vh auto}.content{grid-template-columns:1fr;padding:34px 28px;gap:28px}.qrcol{border-left:0;border-top:1px solid #d8d1c5;padding:28px 0 0}h1{font-size:40px}.brand{width:75%}}
+  @media print{@page{size:letter;margin:0}html,body{background:white}body{padding:0}.sheet{width:8.5in;height:11in;box-shadow:none;margin:0}}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <section class="photo">
+    <img src="bridge-header.jpg" alt="Wheeling Suspension Bridge in Wheeling, West Virginia">
+    <div class="tag">Wheeling, West Virginia</div>
+  </section>
+  <section class="content">
+    <div>
+      <img class="brand" src="wheeling-wordmark-v2.svg" alt="Wheeling Feeling">
+      <div class="rule"></div>
+      <h1>What’s happening<br>in Wheeling?</h1>
+      <p class="dek">One calendar for local events — live music, family stuff, Nailers games, markets, arts, nightlife and more.</p>
+      <p class="small">Pick the calendars you actually want and subscribe once. Your phone keeps them updated automatically.</p>
+    </div>
+    <div class="qrcol">
+      <div class="qrwrap"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAdQAAAHUAQAAAACrXOTBAAAC2ElEQVR4nO2dQW4DIQxFv6vsmRv0/sfKDeAE7sIYmyRVq3ZGZaafxZR4eCJIX5axCRXFT1t7+zEKkCVLlixZsmT/GdtkNLOKCJrI5q82RD+GnXa9ZC/L3uxPj6LbhrYpoIAAaIKisM7DsN/OS5bskWxLznlLAr6LbEBRvcvDsL//zmTJfsmW7oO1QtWTHxZ7HDovWbI7sLcXtiZaNIQNSFGPMfaalyzZI1jXc4k8tLYNFj+XKt0iagNKTlefcb1k/wXb0xabR85NtELvojUs07Cd5iVLdlf2BsxetyiKij0Bsf54tdu8ZMkewUJV+76vqH20vlZo7QNQNFpF/1jPuF6y12YxdAp052ydSG4MSVfXfAX1THZJFt3lYvbJdTjhbrEB40k9k12STf55DiqGyGEOeXw02VPPZFdk3T/nSMMrKSMO6ZYSMQn1THZJNsUb3h9PoMsbI2bWiK6pZ7Lrsuafm8i72gkNe2qFnd8APBFdhv7/+juTJfvUwuvOubvIZnhobfYxjP6Z7KKsVQMr0ARNcqbO3o7zSL1iuNe8ZMnuzLpPHsmNGhmP2AxWRIf5OrLrsphkXOfSiaegkbaNrA+SXZid6oNZzOaNp7RGynJQz2SXZCPegPvevPvrr0qoGKx3k12XncMM989RUkmnkiYj9Ux2RTbHDwDSsY0k4GheRqSeya7MikhX8l2yBZh8tZVUXOQnXi/Zi7Luh3NSTiOWjufDePpnsiuyU7Y5RxqPu0JMduqZ7JLsdB4JnrKLH3fnU/0VeedIPZNdj03xQwo8IgWd1P7UP+N6yV6bjfgZmNxvfjvdZlCH/YzrJXtt9uk+mXH5xrjFriiamKCl1J3mJUv2CPbF/UjaRIek26Yu5nFFkjvrM66X7LXZF/cjAZB0S9K4iwNFxS5Kapv+dl6yZI9gX+Q3VKMIGEXwHGYzX0d2UVb06zGfNP7/FLJkyZIlS5bst9oHcbscb+G2b1EAAAAASUVORK5CYII=" alt="QR code to Wheeling Feeling Events Calendar"></div>
+      <div class="scan">Scan to subscribe</div>
+      <div class="sub">Free. No app. No account.</div>
+      <div class="url">wheelingfeeling.github.io/Events/</div>
+    </div>
+    <div class="foot"><span>Wheeling Feeling Events Calendar</span><span>Updated daily</span></div>
+  </section>
+</main>
+</body>
+</html>
