@@ -9,6 +9,639 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 NAME:Nightlife & Evening Events
 X-WR-CALNAME:Nightlife & Evening Events
 BEGIN:VEVENT
+UID:62a419e399512d09c49c16a234b46584@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
+DTSTART:20261220T000000Z
+DTEND:20261220T013000Z
+DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
+ e's invited to play in these reindeer games. Gather your friends\, sip on
+  festive cocktails\, and put your holiday spirit to the test with holiday
+  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
+ of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
+ note: Every Saturday\nCategories: Food And Wine\, Holiday\, Music\nSource
+ : https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-sleigh-the-mic
+ -2/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-sleigh-the-m
+ ic-2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bded7a175f7de756a6a22c94252a317d@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
+DTSTART:20261221T000000Z
+DTEND:20261221T030000Z
+DESCRIPTION:Why celebrate the holidays for just one night when you can SL
+ EIGH all week long? From Monday through Sunday\, the festive fun never st
+ ops. Join us for live music every Sunday and Wednesday through Festival o
+ f Lights! Live Music | 7 - 10 PM Sip on seasonal cocktails and enjoy an e
+ vening of live entertainment in SLEIGH's festive atmosphere. Explore more
+  of Sleigh: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule
+  note: Every Sunday\nCategories: Food And Wine\, Holiday\, Music\nSource:
+  https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36ec28c59ec4fcf649bc27846254aa22@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
+DTSTART:20261222T000000Z
+DTEND:20261222T013000Z
+DESCRIPTION:Sip\, Craft & SLEIGH Holiday Workshop Series | 7 PMGet creati
+ ve with a new hands-on holiday workshop each week. From seasonal paint & 
+ sips and wreath making to festive décor and more\, there's always someth
+ ing new to create while enjoying a holiday cocktail from SLEIGH. Advance 
+ registration required. Space is limited. Purchase Tickets: https://runsig
+ nup.com/.../SleighCreateHolidayWorkshopSeries\nSchedule note: Every Monda
+ y\nCategories: Food And Wine\, Holiday\, Music\nSource: https://wheelingc
+ vb.com/events/sleigh-holiday-pop-up-bar-gingerbread-house-decorating-2/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-gingerbread-
+ house-decorating-2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:617de796d0058ddc3a5718fca2ae2e0a@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
+DTSTART:20261223T000000Z
+DTEND:20261223T013000Z
+DESCRIPTION:Sips & Sprinkles: Gingerbread House Decorating | 7 PMWho says
+  gingerbread houses are just for kids? Grab your friends and get ready to
+  put your gingerbread-decorating skills to the test at SLEIGH! Sip on fes
+ tive cocktails\, get creative with candy-covered rooftops\, and design yo
+ ur very own holiday masterpiece. Whether your house is picture-perfect or
+  a sweet little disaster\, it's all part of the fun. Gingerbread house bu
+ ilding is a ticketed experience. Get your tickets: https://www.ticketsign
+ up.io/.../SipsSprinklesGingerbreadH... Explore more of SLEIGH: https://og
+ lebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule note: Every Tuesday\n
+ Categories: Food And Wine\, Holiday\, Music\nSource: https://wheelingcvb.
+ com/events/sleigh-holiday-pop-up-bar-gingerbread-house-decorating/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-gingerbread-
+ house-decorating/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a2d8bc024150de480f2aea1062e3c946@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
+DTSTART:20261224T000000Z
+DTEND:20261224T030000Z
+DESCRIPTION:Why celebrate the holidays for just one night when you can SL
+ EIGH all week long? From Monday through Sunday\, the festive fun never st
+ ops. Join us for live music every Sunday and Wednesday through Festival o
+ f Lights! Live Music | 7 - 10 PM Sip on seasonal cocktails and enjoy an e
+ vening of live entertainment in SLEIGH's festive atmosphere. Explore more
+  of Sleigh: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule
+  note: Every Wednesday\nCategories: Food And Wine\, Holiday\, Music\nSour
+ ce: https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music-2
+ /
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music-2
+ /
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b01a9f161e3dae85b9d39454b032a653@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
+DTSTART:20261225T000000Z
+DTEND:20261225T013000Z
+DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
+ e's invited to play in these reindeer games. Gather your friends\, sip on
+  festive cocktails\, and put your holiday spirit to the test with holiday
+  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
+ of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
+ note: Every Thursday\nCategories: Food And Wine\, Holiday\nSource: https:
+ //wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-games/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-gam
+ es/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d795fe730728e75aa380f7565c788f4e@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
+DTSTART:20261226T000000Z
+DTEND:20261226T013000Z
+DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
+ e's invited to play in these reindeer games. Gather your friends\, sip on
+  festive cocktails\, and put your holiday spirit to the test with holiday
+  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
+ of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
+ note: Every Friday\nCategories: Food And Wine\, Holiday\, Music\nSource: 
+ https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-sleigh-the-mic/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-sleigh-the-m
+ ic/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c25d5b3a24dd9990c8fc0b6da4b91e06@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
+DTSTART:20261227T000000Z
+DTEND:20261227T013000Z
+DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
+ e's invited to play in these reindeer games. Gather your friends\, sip on
+  festive cocktails\, and put your holiday spirit to the test with holiday
+  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
+ of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
+ note: Every Saturday\nCategories: Food And Wine\, Holiday\, Music\nSource
+ : https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-sleigh-the-mic
+ -2/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-sleigh-the-m
+ ic-2/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1ba6263fac03e671e7a5c78ef780ca5@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
+DTSTART:20261228T000000Z
+DTEND:20261228T030000Z
+DESCRIPTION:Why celebrate the holidays for just one night when you can SL
+ EIGH all week long? From Monday through Sunday\, the festive fun never st
+ ops. Join us for live music every Sunday and Wednesday through Festival o
+ f Lights! Live Music | 7 - 10 PM Sip on seasonal cocktails and enjoy an e
+ vening of live entertainment in SLEIGH's festive atmosphere. Explore more
+  of Sleigh: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule
+  note: Every Sunday\nCategories: Food And Wine\, Holiday\, Music\nSource:
+  https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:200f2429794471865296eb90a84556c3@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
+DTSTART:20261231T000000Z
+DTEND:20261231T030000Z
+DESCRIPTION:Why celebrate the holidays for just one night when you can SL
+ EIGH all week long? From Monday through Sunday\, the festive fun never st
+ ops. Join us for live music every Sunday and Wednesday through Festival o
+ f Lights! Live Music | 7 - 10 PM Sip on seasonal cocktails and enjoy an e
+ vening of live entertainment in SLEIGH's festive atmosphere. Explore more
+  of Sleigh: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule
+  note: Every Wednesday\nCategories: Food And Wine\, Holiday\, Music\nSour
+ ce: https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music-2
+ /
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music-2
+ /
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7fd80fa7cf40314efad91b9a6e8b537c@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:New Years Eve Early Ball Drop Party
+DTSTART:20261231T203000Z
+DTEND:20261231T233000Z
+DESCRIPTION:6PM Paris Ball Drop LIVE STREAMED! Champaign toast included f
+ or all attendees over 21 years of age!\nSchedule note: One Day Only\nSour
+ ce: https://tickets.venuepilot.com/e/new-years-eve-early-ball-drop-party-
+ 2027-01-01-waterfront-hall-wheeling-339b21
+LOCATION:Waterfront Hall\, 1230 Water St.\, Wheeling\, WV 26003
+URL:https://tickets.venuepilot.com/e/new-years-eve-early-ball-drop-party-
+ 2027-01-01-waterfront-hall-wheeling-339b21
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c438fcefe05f9089bebd06be73fb6ce5@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
+DTSTART:20270101T000000Z
+DTEND:20270101T013000Z
+DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
+ e's invited to play in these reindeer games. Gather your friends\, sip on
+  festive cocktails\, and put your holiday spirit to the test with holiday
+  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
+ of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
+ note: Every Thursday\nCategories: Food And Wine\, Holiday\nSource: https:
+ //wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-games/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-gam
+ es/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8fa48905d7bac657dafd941e383237d@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:Mountain Moon Coffeehouse: Brother Randall & Friends
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+DESCRIPTION:Enjoy bluegrass in Wheeling at the historic Stifel Fine Arts 
+ Center! Mountain Moon Coffeehouse presents the Brother Randall and Friend
+ s on Saturday\, Jan. 9th. Doors open at 6:30 p.m.\, music begins at 7 p.m
+ . Brother Randall & Friends love pickin’ Bluegrass\, Bluegrass Gospel a
+ nd a variety of entertaining tunes. Even throw in a few originals. We hav
+ e a great time when we get together and you will too! This year marks Mou
+ ntain Moon Coffeehouse’s 41st anniversary\, celebrating over four decad
+ es of live music\, tradition\, and unforgettable performances in Wheeling
+ . Admission is $20 ($15 OI members) and includes coffee\, tea and light s
+ nacks. Beer\, wine\, soft drinks\, and merchandise available for purchase
+ . Purchase tickets online or call 304-242-7700. Experience a toe-tappin
+ ’ good time! Some of the region’s best bluegrass\, Americana and root
+ s music artists perform in Wheeling as part of the popular Mountain Moon 
+ Coffeehouse series. Crowd-pleasing performers\, expert pickers\, talented
+  vocalists and captivating storytellers entertain crowds with foot-stompi
+ ng tunes and expressive ballads. Shows take place in the historic 100-yea
+ r-old Stifel Fine Arts Center. Come early to explore the grand mansion. Y
+ ou’ll see why it’s a popular venue with performers and audiences alik
+ e. Meet other music fans\, too. Enjoy some light snacks and non-alcoholic
+  beverages\, included in your ticket price. You can purchase a brew or a 
+ glass of wine\, if that’s more to your liking. Mountain Moon Coffeehous
+ e Schedule: January 9\, 2027: Brother Randall and Friends February 6\, 20
+ 27: Mountain Moon – Band TBD March 6\, 2027: Mountain Moon – Band TBD
+  *Performers subject to change. Stifel Center Art Center The Stifel Fine 
+ Arts Center is a vibrant hub for creativity in our region\, offering year
+ -round exhibitions\, classes\, and cultural experiences for all ages. Thr
+ ough its galleries and education programs\, the Stifel fosters artistic e
+ xpression\, lifelong learning\, and community connection.\nSchedule note:
+  One Day Only\nCategories: Music\nSource: https://wheelingcvb.com/events/
+ mountain-moon-coffeehouse-brother-randall-friends/
+LOCATION:Oglebay Institute's Stifel Fine Arts Center\, 1330 National Road
+ \, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/mountain-moon-coffeehouse-brother-rand
+ all-friends/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36e122090719251ec937b47aef15776b@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:Dinner & A Movie: "Planes\, Trains and Automobiles"
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+DESCRIPTION:Dinner\, 6:30 p.m. Friday\, January 15th at Towngate prior to
+  the screening of “Planes\, Trains & Automobiles” that begins at 7:30
+  p.m. Cost for dinner is $35 and includes movie ticket\, all food\, coffe
+ e\, tea\, water and a box of popcorn. Menu: Baked Ham or Pork Loin (Selec
+ t one) Scalloped Potatoes Mixed Veggies Garden Salad Almond Cake Reservat
+ ions for dinner must be made by 1 p.m. Wednesday prior to the screening. 
+ Call 304-242-7700 or CLICK HERE for tickets. Planes\, Trains & Automobile
+ s is a beloved movie classic with a lot of laughs! Buckle up! Neal Page j
+ ust wants to get home for Thanksgiving… but the universe has other plan
+ s. A rerouted flight\, a blizzard\, and one overly chatty shower‑curtai
+ n‑ring salesman later\, he’s on the wildest road trip of his life. Wa
+ tch sparks fly as uptight Neal and relentlessly upbeat Del stumble throug
+ h planes\, trains\, automobiles — and every travel disaster imaginable 
+ — in this hilarious\, heartwarming holiday classic. It’s chaos. It’
+ s comedy. It’s travel at its absolute worst… and its very best.\nSche
+ dule note: One Day Only\nCategories: Food And Wine\, Theater\nSource: htt
+ ps://wheelingcvb.com/events/dinner-a-movie-planes-trains-and-automobiles/
+LOCATION:Oglebay Institute's Towngate Theatre & Cinema\, 2118 Market Stre
+ et\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/dinner-a-movie-planes-trains-and-autom
+ obiles/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0169aed240543f1199190bcfa69d8233@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:Robert Burns Supper
+DTSTART:20270123T230000Z
+DTEND:20270124T010000Z
+DESCRIPTION:The Robert Burns Supper Join us for an evening celebrating th
+ e life and poetry of Robert Burns\, the National Poet of Scotland. Experi
+ ence an evening of poetry as well as the traditional dinner of haggis and
+  neeps\, which will be piped in to the sound of bagpipes provided by the 
+ Macdonald Pipe Band\, plus much more! Cocktail Hour at 6:00 pm Dinner at 
+ 7:00 pm Menu includes: Cock-a-Leekie Soup\, Neeps & Tatties\, Scottish Gr
+ een Beans\, Smoked Highlander Brisket\, Ceremonial Haggis\, and dessert. 
+ Wheeling Scottish Rite Cathedral *Limited to 250 Tickets on sale now! *A 
+ portion of all proceeds will go to WVU Rite Care Childhood Speech and Lan
+ guage Clinic.\nSchedule note: One Day Only\nCategories: Food And Wine\, M
+ usic\nSource: https://wheelingcvb.com/events/robert-burns-supper/
+LOCATION:Scottish Rite Event Center\, 83 14th Street\, Wheeling\, WV 2600
+ 3
+URL:https://wheelingcvb.com/events/robert-burns-supper/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a951aff82b25c97b4ed879c08bed87c1@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:The Art of Wine: A Valentine’s Celebration of Love\, Wine & Fin
+ e Dining
+DTSTART:20270212T233000Z
+DTEND:20270213T013000Z
+DESCRIPTION:Love is in the air at the historic Stifel Fine Arts Center! C
+ elebrate the Valentine’s season with an unforgettable evening of except
+ ional wines\, an exquisite five-course dinner and the timeless elegance o
+ f one of Wheeling’s most beautiful historic mansions. Join Oglebay Inst
+ itute at 6:30 p.m. Friday\, February 12\, 2027\, for a special Valentine
+ ’s edition of The Art of Wine. Whether you’re celebrating with someon
+ e special\, sharing an evening with dear friends or simply indulging your
+  love of fine wine and great food\, this is the perfect occasion to savor
+  life’s finer things. Enjoy a thoughtfully curated selection of wines p
+ aired with a delicious five-course meal\, all served in the elegant and i
+ ntimate setting of the historic Edemar Mansion\, now home to Oglebay Inst
+ itute’s Stifel Fine Arts Center. With its magnificent stained-glass win
+ dows\, grand central staircase\, marble floors and majestic fireplaces\, 
+ this century-old mansion provides a picture-perfect backdrop for an eveni
+ ng of romance\, conversation and culinary delights. Make this Valentine
+ ’s season a celebration to remember. Admission is $80 ($75 for OI membe
+ rs). Register online or call 304-242-7700. Advance reservations are encou
+ raged. This event is sponsored by Belmont Savings Bank. More Than Just Wi
+ ne… Oglebay Institute hosts some of Wheeling’s most popular wine even
+ ts. The Art of Wine series brings together exceptional wines\, culinary e
+ xperiences\, art\, history and good company in a truly distinctive settin
+ g. Discover new wines\, learn tips on selecting and serving your favorite
+  vintages\, explore the artwork on display in the gallery and experience 
+ the architectural beauty of a mansion listed on the National Register of 
+ Historic Places. Most of all\, take time to unwind\, raise a glass and en
+ joy the company of those who make life a little sweeter. Here’s to love
+ \, laughter\, fine wine and unforgettable evenings at Stifel!\nSchedule n
+ ote: One Day Only\nCategories: Food And Wine\, Holiday\nSource: https://w
+ heelingcvb.com/events/the-art-of-wine-a-valentines-celebration-of-love-wi
+ ne-fine-dining/
+LOCATION:Oglebay Institute's Stifel Fine Arts Center\, 1330 National Road
+ \, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/the-art-of-wine-a-valentines-celebrati
+ on-of-love-wine-fine-dining/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb80fd1a336a4dceb02f32829bc2bd7e@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:Dinner & A Movie: "Casablanca"
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+DESCRIPTION:Join us at Oglebay Institute’s Towngate Theatre for dinner 
+ and a screening of Casablanca (1942)\, the classic romantic drama starrin
+ g Humphrey Bogart and Ingrid Bergman. In wartime Morocco\, American night
+ club owner Rick Blaine (Bogart) has learned to keep his distance from oth
+ er people’s troubles. That changes when his former love\, Ilsa Lund (Be
+ rgman)\, walks into his club with her husband\, resistance leader Victor 
+ Laszlo (Paul Henreid). When Rick realizes he can help them escape the Naz
+ is\, he must decide what he’s willing to give up for the woman he still
+  loves. Directed by Michael Curtiz\, Casablanca won three Academy Awards\
+ , including Best Picture. With its unforgettable dialogue and the bitters
+ weet melody of “As Time Goes By\,” it’s a love story made for the b
+ ig screen. Dinner\, 6:30 p.m. Friday\, February 16th at Towngate prior to
+  the screening of “Casablanca” that begins at 7:30 p.m. Cost for dinn
+ er is $35 and includes movie ticket\, all food\, coffee\, tea\, water and
+  a box of popcorn. Menu: Fried Fish or Fried Chicken (select one) Macaron
+ i & Cheese Green Beans Cole Slaw Banana Pudding Reservations for dinner m
+ ust be made by 1 p.m. Wednesday prior to the screening. Buy Tickets onlin
+ e here or call 304-242-7700\nSchedule note: One Day Only\nCategories: Foo
+ d And Wine\, Theater\nSource: https://wheelingcvb.com/events/dinner-a-mov
+ ie-casablanca/
+LOCATION:Oglebay Institute's Towngate Theatre & Cinema\, 2118 Market Stre
+ et\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/dinner-a-movie-casablanca/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:53862497c37b55977159098295ff25eb@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:Queer As Folk
+DTSTART:20270220T013000Z
+DTEND:20270220T070000Z
+DESCRIPTION:Doors: 7:30 PM With: Stefan Weiner with the Allegheny Roses M
+ inimum age: 18\nSchedule note: One Day Only\nCategories: Music\nSource: h
+ ttps://tickets.venuepilot.com/e/stefan-weiner-2027-02-19-waterfront-hall-
+ wheeling-3518cc
+LOCATION:Waterfront Hall\, 1230 Water St.\, Wheeling\, WV 26003
+URL:https://tickets.venuepilot.com/e/stefan-weiner-2027-02-19-waterfront-
+ hall-wheeling-3518cc
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f29909b26fc6ad629259364f6014eac8@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:Distill My Beating Heart - Bourbon Tasting
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+DESCRIPTION:“Distill My Beating Heart– Bourbon Tasting” returns to 
+ Oglebay Institute’s Mansion Museum. 5-7pm Saturday\, February 20\, 2027
+  Sample small batch\, unusual and hard-to-find bourbons paired with food 
+ selections. You’ll also learn some bourbon basics and meet & sip with o
+ ther bourbon enthusiasts. Located in the picturesque Oglebay Park\, the 1
+ 846 Mansion\, and former home of American industrialist Earl W. Oglebay\,
+  is the ideal venue to imbibe America’s original spirit. Purchase Ticke
+ ts: 5-7pm Saturday\, February 20: Register online or call 304-242-7272. B
+ ourbon Basics Bourbon is decidedly American\, rich with our country’s h
+ istory and craftsmanship. Recent years have seen a bourbon boom\, with a 
+ renewed interest in this corn-based whiskey. Bourbon is one of the fastes
+ t growing categories in the beverage alcohol world. Bourbon tastings are 
+ popular in cities across the U.S. What makes bourbon bourbon? By law\, bo
+ urbon can only be produced in the United States\, must be made with at le
+ ast 51 percent corn\, which provides sweetness. It must be distilled at 1
+ 60 proof or less\, put into the barrel at 125 proof or less and contain n
+ o additives. Furthermore\, it must be aged in a new\, oak-charred barrel 
+ for at least two years What categories should I consider when tasting? Wh
+ en tasting bourbon consider appearance\, aroma\, taste and finish. For mo
+ re information\, click here to read a helpful article from Modern\nSchedu
+ le note: One Day Only\nCategories: Food And Wine\nSource: https://wheelin
+ gcvb.com/events/distill-my-beating-heart-bourbon-tasting/
+LOCATION:Oglebay Institute's Mansion Museum\, 465 Lodge Drive\, Wheeling\
+ , WV 26003
+URL:https://wheelingcvb.com/events/distill-my-beating-heart-bourbon-tasti
+ ng/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:df95e90751d176f290325edf8705f638@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:The Dead Revival Band - Night 1
+DTSTART:20270313T013000Z
+DTEND:20270313T070000Z
+DESCRIPTION:Doors: 7:30 PM With: Night 1 Minimum age: 18\nSchedule note: 
+ One Day Only\nCategories: Music\nSource: https://tickets.venuepilot.com/e
+ /the-dead-revival-band-2027-03-12-waterfront-hall-wheeling-0af71f
+LOCATION:Waterfront Hall\, 1230 Water St.\, Wheeling\, WV 26003
+URL:https://tickets.venuepilot.com/e/the-dead-revival-band-2027-03-12-wat
+ erfront-hall-wheeling-0af71f
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:84ca8e15f07f6a1686df30790e116457@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:The Dead Revival Band - Night 2
+DTSTART:20270314T013000Z
+DTEND:20270314T070000Z
+DESCRIPTION:Doors: 7:30 PM With: Night 2\nSchedule note: One Day Only\nCa
+ tegories: Music\nSource: https://waterfronthall.com/calendar-of-events/
+LOCATION:Waterfront Hall\, 1230 Water St.\, Wheeling\, WV 26003
+URL:https://waterfronthall.com/calendar-of-events/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:214ddf6cbe5fae782095528855d76011@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:Pepperoni Roll Festival
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+DESCRIPTION:Celebrate West Virginia’s most iconic food at Wheeling Park
+ —Oglebay’s sister park—during this event honoring the legacy of the
+  beloved pepperoni roll. Enjoy live music\, friendly competition\, family
+  fun\, and\, of course\, plenty of rolls to savor.\nSchedule note: One Da
+ y Only\nCategories: Festivals\, Food And Wine\, Outdoors\nSource: https:/
+ /wheelingcvb.com/events/pepperoni-roll-restival/
+LOCATION:Wheeling Park\, 1801 National Road\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/pepperoni-roll-restival/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d5c557527a9d765d20651d9dbf269ca@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:Bill Engvall
+DTSTART:20270523T200000Z
+DTEND:20270523T220000Z
+DESCRIPTION:Bill Engvall is a Grammy nominated\, multi-platinum selling r
+ ecording artist and one of the top comedians in the country. Bill will ne
+ xt be seen in the critically acclaimed Netflix comedy-drama series MO str
+ eaming later this year. MO is a semi-autobiographical series inspired by 
+ creator/star Mo Amer’s life as a Palestinian refugee growing up in Hous
+ ton. Bill has appeared in several high profile television projects includ
+ ing a recurring role on the hit FOX sitcom Last Man Standing playing Reve
+ rend Paul. The series\, starring Tim Allen\, recently aired its ninth and
+  final season. Bill was also recently seen in the TV series Blue Collar A
+ uction on Peacock’s Circle TV\, a country-themed music and lifestyle ne
+ twork. The series\, from Venture 10 Studio and Parallel Entertainment (wh
+ ich founded the Blue Collar Comedy Tour)\, featured Bill as head auctione
+ er\, engaging viewers in competition as various items are sold to the hig
+ hest bidder. The series auctions off collectors’ items\, such as celebr
+ ity memorabilia and automobiles\, to virtual buyers and also focuses on t
+ he personal stories behind the items. Other film and TV credits include A
+  New Season where he reprised his role of Coach Z\, from Catching Faith i
+ n 2015. He also had a role in the thriller\, Monster Party\, where three 
+ teenage thieves infiltrate a mansion dinner party secretly hosted by a se
+ rial killer cult for the social elite. Bill has been a contestant on nume
+ rous game shows including Hollywood Game Night\, Celebrity Family Feud an
+ d Funny You Should Ask. He was also guest starred on Problematic with Mos
+ he Kasher on Comedy Central. Bill also starred in the 2016 movies Wish fo
+ r Christmas and thriller The Neighbor. Bill was a contestant on season 17
+  of ABC’s Dancing with the Stars\, and as a fan favorite\, he made it t
+ o the finals. Bill lent his voice to the animated comedy series Bounty Hu
+ nters\, which aired on CMT. He previously starred in\, and executive prod
+ uced\, the TBS sitcom The Bill Engvall Show. Bill was part of the enormou
+ sly successful Blue Collar Comedy concert films\, which sold over 9 milli
+ on units and received a Grammy nomination. He also starred on the WB’s 
+ hit sketch comedy show Blue Collar TV and in several solo specials for Co
+ medy Central. In 2012 he reunited with Jeff Foxworthy and Larry the Cable
+  Guy on the Them Idiots Whirled Tour\, which aired as a special on CMT. H
+ e was awarded “Casino Comedian” of the year at the 2019 Casino Entert
+ ainment Awards in Las Vegas\, NV. Since 2016\, Bill has hosted a weekly p
+ odcast “My 2 Cents” with PodcastOne which offers his funny\, thought-
+ provoking and unique perspective on just about everything. Bill’s lates
+ t comedy special Just Sell Him For Parts is currently available on VUDU s
+ treaming service. Bill’s first album\, Here’s Your Sign\, is certifie
+ d platinum and held the #1 position on the Billboard Comedy Chart for 15 
+ straight weeks. His second album\, Dorkfish\, also debuted at #1 on Billb
+ oard’s Comedy Chart\, as did his subsequent comedy albums. Bill has wri
+ tten several books\, including his 2007 autobiography Bill Engvall – Ju
+ st A Guy. A native of Galveston\, Texas\, Bill moved to Dallas and worked
+  as a disc jockey with plans of becoming a teacher. While in a nightclub 
+ one evening\, he tried his hand at stand-up comedy and found that making 
+ people laugh was truly his forte. Soon after\, he moved to Los Angeles an
+ d went on to star in the Showtime special\, A Pair of Joker’s\, hosted 
+ A&E’s Evening at the Improv and appeared on The Tonight Show and Late S
+ how with David Letterman. In 1992\, Bill won the American Comedy Award fo
+ r “Best Male Stand-up Comedian.” He appeared in several episodes of D
+ esigning Women and co-starred in Delta and The Jeff Foxworthy Show.\nSche
+ dule note: One Day Only\nCategories: Capitol Theatre\, Comedy\nSource: ht
+ tps://wheelingcvb.com/events/bill-engvall/
+LOCATION:Capitol Theatre\, 1015 Main Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/bill-engvall/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11682e157e0fc1b9f58125be36a10e68@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:Backyard BBQ Festival
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+DESCRIPTION:Fire up your appetite for a weekend of smoky barbecue\, live 
+ music\, and laid-back fun. Gather with friends and family to enjoy great 
+ food\, fresh air\, and unforgettable moments.\nCategories: Festivals\, Fo
+ od And Wine\, Outdoors\nSource: https://wheelingcvb.com/events/backyard-b
+ bq-festival/
+LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/backyard-bbq-festival/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:23edbde3612814fc34b563d5f31e0db0@wheelingfeeling.github.io
 DTSTAMP:20261219T024820Z
 LAST-MODIFIED:20261219T024820Z
@@ -81,639 +714,6 @@ DESCRIPTION:Start your weekend off with our weekly wine tasting!\nSchedul
  cvb.com/events/first-friday-wine-tasting/
 LOCATION:Casa di Vino\, 2269 Market Street\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/first-friday-wine-tasting/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:62a419e399512d09c49c16a234b46584@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
-DTSTART:20261220T000000Z
-DTEND:20261220T013000Z
-DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
- e's invited to play in these reindeer games. Gather your friends\, sip on
-  festive cocktails\, and put your holiday spirit to the test with holiday
-  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
- of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
- note: Every Saturday\nCategories: Food And Wine\, Holiday\, Music\nSource
- : https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-sleigh-the-mic
- -2/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-sleigh-the-m
- ic-2/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:bded7a175f7de756a6a22c94252a317d@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
-DTSTART:20261221T000000Z
-DTEND:20261221T030000Z
-DESCRIPTION:Why celebrate the holidays for just one night when you can SL
- EIGH all week long? From Monday through Sunday\, the festive fun never st
- ops. Join us for live music every Sunday and Wednesday through Festival o
- f Lights! Live Music | 7 - 10 PM Sip on seasonal cocktails and enjoy an e
- vening of live entertainment in SLEIGH's festive atmosphere. Explore more
-  of Sleigh: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule
-  note: Every Sunday\nCategories: Food And Wine\, Holiday\, Music\nSource:
-  https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:36ec28c59ec4fcf649bc27846254aa22@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
-DTSTART:20261222T000000Z
-DTEND:20261222T013000Z
-DESCRIPTION:Sip\, Craft & SLEIGH Holiday Workshop Series | 7 PMGet creati
- ve with a new hands-on holiday workshop each week. From seasonal paint & 
- sips and wreath making to festive décor and more\, there's always someth
- ing new to create while enjoying a holiday cocktail from SLEIGH. Advance 
- registration required. Space is limited. Purchase Tickets: https://runsig
- nup.com/.../SleighCreateHolidayWorkshopSeries\nSchedule note: Every Monda
- y\nCategories: Food And Wine\, Holiday\, Music\nSource: https://wheelingc
- vb.com/events/sleigh-holiday-pop-up-bar-gingerbread-house-decorating-2/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-gingerbread-
- house-decorating-2/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:617de796d0058ddc3a5718fca2ae2e0a@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
-DTSTART:20261223T000000Z
-DTEND:20261223T013000Z
-DESCRIPTION:Sips & Sprinkles: Gingerbread House Decorating | 7 PMWho says
-  gingerbread houses are just for kids? Grab your friends and get ready to
-  put your gingerbread-decorating skills to the test at SLEIGH! Sip on fes
- tive cocktails\, get creative with candy-covered rooftops\, and design yo
- ur very own holiday masterpiece. Whether your house is picture-perfect or
-  a sweet little disaster\, it's all part of the fun. Gingerbread house bu
- ilding is a ticketed experience. Get your tickets: https://www.ticketsign
- up.io/.../SipsSprinklesGingerbreadH... Explore more of SLEIGH: https://og
- lebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule note: Every Tuesday\n
- Categories: Food And Wine\, Holiday\, Music\nSource: https://wheelingcvb.
- com/events/sleigh-holiday-pop-up-bar-gingerbread-house-decorating/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-gingerbread-
- house-decorating/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a2d8bc024150de480f2aea1062e3c946@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
-DTSTART:20261224T000000Z
-DTEND:20261224T030000Z
-DESCRIPTION:Why celebrate the holidays for just one night when you can SL
- EIGH all week long? From Monday through Sunday\, the festive fun never st
- ops. Join us for live music every Sunday and Wednesday through Festival o
- f Lights! Live Music | 7 - 10 PM Sip on seasonal cocktails and enjoy an e
- vening of live entertainment in SLEIGH's festive atmosphere. Explore more
-  of Sleigh: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule
-  note: Every Wednesday\nCategories: Food And Wine\, Holiday\, Music\nSour
- ce: https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music-2
- /
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music-2
- /
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b01a9f161e3dae85b9d39454b032a653@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
-DTSTART:20261225T000000Z
-DTEND:20261225T013000Z
-DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
- e's invited to play in these reindeer games. Gather your friends\, sip on
-  festive cocktails\, and put your holiday spirit to the test with holiday
-  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
- of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
- note: Every Thursday\nCategories: Food And Wine\, Holiday\nSource: https:
- //wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-games/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-gam
- es/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d795fe730728e75aa380f7565c788f4e@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
-DTSTART:20261226T000000Z
-DTEND:20261226T013000Z
-DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
- e's invited to play in these reindeer games. Gather your friends\, sip on
-  festive cocktails\, and put your holiday spirit to the test with holiday
-  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
- of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
- note: Every Friday\nCategories: Food And Wine\, Holiday\, Music\nSource: 
- https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-sleigh-the-mic/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-sleigh-the-m
- ic/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c25d5b3a24dd9990c8fc0b6da4b91e06@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
-DTSTART:20261227T000000Z
-DTEND:20261227T013000Z
-DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
- e's invited to play in these reindeer games. Gather your friends\, sip on
-  festive cocktails\, and put your holiday spirit to the test with holiday
-  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
- of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
- note: Every Saturday\nCategories: Food And Wine\, Holiday\, Music\nSource
- : https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-sleigh-the-mic
- -2/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-sleigh-the-m
- ic-2/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e1ba6263fac03e671e7a5c78ef780ca5@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
-DTSTART:20261228T000000Z
-DTEND:20261228T030000Z
-DESCRIPTION:Why celebrate the holidays for just one night when you can SL
- EIGH all week long? From Monday through Sunday\, the festive fun never st
- ops. Join us for live music every Sunday and Wednesday through Festival o
- f Lights! Live Music | 7 - 10 PM Sip on seasonal cocktails and enjoy an e
- vening of live entertainment in SLEIGH's festive atmosphere. Explore more
-  of Sleigh: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule
-  note: Every Sunday\nCategories: Food And Wine\, Holiday\, Music\nSource:
-  https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:200f2429794471865296eb90a84556c3@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
-DTSTART:20261231T000000Z
-DTEND:20261231T030000Z
-DESCRIPTION:Why celebrate the holidays for just one night when you can SL
- EIGH all week long? From Monday through Sunday\, the festive fun never st
- ops. Join us for live music every Sunday and Wednesday through Festival o
- f Lights! Live Music | 7 - 10 PM Sip on seasonal cocktails and enjoy an e
- vening of live entertainment in SLEIGH's festive atmosphere. Explore more
-  of Sleigh: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule
-  note: Every Wednesday\nCategories: Food And Wine\, Holiday\, Music\nSour
- ce: https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music-2
- /
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-live-music-2
- /
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7fd80fa7cf40314efad91b9a6e8b537c@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:New Years Eve Early Ball Drop Party
-DTSTART:20261231T203000Z
-DTEND:20261231T233000Z
-DESCRIPTION:6PM Paris Ball Drop LIVE STREAMED! Champaign toast included f
- or all attendees over 21 years of age!\nSchedule note: One Day Only\nSour
- ce: https://tickets.venuepilot.com/e/new-years-eve-early-ball-drop-party-
- 2027-01-01-waterfront-hall-wheeling-339b21
-LOCATION:Waterfront Hall\, 1230 Water St.\, Wheeling\, WV 26003
-URL:https://tickets.venuepilot.com/e/new-years-eve-early-ball-drop-party-
- 2027-01-01-waterfront-hall-wheeling-339b21
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c438fcefe05f9089bebd06be73fb6ce5@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
-DTSTART:20270101T000000Z
-DTEND:20270101T013000Z
-DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
- e's invited to play in these reindeer games. Gather your friends\, sip on
-  festive cocktails\, and put your holiday spirit to the test with holiday
-  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
- of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
- note: Every Thursday\nCategories: Food And Wine\, Holiday\nSource: https:
- //wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-games/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-gam
- es/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e8fa48905d7bac657dafd941e383237d@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:Mountain Moon Coffeehouse: Brother Randall & Friends
-DTSTART:20270110T000000Z
-DTEND:20270110T020000Z
-DESCRIPTION:Enjoy bluegrass in Wheeling at the historic Stifel Fine Arts 
- Center! Mountain Moon Coffeehouse presents the Brother Randall and Friend
- s on Saturday\, Jan. 9th. Doors open at 6:30 p.m.\, music begins at 7 p.m
- . Brother Randall & Friends love pickin’ Bluegrass\, Bluegrass Gospel a
- nd a variety of entertaining tunes. Even throw in a few originals. We hav
- e a great time when we get together and you will too! This year marks Mou
- ntain Moon Coffeehouse’s 41st anniversary\, celebrating over four decad
- es of live music\, tradition\, and unforgettable performances in Wheeling
- . Admission is $20 ($15 OI members) and includes coffee\, tea and light s
- nacks. Beer\, wine\, soft drinks\, and merchandise available for purchase
- . Purchase tickets online or call 304-242-7700. Experience a toe-tappin
- ’ good time! Some of the region’s best bluegrass\, Americana and root
- s music artists perform in Wheeling as part of the popular Mountain Moon 
- Coffeehouse series. Crowd-pleasing performers\, expert pickers\, talented
-  vocalists and captivating storytellers entertain crowds with foot-stompi
- ng tunes and expressive ballads. Shows take place in the historic 100-yea
- r-old Stifel Fine Arts Center. Come early to explore the grand mansion. Y
- ou’ll see why it’s a popular venue with performers and audiences alik
- e. Meet other music fans\, too. Enjoy some light snacks and non-alcoholic
-  beverages\, included in your ticket price. You can purchase a brew or a 
- glass of wine\, if that’s more to your liking. Mountain Moon Coffeehous
- e Schedule: January 9\, 2027: Brother Randall and Friends February 6\, 20
- 27: Mountain Moon – Band TBD March 6\, 2027: Mountain Moon – Band TBD
-  *Performers subject to change. Stifel Center Art Center The Stifel Fine 
- Arts Center is a vibrant hub for creativity in our region\, offering year
- -round exhibitions\, classes\, and cultural experiences for all ages. Thr
- ough its galleries and education programs\, the Stifel fosters artistic e
- xpression\, lifelong learning\, and community connection.\nSchedule note:
-  One Day Only\nCategories: Music\nSource: https://wheelingcvb.com/events/
- mountain-moon-coffeehouse-brother-randall-friends/
-LOCATION:Oglebay Institute's Stifel Fine Arts Center\, 1330 National Road
- \, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/mountain-moon-coffeehouse-brother-rand
- all-friends/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:36e122090719251ec937b47aef15776b@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:Dinner & A Movie: "Planes\, Trains and Automobiles"
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-DESCRIPTION:Dinner\, 6:30 p.m. Friday\, January 15th at Towngate prior to
-  the screening of “Planes\, Trains & Automobiles” that begins at 7:30
-  p.m. Cost for dinner is $35 and includes movie ticket\, all food\, coffe
- e\, tea\, water and a box of popcorn. Menu: Baked Ham or Pork Loin (Selec
- t one) Scalloped Potatoes Mixed Veggies Garden Salad Almond Cake Reservat
- ions for dinner must be made by 1 p.m. Wednesday prior to the screening. 
- Call 304-242-7700 or CLICK HERE for tickets. Planes\, Trains & Automobile
- s is a beloved movie classic with a lot of laughs! Buckle up! Neal Page j
- ust wants to get home for Thanksgiving… but the universe has other plan
- s. A rerouted flight\, a blizzard\, and one overly chatty shower‑curtai
- n‑ring salesman later\, he’s on the wildest road trip of his life. Wa
- tch sparks fly as uptight Neal and relentlessly upbeat Del stumble throug
- h planes\, trains\, automobiles — and every travel disaster imaginable 
- — in this hilarious\, heartwarming holiday classic. It’s chaos. It’
- s comedy. It’s travel at its absolute worst… and its very best.\nSche
- dule note: One Day Only\nCategories: Food And Wine\, Theater\nSource: htt
- ps://wheelingcvb.com/events/dinner-a-movie-planes-trains-and-automobiles/
-LOCATION:Oglebay Institute's Towngate Theatre & Cinema\, 2118 Market Stre
- et\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/dinner-a-movie-planes-trains-and-autom
- obiles/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:0169aed240543f1199190bcfa69d8233@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:Robert Burns Supper
-DTSTART:20270123T230000Z
-DTEND:20270124T010000Z
-DESCRIPTION:The Robert Burns Supper Join us for an evening celebrating th
- e life and poetry of Robert Burns\, the National Poet of Scotland. Experi
- ence an evening of poetry as well as the traditional dinner of haggis and
-  neeps\, which will be piped in to the sound of bagpipes provided by the 
- Macdonald Pipe Band\, plus much more! Cocktail Hour at 6:00 pm Dinner at 
- 7:00 pm Menu includes: Cock-a-Leekie Soup\, Neeps & Tatties\, Scottish Gr
- een Beans\, Smoked Highlander Brisket\, Ceremonial Haggis\, and dessert. 
- Wheeling Scottish Rite Cathedral *Limited to 250 Tickets on sale now! *A 
- portion of all proceeds will go to WVU Rite Care Childhood Speech and Lan
- guage Clinic.\nSchedule note: One Day Only\nCategories: Food And Wine\, M
- usic\nSource: https://wheelingcvb.com/events/robert-burns-supper/
-LOCATION:Scottish Rite Event Center\, 83 14th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/robert-burns-supper/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a951aff82b25c97b4ed879c08bed87c1@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:The Art of Wine: A Valentine’s Celebration of Love\, Wine & Fin
- e Dining
-DTSTART:20270212T233000Z
-DTEND:20270213T013000Z
-DESCRIPTION:Love is in the air at the historic Stifel Fine Arts Center! C
- elebrate the Valentine’s season with an unforgettable evening of except
- ional wines\, an exquisite five-course dinner and the timeless elegance o
- f one of Wheeling’s most beautiful historic mansions. Join Oglebay Inst
- itute at 6:30 p.m. Friday\, February 12\, 2027\, for a special Valentine
- ’s edition of The Art of Wine. Whether you’re celebrating with someon
- e special\, sharing an evening with dear friends or simply indulging your
-  love of fine wine and great food\, this is the perfect occasion to savor
-  life’s finer things. Enjoy a thoughtfully curated selection of wines p
- aired with a delicious five-course meal\, all served in the elegant and i
- ntimate setting of the historic Edemar Mansion\, now home to Oglebay Inst
- itute’s Stifel Fine Arts Center. With its magnificent stained-glass win
- dows\, grand central staircase\, marble floors and majestic fireplaces\, 
- this century-old mansion provides a picture-perfect backdrop for an eveni
- ng of romance\, conversation and culinary delights. Make this Valentine
- ’s season a celebration to remember. Admission is $80 ($75 for OI membe
- rs). Register online or call 304-242-7700. Advance reservations are encou
- raged. This event is sponsored by Belmont Savings Bank. More Than Just Wi
- ne… Oglebay Institute hosts some of Wheeling’s most popular wine even
- ts. The Art of Wine series brings together exceptional wines\, culinary e
- xperiences\, art\, history and good company in a truly distinctive settin
- g. Discover new wines\, learn tips on selecting and serving your favorite
-  vintages\, explore the artwork on display in the gallery and experience 
- the architectural beauty of a mansion listed on the National Register of 
- Historic Places. Most of all\, take time to unwind\, raise a glass and en
- joy the company of those who make life a little sweeter. Here’s to love
- \, laughter\, fine wine and unforgettable evenings at Stifel!\nSchedule n
- ote: One Day Only\nCategories: Food And Wine\, Holiday\nSource: https://w
- heelingcvb.com/events/the-art-of-wine-a-valentines-celebration-of-love-wi
- ne-fine-dining/
-LOCATION:Oglebay Institute's Stifel Fine Arts Center\, 1330 National Road
- \, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/the-art-of-wine-a-valentines-celebrati
- on-of-love-wine-fine-dining/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:eb80fd1a336a4dceb02f32829bc2bd7e@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:Dinner & A Movie: "Casablanca"
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
-DESCRIPTION:Join us at Oglebay Institute’s Towngate Theatre for dinner 
- and a screening of Casablanca (1942)\, the classic romantic drama starrin
- g Humphrey Bogart and Ingrid Bergman. In wartime Morocco\, American night
- club owner Rick Blaine (Bogart) has learned to keep his distance from oth
- er people’s troubles. That changes when his former love\, Ilsa Lund (Be
- rgman)\, walks into his club with her husband\, resistance leader Victor 
- Laszlo (Paul Henreid). When Rick realizes he can help them escape the Naz
- is\, he must decide what he’s willing to give up for the woman he still
-  loves. Directed by Michael Curtiz\, Casablanca won three Academy Awards\
- , including Best Picture. With its unforgettable dialogue and the bitters
- weet melody of “As Time Goes By\,” it’s a love story made for the b
- ig screen. Dinner\, 6:30 p.m. Friday\, February 16th at Towngate prior to
-  the screening of “Casablanca” that begins at 7:30 p.m. Cost for dinn
- er is $35 and includes movie ticket\, all food\, coffee\, tea\, water and
-  a box of popcorn. Menu: Fried Fish or Fried Chicken (select one) Macaron
- i & Cheese Green Beans Cole Slaw Banana Pudding Reservations for dinner m
- ust be made by 1 p.m. Wednesday prior to the screening. Buy Tickets onlin
- e here or call 304-242-7700\nSchedule note: One Day Only\nCategories: Foo
- d And Wine\, Theater\nSource: https://wheelingcvb.com/events/dinner-a-mov
- ie-casablanca/
-LOCATION:Oglebay Institute's Towngate Theatre & Cinema\, 2118 Market Stre
- et\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/dinner-a-movie-casablanca/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:53862497c37b55977159098295ff25eb@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:Queer As Folk
-DTSTART:20270220T013000Z
-DTEND:20270220T070000Z
-DESCRIPTION:Doors: 7:30 PM With: Stefan Weiner with the Allegheny Roses M
- inimum age: 18\nSchedule note: One Day Only\nCategories: Music\nSource: h
- ttps://tickets.venuepilot.com/e/stefan-weiner-2027-02-19-waterfront-hall-
- wheeling-3518cc
-LOCATION:Waterfront Hall\, 1230 Water St.\, Wheeling\, WV 26003
-URL:https://tickets.venuepilot.com/e/stefan-weiner-2027-02-19-waterfront-
- hall-wheeling-3518cc
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f29909b26fc6ad629259364f6014eac8@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:Distill My Beating Heart - Bourbon Tasting
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-DESCRIPTION:“Distill My Beating Heart– Bourbon Tasting” returns to 
- Oglebay Institute’s Mansion Museum. 5-7pm Saturday\, February 20\, 2027
-  Sample small batch\, unusual and hard-to-find bourbons paired with food 
- selections. You’ll also learn some bourbon basics and meet & sip with o
- ther bourbon enthusiasts. Located in the picturesque Oglebay Park\, the 1
- 846 Mansion\, and former home of American industrialist Earl W. Oglebay\,
-  is the ideal venue to imbibe America’s original spirit. Purchase Ticke
- ts: 5-7pm Saturday\, February 20: Register online or call 304-242-7272. B
- ourbon Basics Bourbon is decidedly American\, rich with our country’s h
- istory and craftsmanship. Recent years have seen a bourbon boom\, with a 
- renewed interest in this corn-based whiskey. Bourbon is one of the fastes
- t growing categories in the beverage alcohol world. Bourbon tastings are 
- popular in cities across the U.S. What makes bourbon bourbon? By law\, bo
- urbon can only be produced in the United States\, must be made with at le
- ast 51 percent corn\, which provides sweetness. It must be distilled at 1
- 60 proof or less\, put into the barrel at 125 proof or less and contain n
- o additives. Furthermore\, it must be aged in a new\, oak-charred barrel 
- for at least two years What categories should I consider when tasting? Wh
- en tasting bourbon consider appearance\, aroma\, taste and finish. For mo
- re information\, click here to read a helpful article from Modern\nSchedu
- le note: One Day Only\nCategories: Food And Wine\nSource: https://wheelin
- gcvb.com/events/distill-my-beating-heart-bourbon-tasting/
-LOCATION:Oglebay Institute's Mansion Museum\, 465 Lodge Drive\, Wheeling\
- , WV 26003
-URL:https://wheelingcvb.com/events/distill-my-beating-heart-bourbon-tasti
- ng/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:df95e90751d176f290325edf8705f638@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:The Dead Revival Band - Night 1
-DTSTART:20270313T013000Z
-DTEND:20270313T070000Z
-DESCRIPTION:Doors: 7:30 PM With: Night 1 Minimum age: 18\nSchedule note: 
- One Day Only\nCategories: Music\nSource: https://tickets.venuepilot.com/e
- /the-dead-revival-band-2027-03-12-waterfront-hall-wheeling-0af71f
-LOCATION:Waterfront Hall\, 1230 Water St.\, Wheeling\, WV 26003
-URL:https://tickets.venuepilot.com/e/the-dead-revival-band-2027-03-12-wat
- erfront-hall-wheeling-0af71f
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:84ca8e15f07f6a1686df30790e116457@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:The Dead Revival Band - Night 2
-DTSTART:20270314T013000Z
-DTEND:20270314T070000Z
-DESCRIPTION:Doors: 7:30 PM With: Night 2\nSchedule note: One Day Only\nCa
- tegories: Music\nSource: https://waterfronthall.com/calendar-of-events/
-LOCATION:Waterfront Hall\, 1230 Water St.\, Wheeling\, WV 26003
-URL:https://waterfronthall.com/calendar-of-events/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:214ddf6cbe5fae782095528855d76011@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:Pepperoni Roll Festival
-DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270509
-DESCRIPTION:Celebrate West Virginia’s most iconic food at Wheeling Park
- —Oglebay’s sister park—during this event honoring the legacy of the
-  beloved pepperoni roll. Enjoy live music\, friendly competition\, family
-  fun\, and\, of course\, plenty of rolls to savor.\nSchedule note: One Da
- y Only\nCategories: Festivals\, Food And Wine\, Outdoors\nSource: https:/
- /wheelingcvb.com/events/pepperoni-roll-restival/
-LOCATION:Wheeling Park\, 1801 National Road\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/pepperoni-roll-restival/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1d5c557527a9d765d20651d9dbf269ca@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:Bill Engvall
-DTSTART:20270523T200000Z
-DTEND:20270523T220000Z
-DESCRIPTION:Bill Engvall is a Grammy nominated\, multi-platinum selling r
- ecording artist and one of the top comedians in the country. Bill will ne
- xt be seen in the critically acclaimed Netflix comedy-drama series MO str
- eaming later this year. MO is a semi-autobiographical series inspired by 
- creator/star Mo Amer’s life as a Palestinian refugee growing up in Hous
- ton. Bill has appeared in several high profile television projects includ
- ing a recurring role on the hit FOX sitcom Last Man Standing playing Reve
- rend Paul. The series\, starring Tim Allen\, recently aired its ninth and
-  final season. Bill was also recently seen in the TV series Blue Collar A
- uction on Peacock’s Circle TV\, a country-themed music and lifestyle ne
- twork. The series\, from Venture 10 Studio and Parallel Entertainment (wh
- ich founded the Blue Collar Comedy Tour)\, featured Bill as head auctione
- er\, engaging viewers in competition as various items are sold to the hig
- hest bidder. The series auctions off collectors’ items\, such as celebr
- ity memorabilia and automobiles\, to virtual buyers and also focuses on t
- he personal stories behind the items. Other film and TV credits include A
-  New Season where he reprised his role of Coach Z\, from Catching Faith i
- n 2015. He also had a role in the thriller\, Monster Party\, where three 
- teenage thieves infiltrate a mansion dinner party secretly hosted by a se
- rial killer cult for the social elite. Bill has been a contestant on nume
- rous game shows including Hollywood Game Night\, Celebrity Family Feud an
- d Funny You Should Ask. He was also guest starred on Problematic with Mos
- he Kasher on Comedy Central. Bill also starred in the 2016 movies Wish fo
- r Christmas and thriller The Neighbor. Bill was a contestant on season 17
-  of ABC’s Dancing with the Stars\, and as a fan favorite\, he made it t
- o the finals. Bill lent his voice to the animated comedy series Bounty Hu
- nters\, which aired on CMT. He previously starred in\, and executive prod
- uced\, the TBS sitcom The Bill Engvall Show. Bill was part of the enormou
- sly successful Blue Collar Comedy concert films\, which sold over 9 milli
- on units and received a Grammy nomination. He also starred on the WB’s 
- hit sketch comedy show Blue Collar TV and in several solo specials for Co
- medy Central. In 2012 he reunited with Jeff Foxworthy and Larry the Cable
-  Guy on the Them Idiots Whirled Tour\, which aired as a special on CMT. H
- e was awarded “Casino Comedian” of the year at the 2019 Casino Entert
- ainment Awards in Las Vegas\, NV. Since 2016\, Bill has hosted a weekly p
- odcast “My 2 Cents” with PodcastOne which offers his funny\, thought-
- provoking and unique perspective on just about everything. Bill’s lates
- t comedy special Just Sell Him For Parts is currently available on VUDU s
- treaming service. Bill’s first album\, Here’s Your Sign\, is certifie
- d platinum and held the #1 position on the Billboard Comedy Chart for 15 
- straight weeks. His second album\, Dorkfish\, also debuted at #1 on Billb
- oard’s Comedy Chart\, as did his subsequent comedy albums. Bill has wri
- tten several books\, including his 2007 autobiography Bill Engvall – Ju
- st A Guy. A native of Galveston\, Texas\, Bill moved to Dallas and worked
-  as a disc jockey with plans of becoming a teacher. While in a nightclub 
- one evening\, he tried his hand at stand-up comedy and found that making 
- people laugh was truly his forte. Soon after\, he moved to Los Angeles an
- d went on to star in the Showtime special\, A Pair of Joker’s\, hosted 
- A&E’s Evening at the Improv and appeared on The Tonight Show and Late S
- how with David Letterman. In 1992\, Bill won the American Comedy Award fo
- r “Best Male Stand-up Comedian.” He appeared in several episodes of D
- esigning Women and co-starred in Delta and The Jeff Foxworthy Show.\nSche
- dule note: One Day Only\nCategories: Capitol Theatre\, Comedy\nSource: ht
- tps://wheelingcvb.com/events/bill-engvall/
-LOCATION:Capitol Theatre\, 1015 Main Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/bill-engvall/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:11682e157e0fc1b9f58125be36a10e68@wheelingfeeling.github.io
-DTSTAMP:20261219T024820Z
-LAST-MODIFIED:20261219T024820Z
-SUMMARY:Backyard BBQ Festival
-DTSTART;VALUE=DATE:20270528
-DTEND;VALUE=DATE:20270531
-DESCRIPTION:Fire up your appetite for a weekend of smoky barbecue\, live 
- music\, and laid-back fun. Gather with friends and family to enjoy great 
- food\, fresh air\, and unforgettable moments.\nCategories: Festivals\, Fo
- od And Wine\, Outdoors\nSource: https://wheelingcvb.com/events/backyard-b
- bq-festival/
-LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/backyard-bbq-festival/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
