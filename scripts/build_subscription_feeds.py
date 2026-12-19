@@ -55,6 +55,10 @@ def labels(props: dict[str,str]) -> set[str]:
             or "smart-centre-market" in desc
             or re.search(r"\briver watches?\b", summary, re.I)):
         return {"smart-centre-market"}
+    # Waterfront Hall is treated as nightlife by venue, regardless of source category.
+    # "All Events" still includes it automatically because that feed contains everything.
+    if "waterfront hall" in location:
+        return {"nightlife"}
     shopping_terms=re.search(
         r"\b(craft\s+(?:fair|show|market)|holiday\s+(?:market|bazaar|craft\s+show)|"
         r"christmas\s+(?:market|bazaar|craft\s+show)|vendor\s+(?:fair|market|show)|"
