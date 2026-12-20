@@ -9,33 +9,9 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 NAME:Shopping & Markets
 X-WR-CALNAME:Shopping & Markets
 BEGIN:VEVENT
-UID:d828159226a9f1d6ca79005952fdd25e@wheelingfeeling.github.io
-DTSTAMP:20261219T152958Z
-LAST-MODIFIED:20261219T152958Z
-SUMMARY:Holiday at the Market
-DTSTART:20261219T170000Z
-DTEND:20261219T200000Z
-DESCRIPTION:Join us to have a magical holiday at Centre Market with your 
- family and friends! The fun begins with a performance with the Wheeling S
- ymphony Auxiliary's Eighth Note at 12pm. Horse drawn carriage rides will 
- begin at 1:00pm and will last for ~2 hours. The rides cannot be reserved 
- ahead of time and are on a first come\, first served basis. Plus - this i
- s the perfect time to get your last minute Christmas shopping done! We ca
- n’t wait to see you today at Centre Market! You may even be lucky enoug
- h to run into Santa himself as he takes a last-minute break and strolls a
- round the market (between 12 and 2pm)!\nSchedule note: One Day Only\nCate
- gories: Shopping\nSource: https://wheelingcvb.com/events/holiday-at-the-m
- arket/
-LOCATION:Centre Market\, 2200 Market Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/holiday-at-the-market/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cc8fbeaddc75fde67fbad1910e32ca2c@wheelingfeeling.github.io
-DTSTAMP:20261219T152958Z
-LAST-MODIFIED:20261219T152958Z
+DTSTAMP:20261220T154236Z
+LAST-MODIFIED:20261220T154236Z
 SUMMARY:"All About Glass" Class
 DTSTART:20270112T203000Z
 DTEND:20270112T223000Z
@@ -62,8 +38,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ade4530bbc2a0fd3fefdefb916458a3b@wheelingfeeling.github.io
-DTSTAMP:20261219T152958Z
-LAST-MODIFIED:20261219T152958Z
+DTSTAMP:20261220T154236Z
+LAST-MODIFIED:20261220T154236Z
 SUMMARY:"All About Glass" Class
 DTSTART:20270120T203000Z
 DTEND:20270120T223000Z
@@ -91,8 +67,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:24dbb4dbf1e32a9db5fa681d63a5047d@wheelingfeeling.github.io
-DTSTAMP:20261219T152958Z
-LAST-MODIFIED:20261219T152958Z
+DTSTAMP:20261220T154236Z
+LAST-MODIFIED:20261220T154236Z
 SUMMARY:"All About Glass" Class
 DTSTART:20270127T203000Z
 DTEND:20270127T223000Z
@@ -120,8 +96,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:43069665cc5945cead11851ce8565381@wheelingfeeling.github.io
-DTSTAMP:20261219T152958Z
-LAST-MODIFIED:20261219T152958Z
+DTSTAMP:20261220T154236Z
+LAST-MODIFIED:20261220T154236Z
 SUMMARY:Oglebay Winterfest
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
@@ -158,8 +134,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:45c6a444b1304116fbfda2e95f09b7dc@wheelingfeeling.github.io
-DTSTAMP:20261219T152958Z
-LAST-MODIFIED:20261219T152958Z
+DTSTAMP:20261220T154236Z
+LAST-MODIFIED:20261220T154236Z
 SUMMARY:"All About Glass" Class
 DTSTART:20270203T203000Z
 DTEND:20270203T223000Z
@@ -187,8 +163,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:30f0cc49169b6cd2e6b91752bcb61c34@wheelingfeeling.github.io
-DTSTAMP:20261219T152958Z
-LAST-MODIFIED:20261219T152958Z
+DTSTAMP:20261220T154236Z
+LAST-MODIFIED:20261220T154236Z
 SUMMARY:Oglebay Institute Antiques Show & Sale
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270405
@@ -245,8 +221,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2ab54819e08049f596ea50ab53d814b1@wheelingfeeling.github.io
-DTSTAMP:20261219T152958Z
-LAST-MODIFIED:20261219T152958Z
+DTSTAMP:20261220T154236Z
+LAST-MODIFIED:20261220T154236Z
 SUMMARY:Handmade Holiday: Spring Market
 DTSTART:20270424T140000Z
 DTEND:20270424T190000Z
@@ -261,6 +237,30 @@ DESCRIPTION:Handmade Holiday Spring is a one-day makers’ market hosted
  de-holiday-spring-market/
 LOCATION:Wheeling Artisan Center\, 1400 Main Street\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/handmade-holiday-spring-market/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d828159226a9f1d6ca79005952fdd25e@wheelingfeeling.github.io
+DTSTAMP:20261219T152958Z
+LAST-MODIFIED:20261219T152958Z
+SUMMARY:Holiday at the Market
+DTSTART:20261219T170000Z
+DTEND:20261219T200000Z
+DESCRIPTION:Join us to have a magical holiday at Centre Market with your 
+ family and friends! The fun begins with a performance with the Wheeling S
+ ymphony Auxiliary's Eighth Note at 12pm. Horse drawn carriage rides will 
+ begin at 1:00pm and will last for ~2 hours. The rides cannot be reserved 
+ ahead of time and are on a first come\, first served basis. Plus - this i
+ s the perfect time to get your last minute Christmas shopping done! We ca
+ n’t wait to see you today at Centre Market! You may even be lucky enoug
+ h to run into Santa himself as he takes a last-minute break and strolls a
+ round the market (between 12 and 2pm)!\nSchedule note: One Day Only\nCate
+ gories: Shopping\nSource: https://wheelingcvb.com/events/holiday-at-the-m
+ arket/
+LOCATION:Centre Market\, 2200 Market Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/holiday-at-the-market/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
