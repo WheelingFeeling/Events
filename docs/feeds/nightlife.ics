@@ -9,34 +9,9 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 NAME:Nightlife & Evening Events
 X-WR-CALNAME:Nightlife & Evening Events
 BEGIN:VEVENT
-UID:617de796d0058ddc3a5718fca2ae2e0a@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
-DTSTART:20261223T000000Z
-DTEND:20261223T013000Z
-DESCRIPTION:Sips & Sprinkles: Gingerbread House Decorating | 7 PMWho says
-  gingerbread houses are just for kids? Grab your friends and get ready to
-  put your gingerbread-decorating skills to the test at SLEIGH! Sip on fes
- tive cocktails\, get creative with candy-covered rooftops\, and design yo
- ur very own holiday masterpiece. Whether your house is picture-perfect or
-  a sweet little disaster\, it's all part of the fun. Gingerbread house bu
- ilding is a ticketed experience. Get your tickets: https://www.ticketsign
- up.io/.../SipsSprinklesGingerbreadH... Explore more of SLEIGH: https://og
- lebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule note: Every Tuesday\n
- Categories: Food And Wine\, Holiday\, Music\nSource: https://wheelingcvb.
- com/events/sleigh-holiday-pop-up-bar-gingerbread-house-decorating/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-gingerbread-
- house-decorating/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:a2d8bc024150de480f2aea1062e3c946@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261224T000000Z
 DTEND:20261224T030000Z
@@ -58,8 +33,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b01a9f161e3dae85b9d39454b032a653@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
 DTSTART:20261225T000000Z
 DTEND:20261225T013000Z
@@ -79,8 +54,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d795fe730728e75aa380f7565c788f4e@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261226T000000Z
 DTEND:20261226T013000Z
@@ -99,9 +74,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a337ee63506c5e02ef03ccf3e530a829@wheelingfeeling.github.io
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
+SUMMARY:After Christmas Party: Loose Bean\, Suprasub\, Residual
+DTSTART:20261227T030000Z
+DTEND:20261227T050000Z
+DESCRIPTION:THE DAY AFTER CHRISTMAS WE'RE GETTING LOOSE AT THE SILVER RAI
+ L! Loose Bean is back\, bringing that funky\, groovy electronic vibe stra
+ ight to the Underground Stage on Saturday\, December 26th! We've got a ma
+ ssive night of beats lined up with sets from:• Loose Bean• Suprasub
+ • Residual Holiday attire\, costumes\, ugly sweaters\, pajamas—whatev
+ er gets you festive fits the vibe\, because we’re getting weird at the 
+ Silver Rail Bar & Grill! • Admission: $10 at the door• Age Limit: 21+
+  Silver Rail Bar & GrillBottom of the 29th Street Hill • Wheeling\, WV\
+ nSchedule note: One Day Only\nCategories: Music\nSource: https://wheeling
+ cvb.com/events/after-christmas-party-loose-bean-suprasub-residual/
+LOCATION:Silver Rail Bar & Grill\, 222 29th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/after-christmas-party-loose-bean-supra
+ sub-residual/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c25d5b3a24dd9990c8fc0b6da4b91e06@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar SLEIGH the Mic
 DTSTART:20261227T000000Z
 DTEND:20261227T013000Z
@@ -122,8 +121,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e1ba6263fac03e671e7a5c78ef780ca5@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261228T000000Z
 DTEND:20261228T030000Z
@@ -142,9 +141,62 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:0ae3553db1fe3b277609760ba78dfca8@wheelingfeeling.github.io
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
+SUMMARY:NYE 2026 Midnight Royale
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270103
+DESCRIPTION:Promotions & More Fun Earn & Get T-Shirt Giveaway Wednesday\,
+  December 30 | Island Stage | Earn 8am to 8pm | Redeem 2pm – 8pm Earn 1
+ 00 points\, print your voucher and get a T-shirt. While supplies last. Ta
+ ble Games Hot Seats Wednesday\, December 30 | 4pm – 11pm Thursday\, Dec
+ ember 31 | Noon – 7pm Friday\, January 1 | 11am – 6pm One player wins
+  $250 in promotional chips every 30 minutes! Wristband To Cash Drawings T
+ hursday\, December 31 | Drawings: 4pm – 10pm | Party Pit Pick up your w
+ ristband starting at 2pm for your chance to win! 4pm – 9pm | Ten winner
+ s every hour: $250 Free Play 10pm | Five winners: $1\,000 cash Count Down
+  The New Year With A Win! Thursday\, December 31 | Near the Buffet | Earn
+  entries December 1 – 31. 11pm | Five winners of 123\,126 points = $1\,
+ 231 Free Play 12:30am | Win a share of $56\,000 Free Play! One player win
+ s $1\,000 Free Play every week in 2027 Four players win $1\,000 Free Play
+  1am | One guaranteed winner of a 2027 KIA Telluride! Presented by A&B KI
+ A. Slots Hot Seats Friday\, January 1 | 6am – Midnight Win a share of $
+ 18\,000! Ten players win $100 Free Play every hour. DJ Daner Thursday\, D
+ ecember 31 | 9pm | Outside the Buffet DJ Daner will keep the party going 
+ all night\, taking song requests and tossing T-shirts. Live Racing Thursd
+ ay\, December 31 | Post Time 1pm Food Specials The Pointe December 31 –
+  January 2 | 5pm – 10pm Dinner for two: $129.99 Cask & Clover Kitchen a
+ nd Bar December 31 – January 3 | Starting at 11am daily Steak Dinner: $
+ 25.99 Vegetables\, potato\, salad and dessert. New Year’s Eve Buffet Sp
+ ecial Thursday\, December 31 | 2pm – 10pm Steak & Seafood Extravaganza:
+  $64.99 New Year’s Day Buffet Friday\, January 1 10am – 2pm | Brunch 
+ $29.99 2pm – 10pm | Seafood Buffet $54.99 Live Entertainment Eli & The 
+ Mojo Kings Thursday\, December 31 | Doors 8:30pm | Show 9pm | Free Admiss
+ ion Includes a champagne toast and balloon drop at midnight! The party is
+ n’t over. We’re celebrating all weekend long! Soaring Eagles – A mu
+ sical salute to the Eagles Friday\, January 1 | Doors 7pm | Show 8pm | Ti
+ ckets starting at $25 Ckick Here To Buy Tickets Thunderstruck – America
+ ’s #1 AC/DC tribute Saturday\, January 2 | Doors 7pm | Show 8pm | Ticke
+ ts starting at $25 Click Here To Buy Tickets Timeless Memories Party Favo
+ rs Thursday\, December 31 | 10pm – Midnight Visit The Island Stage\, Pa
+ rty Pit\, racing area and other locations for complimentary party favors.
+  While supplies last. Photo Booth & Backdrop Thursday\, December 31 | 6pm
+  – Midnight Capture your own glamorous moments in our photo booth outsi
+ de the Showroom\, then snap some stylish New Year’s Eve photos in front
+  of our photo backdrop at the Party Pit.\nCategories: Holiday\nSource: ht
+ tps://wheelingcvb.com/events/nye-2026-midnight-royale/
+LOCATION:Wheeling Island Hotel-Casino-Racetrack\, 1 South Stone Street\, 
+ Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/nye-2026-midnight-royale/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:200f2429794471865296eb90a84556c3@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar LIVE MUSIC
 DTSTART:20261231T000000Z
 DTEND:20261231T030000Z
@@ -166,8 +218,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7fd80fa7cf40314efad91b9a6e8b537c@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:New Years Eve Early Ball Drop Party
 DTSTART:20261231T203000Z
 DTEND:20261231T233000Z
@@ -183,9 +235,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:eb93d246369f4e1e371f3245055c4239@wheelingfeeling.github.io
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
+SUMMARY:New Years Eve Party: Bucket of Puppies
+DTSTART:20270101T020000Z
+DTEND:20270101T040000Z
+DESCRIPTION:NEW YEAR'S EVE BASH WITH BUCKET OF PUPPIES! Drop in\, tune ou
+ t\, and blast off into the New Year with Bucket of Puppies live at the Si
+ lver Rail Bar & Grill! We are getting weird and funky with the pups all n
+ ight long until the ball drops\, grooving our way straight into the new y
+ ear. Mark your calendars now—you won't want to miss the final countdown
+  of the year with this crew! THE DETAILS:• Doors open: 8:00 PM• Show 
+ starts: 9:00 PM• Cover charge: $10• Late-night menu is in full effect
+ !\nSchedule note: One Day Only\nCategories: Holiday\, Music\nSource: http
+ s://wheelingcvb.com/events/new-years-eve-party-bucket-of-puppies/
+LOCATION:Silver Rail Bar & Grill\, 222 29th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/new-years-eve-party-bucket-of-puppies/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c438fcefe05f9089bebd06be73fb6ce5@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
 DTSTART:20270101T000000Z
 DTEND:20270101T013000Z
@@ -205,22 +279,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:913c7605e8e1455abff2beed0ec025ba@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:A Taste of Thailand
 DTSTART:20270102T230000Z
 DTEND:20270103T070000Z
-DESCRIPTION:Join us for a special evening with Crying Thaiger’s head ch
- ef\, Paul\, as he takes you on a culinary journey through the four region
- s of Thailand. Enjoy a carefully prepared five-course tasting dinner feat
- uring traditional regional dishes that go beyond our everyday menu\, fini
- shing with Paul’s Thai Tea Ice Cream Sundae. Five-Course Menu: Southern
-  Thailand – Gai Tod Hat Yai Northeastern Thailand – Nam Tok Nuea Nort
- hern Thailand – Khao Soi Gai Central Thailand – Goong Sauce Makham De
- ssert – Thai Tea Ice Cream Sundae Doors: 5:30 PM With: Five-Course Dinn
- er by Chef Paul\nSchedule note: One Day Only\nSource: https://tickets.ven
- uepilot.com/e/a-taste-of-thailand-2027-01-02-waterfront-hall-wheeling-bc2
- 217
+DESCRIPTION:A Taste of Thailand A prix fixe menu by Chef Paul\, featuring
+  the flavors of all four regions of Thailand. Join us for a trip through 
+ Thailand on one tray. Each ticket includes all four regional dishes and d
+ essert: North: Khao Soi Gai (Coconut Curry Noodles with Chicken) Northeas
+ t: Nam Tok Nuea (Grilled Steak Salad) Central: Goong Sauce Makham (Crispy
+  Tamarind Shrimp) South: Gai Tod Hat Yai (Thai Fried Chicken Wings) Desse
+ rt: Waffle Cha Thai (Thai Tea Waffle Sundae) Good to Know: Please arrive 
+ 10 minutes before your selected seating. Each seating lasts approximately
+  45 minutes. The menu contains shellfish\, fish\, wheat\, eggs and dairy.
+  Please let us know about any food allergies or dietary needs when bookin
+ g. (email live@waterfronthall.com) Doors: 5:30 PM With: A prix fixe menu 
+ by Chef Paul\, featuring the flavors of all four regions of Thailand\nSch
+ edule note: One Day Only\nSource: https://tickets.venuepilot.com/e/a-tast
+ e-of-thailand-2027-01-02-waterfront-hall-wheeling-bc2217
 LOCATION:Waterfront Hall\, 1230 Water St.\, Wheeling\, WV 26003
 URL:https://tickets.venuepilot.com/e/a-taste-of-thailand-2027-01-02-water
  front-hall-wheeling-bc2217
@@ -230,8 +307,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e8fa48905d7bac657dafd941e383237d@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:Mountain Moon Coffeehouse: Brother Randall & Friends
 DTSTART:20270110T000000Z
 DTEND:20270110T020000Z
@@ -275,8 +352,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:36e122090719251ec937b47aef15776b@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:Dinner & A Movie: "Planes\, Trains and Automobiles"
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -307,8 +384,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0169aed240543f1199190bcfa69d8233@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:Robert Burns Supper
 DTSTART:20270123T230000Z
 DTEND:20270124T010000Z
@@ -332,8 +409,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a951aff82b25c97b4ed879c08bed87c1@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:The Art of Wine: A Valentine’s Celebration of Love\, Wine & Fin
  e Dining
 DTSTART:20270212T233000Z
@@ -378,8 +455,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eb80fd1a336a4dceb02f32829bc2bd7e@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:Dinner & A Movie: "Casablanca"
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -412,8 +489,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:53862497c37b55977159098295ff25eb@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:Queer As Folk
 DTSTART:20270220T013000Z
 DTEND:20270220T070000Z
@@ -430,8 +507,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f29909b26fc6ad629259364f6014eac8@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:Distill My Beating Heart - Bourbon Tasting
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -467,8 +544,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:df95e90751d176f290325edf8705f638@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:The Dead Revival Band - Night 1
 DTSTART:20270313T013000Z
 DTEND:20270313T070000Z
@@ -484,8 +561,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:84ca8e15f07f6a1686df30790e116457@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:The Dead Revival Band - Night 2
 DTSTART:20270314T013000Z
 DTEND:20270314T070000Z
@@ -499,8 +576,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:214ddf6cbe5fae782095528855d76011@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:Pepperoni Roll Festival
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
@@ -518,8 +595,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1d5c557527a9d765d20651d9dbf269ca@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:Bill Engvall
 DTSTART:20270523T200000Z
 DTEND:20270523T220000Z
@@ -585,8 +662,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:11682e157e0fc1b9f58125be36a10e68@wheelingfeeling.github.io
-DTSTAMP:20261222T173533Z
-LAST-MODIFIED:20261222T173533Z
+DTSTAMP:20261223T172529Z
+LAST-MODIFIED:20261223T172529Z
 SUMMARY:Backyard BBQ Festival
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
@@ -597,6 +674,31 @@ DESCRIPTION:Fire up your appetite for a weekend of smoky barbecue\, live
  bq-festival/
 LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/backyard-bbq-festival/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:617de796d0058ddc3a5718fca2ae2e0a@wheelingfeeling.github.io
+DTSTAMP:20261222T173533Z
+LAST-MODIFIED:20261222T173533Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar Gingerbread House Decorating
+DTSTART:20261223T000000Z
+DTEND:20261223T013000Z
+DESCRIPTION:Sips & Sprinkles: Gingerbread House Decorating | 7 PMWho says
+  gingerbread houses are just for kids? Grab your friends and get ready to
+  put your gingerbread-decorating skills to the test at SLEIGH! Sip on fes
+ tive cocktails\, get creative with candy-covered rooftops\, and design yo
+ ur very own holiday masterpiece. Whether your house is picture-perfect or
+  a sweet little disaster\, it's all part of the fun. Gingerbread house bu
+ ilding is a ticketed experience. Get your tickets: https://www.ticketsign
+ up.io/.../SipsSprinklesGingerbreadH... Explore more of SLEIGH: https://og
+ lebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule note: Every Tuesday\n
+ Categories: Food And Wine\, Holiday\, Music\nSource: https://wheelingcvb.
+ com/events/sleigh-holiday-pop-up-bar-gingerbread-house-decorating/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-gingerbread-
+ house-decorating/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
