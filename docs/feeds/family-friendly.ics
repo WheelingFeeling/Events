@@ -9,32 +9,9 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 NAME:Family Friendly — All Ages
 X-WR-CALNAME:Family Friendly — All Ages
 BEGIN:VEVENT
-UID:a7ec5cae90ab5808c1d0b82802096792@wheelingfeeling.github.io
-DTSTAMP:20261228T205302Z
-LAST-MODIFIED:20261228T205302Z
-SUMMARY:Mother Goose on the Loose
-DTSTART:20261228T153000Z
-DTEND:20261228T173000Z
-DESCRIPTION:Mother Goose on the Loose programs are 30 minute early litera
- cy programs that support your child's development through stories\, songs
- \, rhymes\, movement\, and more. Designed for children ages birth through
-  2 years and their caregivers. These programs take place every week at 10
- :30AM on Mondays in our lower level auditorium. For more information on t
- he official Mother Goose on the Loose cirriculum\, please visit their off
- icial homepage!\nSchedule note: Every Monday\nCategories: Educational\, F
- amily Fun\, Free Events\nSource: https://wheelingcvb.com/events/mother-go
- ose-on-the-loose/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/mother-goose-on-the-loose/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:1bba883415d9d186998ff499e4702f87@wheelingfeeling.github.io
-DTSTAMP:20261228T205302Z
-LAST-MODIFIED:20261228T205302Z
+DTSTAMP:20261229T180757Z
+LAST-MODIFIED:20261229T180757Z
 SUMMARY:Toddler Tuesdays
 DTSTART:20261229T153000Z
 DTEND:20261229T173000Z
@@ -53,8 +30,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f30f398de8ece4c55f3f0cc59feef9c2@wheelingfeeling.github.io
-DTSTAMP:20261228T205302Z
-LAST-MODIFIED:20261228T205302Z
+DTSTAMP:20261229T180757Z
+LAST-MODIFIED:20261229T180757Z
 SUMMARY:Professional Championship Bullriders
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270321
@@ -77,8 +54,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:414aa0ab97a5ce86c58010d0ea967666@wheelingfeeling.github.io
-DTSTAMP:20261228T205302Z
-LAST-MODIFIED:20261228T205302Z
+DTSTAMP:20261229T180757Z
+LAST-MODIFIED:20261229T180757Z
 SUMMARY:The Harlem Globetrotters Rivalry Tour
 DTSTART:20270325T230000Z
 DTEND:20270326T010000Z
@@ -100,6 +77,29 @@ DESCRIPTION:Have the Harlem Globetrotters finally met their match? The Wa
  arlem-globetrotters-rivalry-tour/
 LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/the-harlem-globetrotters-rivalry-tour/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7ec5cae90ab5808c1d0b82802096792@wheelingfeeling.github.io
+DTSTAMP:20261228T205302Z
+LAST-MODIFIED:20261228T205302Z
+SUMMARY:Mother Goose on the Loose
+DTSTART:20261228T153000Z
+DTEND:20261228T173000Z
+DESCRIPTION:Mother Goose on the Loose programs are 30 minute early litera
+ cy programs that support your child's development through stories\, songs
+ \, rhymes\, movement\, and more. Designed for children ages birth through
+  2 years and their caregivers. These programs take place every week at 10
+ :30AM on Mondays in our lower level auditorium. For more information on t
+ he official Mother Goose on the Loose cirriculum\, please visit their off
+ icial homepage!\nSchedule note: Every Monday\nCategories: Educational\, F
+ amily Fun\, Free Events\nSource: https://wheelingcvb.com/events/mother-go
+ ose-on-the-loose/
+LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
+ 3
+URL:https://wheelingcvb.com/events/mother-goose-on-the-loose/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
