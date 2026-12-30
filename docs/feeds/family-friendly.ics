@@ -9,29 +9,9 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 NAME:Family Friendly — All Ages
 X-WR-CALNAME:Family Friendly — All Ages
 BEGIN:VEVENT
-UID:1bba883415d9d186998ff499e4702f87@wheelingfeeling.github.io
-DTSTAMP:20261229T180757Z
-LAST-MODIFIED:20261229T180757Z
-SUMMARY:Toddler Tuesdays
-DTSTART:20261229T153000Z
-DTEND:20261229T173000Z
-DESCRIPTION:Join us for Toddler Tuesdays! Toddlers and young children wil
- l enjoy books based on a theme along with songs\, movement activities\, a
- nd fingerplays. Designed for children ages 2 and 3 years and their caregi
- vers. These programs take place on Tuesdays at 10:30AM in our Children's 
- Area.\nSchedule note: Every Tuesday\nCategories: Educational\, Family Fun
- \, Free Events\nSource: https://wheelingcvb.com/events/toddler-tuesdays/
-LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
- 3
-URL:https://wheelingcvb.com/events/toddler-tuesdays/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:f30f398de8ece4c55f3f0cc59feef9c2@wheelingfeeling.github.io
-DTSTAMP:20261229T180757Z
-LAST-MODIFIED:20261229T180757Z
+DTSTAMP:20261230T230309Z
+LAST-MODIFIED:20261230T230309Z
 SUMMARY:Professional Championship Bullriders
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270321
@@ -54,8 +34,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:414aa0ab97a5ce86c58010d0ea967666@wheelingfeeling.github.io
-DTSTAMP:20261229T180757Z
-LAST-MODIFIED:20261229T180757Z
+DTSTAMP:20261230T230309Z
+LAST-MODIFIED:20261230T230309Z
 SUMMARY:The Harlem Globetrotters Rivalry Tour
 DTSTART:20270325T230000Z
 DTEND:20270326T010000Z
@@ -77,6 +57,26 @@ DESCRIPTION:Have the Harlem Globetrotters finally met their match? The Wa
  arlem-globetrotters-rivalry-tour/
 LOCATION:WesBanco Arena\, 2 14th Street\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/the-harlem-globetrotters-rivalry-tour/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1bba883415d9d186998ff499e4702f87@wheelingfeeling.github.io
+DTSTAMP:20261229T180757Z
+LAST-MODIFIED:20261229T180757Z
+SUMMARY:Toddler Tuesdays
+DTSTART:20261229T153000Z
+DTEND:20261229T173000Z
+DESCRIPTION:Join us for Toddler Tuesdays! Toddlers and young children wil
+ l enjoy books based on a theme along with songs\, movement activities\, a
+ nd fingerplays. Designed for children ages 2 and 3 years and their caregi
+ vers. These programs take place on Tuesdays at 10:30AM in our Children's 
+ Area.\nSchedule note: Every Tuesday\nCategories: Educational\, Family Fun
+ \, Free Events\nSource: https://wheelingcvb.com/events/toddler-tuesdays/
+LOCATION:Ohio County Public Library\, 52 16th Street\, Wheeling\, WV 2600
+ 3
+URL:https://wheelingcvb.com/events/toddler-tuesdays/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
