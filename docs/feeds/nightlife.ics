@@ -10,8 +10,8 @@ NAME:Nightlife & Evening Events
 X-WR-CALNAME:Nightlife & Evening Events
 BEGIN:VEVENT
 UID:0ae3553db1fe3b277609760ba78dfca8@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:NYE 2026 Midnight Royale
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270103
@@ -62,69 +62,9 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2389cd939d613a937f7dbcbae7319d6d@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
-SUMMARY:New Years Eve Early Ball Drop Party
-DTSTART:20261231T203000Z
-DTEND:20261231T223000Z
-DESCRIPTION:6PM Paris Ball Drop LIVE STREAMED! Champaign toast included f
- or all attendees over 21 years of age!$10 cover charge.\nSchedule note: O
- ne Day Only\nCategories: Holiday\nSource: https://wheelingcvb.com/events/
- new-years-eve-early-ball-drop-party/
-LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/new-years-eve-early-ball-drop-party/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:eb93d246369f4e1e371f3245055c4239@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
-SUMMARY:New Years Eve Party: Bucket of Puppies
-DTSTART:20270101T020000Z
-DTEND:20270101T040000Z
-DESCRIPTION:NEW YEAR'S EVE BASH WITH BUCKET OF PUPPIES! Drop in\, tune ou
- t\, and blast off into the New Year with Bucket of Puppies live at the Si
- lver Rail Bar & Grill! We are getting weird and funky with the pups all n
- ight long until the ball drops\, grooving our way straight into the new y
- ear. Mark your calendars now—you won't want to miss the final countdown
-  of the year with this crew! THE DETAILS:• Doors open: 8:00 PM• Show 
- starts: 9:00 PM• Cover charge: $10• Late-night menu is in full effect
- !\nSchedule note: One Day Only\nCategories: Holiday\, Music\nSource: http
- s://wheelingcvb.com/events/new-years-eve-party-bucket-of-puppies/
-LOCATION:Silver Rail Bar & Grill\, 222 29th Street\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/new-years-eve-party-bucket-of-puppies/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:c438fcefe05f9089bebd06be73fb6ce5@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
-SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
-DTSTART:20270101T000000Z
-DTEND:20270101T013000Z
-DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
- e's invited to play in these reindeer games. Gather your friends\, sip on
-  festive cocktails\, and put your holiday spirit to the test with holiday
-  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
- of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
- note: Every Thursday\nCategories: Food And Wine\, Holiday\nSource: https:
- //wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-games/
-LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
-URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-gam
- es/
-CLASS:PUBLIC
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:913c7605e8e1455abff2beed0ec025ba@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:A Taste of Thailand
 DTSTART:20270102T230000Z
 DTEND:20270103T070000Z
@@ -151,8 +91,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e8fa48905d7bac657dafd941e383237d@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:Mountain Moon Coffeehouse: Brother Randall & Friends
 DTSTART:20270110T000000Z
 DTEND:20270110T020000Z
@@ -196,8 +136,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4e80fab1440b910b72d0eded7ee6126b@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:Van Gilder
 DTSTART:20270110T013000Z
 DTEND:20270110T070000Z
@@ -214,8 +154,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:36e122090719251ec937b47aef15776b@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:Dinner & A Movie: "Planes\, Trains and Automobiles"
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
@@ -246,8 +186,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f473659ad7169c39d2a290e56c4c393b@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:Land of Panda with Logan B & Dirty Leaf
 DTSTART:20270123T013000Z
 DTEND:20270123T070000Z
@@ -263,8 +203,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0169aed240543f1199190bcfa69d8233@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:Robert Burns Supper
 DTSTART:20270123T230000Z
 DTEND:20270124T010000Z
@@ -288,8 +228,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3cf2094a8232beae9e9676eb9fce2e73@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:Crow Hardley / ALBVS / Situation Unchanged
 DTSTART:20270206T020000Z
 DTEND:20270206T070000Z
@@ -305,8 +245,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a951aff82b25c97b4ed879c08bed87c1@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:The Art of Wine: A Valentine’s Celebration of Love\, Wine & Fin
  e Dining
 DTSTART:20270212T233000Z
@@ -351,8 +291,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eb80fd1a336a4dceb02f32829bc2bd7e@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:Dinner & A Movie: "Casablanca"
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
@@ -385,8 +325,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:53862497c37b55977159098295ff25eb@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:Queer As Folk
 DTSTART:20270220T013000Z
 DTEND:20270220T070000Z
@@ -403,8 +343,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f29909b26fc6ad629259364f6014eac8@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:Distill My Beating Heart - Bourbon Tasting
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
@@ -440,8 +380,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:df95e90751d176f290325edf8705f638@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:The Dead Revival Band - Night 1
 DTSTART:20270313T013000Z
 DTEND:20270313T070000Z
@@ -457,8 +397,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:84ca8e15f07f6a1686df30790e116457@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:The Dead Revival Band - Night 2
 DTSTART:20270314T013000Z
 DTEND:20270314T070000Z
@@ -472,8 +412,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:214ddf6cbe5fae782095528855d76011@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:Pepperoni Roll Festival
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
@@ -491,8 +431,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1d5c557527a9d765d20651d9dbf269ca@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:Bill Engvall
 DTSTART:20270523T200000Z
 DTEND:20270523T220000Z
@@ -558,8 +498,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:11682e157e0fc1b9f58125be36a10e68@wheelingfeeling.github.io
-DTSTAMP:20261231T175704Z
-LAST-MODIFIED:20261231T175704Z
+DTSTAMP:20270101T181753Z
+LAST-MODIFIED:20270101T181753Z
 SUMMARY:Backyard BBQ Festival
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
@@ -570,6 +510,66 @@ DESCRIPTION:Fire up your appetite for a weekend of smoky barbecue\, live
  bq-festival/
 LOCATION:Oglebay Park Resort\, 465 Lodge Drive\, Wheeling\, WV 26003
 URL:https://wheelingcvb.com/events/backyard-bbq-festival/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2389cd939d613a937f7dbcbae7319d6d@wheelingfeeling.github.io
+DTSTAMP:20261231T175704Z
+LAST-MODIFIED:20261231T175704Z
+SUMMARY:New Years Eve Early Ball Drop Party
+DTSTART:20261231T203000Z
+DTEND:20261231T223000Z
+DESCRIPTION:6PM Paris Ball Drop LIVE STREAMED! Champaign toast included f
+ or all attendees over 21 years of age!$10 cover charge.\nSchedule note: O
+ ne Day Only\nCategories: Holiday\nSource: https://wheelingcvb.com/events/
+ new-years-eve-early-ball-drop-party/
+LOCATION:Waterfront Hall\, 1230 Water Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/new-years-eve-early-ball-drop-party/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb93d246369f4e1e371f3245055c4239@wheelingfeeling.github.io
+DTSTAMP:20261231T175704Z
+LAST-MODIFIED:20261231T175704Z
+SUMMARY:New Years Eve Party: Bucket of Puppies
+DTSTART:20270101T020000Z
+DTEND:20270101T040000Z
+DESCRIPTION:NEW YEAR'S EVE BASH WITH BUCKET OF PUPPIES! Drop in\, tune ou
+ t\, and blast off into the New Year with Bucket of Puppies live at the Si
+ lver Rail Bar & Grill! We are getting weird and funky with the pups all n
+ ight long until the ball drops\, grooving our way straight into the new y
+ ear. Mark your calendars now—you won't want to miss the final countdown
+  of the year with this crew! THE DETAILS:• Doors open: 8:00 PM• Show 
+ starts: 9:00 PM• Cover charge: $10• Late-night menu is in full effect
+ !\nSchedule note: One Day Only\nCategories: Holiday\, Music\nSource: http
+ s://wheelingcvb.com/events/new-years-eve-party-bucket-of-puppies/
+LOCATION:Silver Rail Bar & Grill\, 222 29th Street\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/new-years-eve-party-bucket-of-puppies/
+CLASS:PUBLIC
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c438fcefe05f9089bebd06be73fb6ce5@wheelingfeeling.github.io
+DTSTAMP:20261231T175704Z
+LAST-MODIFIED:20261231T175704Z
+SUMMARY:SLEIGH Holiday Pop-Up Bar Reindeer Games
+DTSTART:20270101T000000Z
+DTEND:20270101T013000Z
+DESCRIPTION:Reindeer Games at SLEIGH | 7 PM Sip. Play. Celebrate. Everyon
+ e's invited to play in these reindeer games. Gather your friends\, sip on
+  festive cocktails\, and put your holiday spirit to the test with holiday
+  trivia\, Name That Tune\, and Minute to Win It challenges. Explore more 
+ of SLEIGH: https://oglebay.com/page/sleigh-holiday-pop-up-bar/\nSchedule 
+ note: Every Thursday\nCategories: Food And Wine\, Holiday\nSource: https:
+ //wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-games/
+LOCATION:Oglebay Park Resort\, 255 Mansion Drive\, Wheeling\, WV 26003
+URL:https://wheelingcvb.com/events/sleigh-holiday-pop-up-bar-reindeer-gam
+ es/
 CLASS:PUBLIC
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
